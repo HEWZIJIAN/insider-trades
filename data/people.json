@@ -1088,6 +1088,21 @@
   ]
  },
  {
+  "person_id": "debbie-dingell-mi06",
+  "name": "Debbie Dingell",
+  "roles": [
+   "House (MI06)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 9,
+  "document_count": 0,
+  "first_seen": "2026-01-05",
+  "last_seen": "2026-11-30",
+  "positions": []
+ },
+ {
   "person_id": "michael-patrick-guest-ms03",
   "name": "Michael Patrick Guest",
   "roles": [
@@ -1160,21 +1175,6 @@
   "document_count": 0,
   "first_seen": "2026-02-10",
   "last_seen": "2026-08-07",
-  "positions": []
- },
- {
-  "person_id": "debbie-dingell-mi06",
-  "name": "Debbie Dingell",
-  "roles": [
-   "House (MI06)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 8,
-  "document_count": 0,
-  "first_seen": "2026-01-05",
-  "last_seen": "2026-07-20",
   "positions": []
  },
  {
