@@ -1,56 +1,56 @@
 {
  "house_clerk_ptr": {
   "source": "house_clerk_ptr",
-  "last_attempt": "2026-12-05T17:43:06+00:00",
-  "last_success": "2026-12-05T17:43:06+00:00",
+  "last_attempt": "2026-12-05T23:47:32+00:00",
+  "last_success": "2026-12-05T23:47:32+00:00",
   "ok": true,
   "detail": "492 filings (492 reused), 4075 trades parsed, 62 unparsed, 0 errors",
   "count": 4075
  },
  "sec_form4": {
   "source": "sec_form4",
-  "last_attempt": "2026-12-05T17:43:06+00:00",
-  "last_success": "2026-12-05T17:43:06+00:00",
+  "last_attempt": "2026-12-05T23:47:33+00:00",
+  "last_success": "2026-12-05T23:47:33+00:00",
   "ok": true,
   "detail": "155 rows (131 filings reused), 36 open-market (P/S), 0 errors",
   "count": 155
  },
  "oge_278t": {
   "source": "oge_278t",
-  "last_attempt": "2026-12-05T17:43:06+00:00",
-  "last_success": "2026-12-05T17:43:06+00:00",
+  "last_attempt": "2026-12-05T23:47:33+00:00",
+  "last_success": "2026-12-05T23:47:33+00:00",
   "ok": true,
   "detail": "83 documents (83 reused), 498 transactions parsed, 23 linked-only, 0 errors",
   "count": 498
  },
  "prices": {
   "source": "prices",
-  "last_attempt": "2026-12-05T17:43:09+00:00",
-  "last_success": "2026-12-05T17:43:09+00:00",
+  "last_attempt": "2026-12-05T23:47:34+00:00",
+  "last_success": "2026-12-05T23:47:34+00:00",
   "ok": true,
   "detail": "equities=True crypto=True",
   "count": null
  },
  "copy_check": {
   "source": "copy_check",
-  "last_attempt": "2026-12-05T17:49:17+00:00",
-  "last_success": "2026-12-05T17:49:17+00:00",
+  "last_attempt": "2026-12-05T23:48:49+00:00",
+  "last_success": "2026-12-05T23:48:49+00:00",
   "ok": true,
   "detail": "1631/1672 eligible buys measured",
   "count": 1631
  },
  "alerts": {
   "source": "alerts",
-  "last_attempt": "2026-12-05T17:49:17+00:00",
-  "last_success": "2026-12-05T17:49:17+00:00",
+  "last_attempt": "2026-12-05T23:48:49+00:00",
+  "last_success": "2026-12-05T23:48:49+00:00",
   "ok": true,
   "detail": "no new trades",
   "count": 0
  },
  "crypto": {
   "source": "crypto",
-  "last_attempt": "2026-12-05T17:43:08+00:00",
-  "last_success": "2026-12-05T17:43:08+00:00",
+  "last_attempt": "2026-12-05T23:47:34+00:00",
+  "last_success": "2026-12-05T23:47:34+00:00",
   "ok": true,
   "detail": "2 wallets, 100 transfers (0 swaps treated as trades, 50 likely airdrop spam)",
   "count": 100
