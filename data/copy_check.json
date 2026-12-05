@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:47:43+00:00",
+ "generated_at": "2026-12-05T00:36:54+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -17,8 +17,8 @@
   "disclaimer": "A backtest of public filings, not investment advice. Amounts are disclosed as ranges, so position sizing cannot be reproduced."
  },
  "counts": {
-  "eligible_buys": 1669,
-  "measured": 1628,
+  "eligible_buys": 1672,
+  "measured": 1631,
   "unmeasurable": 41
  },
  "people": [
@@ -148,17 +148,17 @@
   {
    "person_id": "harriet-hageman-wy00",
    "person": "Harriet Hageman",
-   "measured_buys": 64,
-   "underlying_filing_rows": 74,
-   "distinct_baseline_dates": 18,
+   "measured_buys": 66,
+   "underlying_filing_rows": 77,
+   "distinct_baseline_dates": 20,
    "by_horizon": {
     "d7": {
      "status": "ok",
-     "n": 64,
-     "win_rate_vs_benchmark_pct": 35.9,
-     "avg_return_pct": 0.52,
-     "avg_excess_pct": -0.38,
-     "median_excess_pct": -1.79
+     "n": 66,
+     "win_rate_vs_benchmark_pct": 37.9,
+     "avg_return_pct": 0.49,
+     "avg_excess_pct": -0.31,
+     "median_excess_pct": -1.71
     },
     "d30": {
      "status": "ok",
@@ -178,11 +178,11 @@
     },
     "today": {
      "status": "ok",
-     "n": 64,
-     "win_rate_vs_benchmark_pct": 40.6,
-     "avg_return_pct": 0.64,
-     "avg_excess_pct": -1.74,
-     "median_excess_pct": -4.09
+     "n": 66,
+     "win_rate_vs_benchmark_pct": 39.4,
+     "avg_return_pct": 0.58,
+     "avg_excess_pct": -1.72,
+     "median_excess_pct": -3.75
     }
    }
   },
@@ -285,11 +285,11 @@
     },
     "d30": {
      "status": "ok",
-     "n": 38,
-     "win_rate_vs_benchmark_pct": 47.4,
-     "avg_return_pct": -0.91,
-     "avg_excess_pct": -1.1,
-     "median_excess_pct": -0.49
+     "n": 40,
+     "win_rate_vs_benchmark_pct": 50.0,
+     "avg_return_pct": -0.56,
+     "avg_excess_pct": -0.79,
+     "median_excess_pct": -0.01
     },
     "d90": {
      "status": "ok",
@@ -695,11 +695,11 @@
     },
     "d30": {
      "status": "ok",
-     "n": 16,
-     "win_rate_vs_benchmark_pct": 37.5,
-     "avg_return_pct": -4.25,
-     "avg_excess_pct": -4.73,
-     "median_excess_pct": -5.31
+     "n": 17,
+     "win_rate_vs_benchmark_pct": 35.3,
+     "avg_return_pct": -4.76,
+     "avg_excess_pct": -5.26,
+     "median_excess_pct": -5.95
     },
     "d90": {
      "status": "ok",
@@ -2127,6 +2127,46 @@
    }
   },
   {
+   "trade_id": "house-20037952-4",
+   "person_id": "harriet-hageman-wy00",
+   "person": "Harriet Hageman",
+   "ticker": "LLY",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-17",
+   "trade_date": "2026-11-17",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-11-18",
+   "baseline_price": 1382.75,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-11-25",
+     "price": 1392.22,
+     "return_pct": 0.68,
+     "benchmark_return_pct": -1.85,
+     "excess_pct": 2.53
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-03",
+     "price": 1390.95,
+     "return_pct": 0.59,
+     "benchmark_return_pct": 1.23,
+     "excess_pct": -0.64
+    }
+   }
+  },
+  {
    "trade_id": "house-20035340-9",
    "person_id": "william-r-keating-ma09",
    "person": "William R. Keating",
@@ -2523,6 +2563,86 @@
      "return_pct": -1.37,
      "benchmark_return_pct": -2.01,
      "excess_pct": 0.64
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037952-8",
+   "person_id": "harriet-hageman-wy00",
+   "person": "Harriet Hageman",
+   "ticker": "PEP",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-09",
+   "trade_date": "2026-11-09",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-11-10",
+   "baseline_price": 143.61,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-11-17",
+     "price": 142.02,
+     "return_pct": -1.11,
+     "benchmark_return_pct": -2.33,
+     "excess_pct": 1.22
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-03",
+     "price": 139.51,
+     "return_pct": -2.85,
+     "benchmark_return_pct": -1.43,
+     "excess_pct": -1.42
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037952-7",
+   "person_id": "harriet-hageman-wy00",
+   "person": "Harriet Hageman",
+   "ticker": "PEP",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-09",
+   "trade_date": "2026-11-09",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-11-10",
+   "baseline_price": 143.61,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-11-17",
+     "price": 142.02,
+     "return_pct": -1.11,
+     "benchmark_return_pct": -2.33,
+     "excess_pct": 1.22
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-03",
+     "price": 139.51,
+     "return_pct": -2.85,
+     "benchmark_return_pct": -1.43,
+     "excess_pct": -1.42
     }
    }
   },
@@ -3789,8 +3909,12 @@
      "excess_pct": -5.7
     },
     "d30": {
-     "status": "pending",
-     "detail": "+30d falls in the future"
+     "status": "ok",
+     "as_of": "2026-12-03",
+     "price": 467.11,
+     "return_pct": -12.84,
+     "benchmark_return_pct": 0.84,
+     "excess_pct": -13.68
     },
     "d90": {
      "status": "pending",
@@ -3829,8 +3953,12 @@
      "excess_pct": 16.04
     },
     "d30": {
-     "status": "pending",
-     "detail": "+30d falls in the future"
+     "status": "ok",
+     "as_of": "2026-12-03",
+     "price": 344.08,
+     "return_pct": 7.78,
+     "benchmark_return_pct": 0.84,
+     "excess_pct": 6.94
     },
     "d90": {
      "status": "pending",
@@ -3869,8 +3997,12 @@
      "excess_pct": 5.93
     },
     "d30": {
-     "status": "pending",
-     "detail": "+30d falls in the future"
+     "status": "ok",
+     "as_of": "2026-12-03",
+     "price": 61.87,
+     "return_pct": 4.26,
+     "benchmark_return_pct": 0.84,
+     "excess_pct": 3.42
     },
     "d90": {
      "status": "pending",
@@ -68650,7 +68782,7 @@
    "trade_date": "2025-12-05",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for TECH",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -68953,7 +69085,7 @@
    "trade_date": "2025-12-02",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for TECH",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}

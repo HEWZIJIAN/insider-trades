@@ -83,7 +83,7 @@
   "sources": [
    "house_clerk_ptr"
   ],
-  "trade_count": 169,
+  "trade_count": 179,
   "document_count": 0,
   "first_seen": "2026-01-14",
   "last_seen": "2029-04-29",
@@ -218,10 +218,10 @@
   "sources": [
    "house_clerk_ptr"
   ],
-  "trade_count": 68,
+  "trade_count": 73,
   "document_count": 0,
   "first_seen": "2026-01-12",
-  "last_seen": "2026-10-06",
+  "last_seen": "2026-11-13",
   "positions": []
  },
  {
@@ -699,6 +699,21 @@
   "positions": []
  },
  {
+  "person_id": "max-miller-oh07",
+  "name": "Max Miller",
+  "roles": [
+   "House (OH07)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 17,
+  "document_count": 0,
+  "first_seen": "2026-01-29",
+  "last_seen": "2026-12-03",
+  "positions": []
+ },
+ {
   "person_id": "diana-harshbarger-tn01",
   "name": "Diana Harshbarger",
   "roles": [
@@ -710,21 +725,6 @@
   "trade_count": 0,
   "document_count": 17,
   "first_seen": "2026-05-06",
-  "last_seen": "2026-10-27",
-  "positions": []
- },
- {
-  "person_id": "max-miller-oh07",
-  "name": "Max Miller",
-  "roles": [
-   "House (OH07)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 16,
-  "document_count": 0,
-  "first_seen": "2026-01-29",
   "last_seen": "2026-10-27",
   "positions": []
  },
@@ -830,6 +830,21 @@
   "positions": []
  },
  {
+  "person_id": "thomas-suozzi-ny03",
+  "name": "Thomas Suozzi",
+  "roles": [
+   "House (NY03)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 13,
+  "document_count": 0,
+  "first_seen": "2026-02-19",
+  "last_seen": "2026-12-03",
+  "positions": []
+ },
+ {
   "person_id": "matthew-robert-van-epps-tn07",
   "name": "Matthew Robert Van Epps",
   "roles": [
@@ -879,21 +894,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000114036124015770/0001140361-24-015770-index.htm"
    }
   ]
- },
- {
-  "person_id": "thomas-suozzi-ny03",
-  "name": "Thomas Suozzi",
-  "roles": [
-   "House (NY03)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 12,
-  "document_count": 0,
-  "first_seen": "2026-02-19",
-  "last_seen": "2026-11-01",
-  "positions": []
  },
  {
   "person_id": "robert-for-onder-mo03",
@@ -1697,6 +1697,21 @@
   ]
  },
  {
+  "person_id": "sam-t-liccardo-ca16",
+  "name": "Sam T. Liccardo",
+  "roles": [
+   "House (CA16)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 2,
+  "document_count": 0,
+  "first_seen": "2026-07-22",
+  "last_seen": "2026-11-30",
+  "positions": []
+ },
+ {
   "person_id": "jennifer-mcclellan-va04",
   "name": "Jennifer McClellan",
   "roles": [
@@ -2155,21 +2170,6 @@
   "document_count": 1,
   "first_seen": "2026-08-13",
   "last_seen": "2026-08-13",
-  "positions": []
- },
- {
-  "person_id": "sam-t-liccardo-ca16",
-  "name": "Sam T. Liccardo",
-  "roles": [
-   "House (CA16)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 1,
-  "document_count": 0,
-  "first_seen": "2026-07-22",
-  "last_seen": "2026-07-22",
   "positions": []
  },
  {
