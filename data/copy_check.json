@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:44:25+00:00",
+ "generated_at": "2026-12-07T14:39:14+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -68910,7 +68910,7 @@
    "trade_date": "2025-12-05",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
+   "reason": "no free price history available for TECH",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -69213,7 +69213,7 @@
    "trade_date": "2025-12-02",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
+   "reason": "no free price history available for TECH",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
