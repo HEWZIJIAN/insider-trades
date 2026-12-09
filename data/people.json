@@ -1133,6 +1133,21 @@
   "positions": []
  },
  {
+  "person_id": "carol-devine-miller-wv01",
+  "name": "Carol Devine Miller",
+  "roles": [
+   "House (WV01)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 7,
+  "document_count": 1,
+  "first_seen": "2025-04-11",
+  "last_seen": "2026-12-01",
+  "positions": []
+ },
+ {
   "person_id": "harold-dallas-rogers-ky05",
   "name": "Harold Dallas Rogers",
   "roles": [
@@ -1366,21 +1381,6 @@
   "document_count": 0,
   "first_seen": "2025-12-31",
   "last_seen": "2026-11-09",
-  "positions": []
- },
- {
-  "person_id": "carol-devine-miller-wv01",
-  "name": "Carol Devine Miller",
-  "roles": [
-   "House (WV01)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 4,
-  "document_count": 1,
-  "first_seen": "2025-04-11",
-  "last_seen": "2026-10-30",
   "positions": []
  },
  {
@@ -2111,6 +2111,21 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000110465921114761/0001104659-21-114761-index.htm"
    }
   ]
+ },
+ {
+  "person_id": "daniel-goldman-ny10",
+  "name": "Daniel Goldman",
+  "roles": [
+   "House (NY10)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 1,
+  "document_count": 0,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "positions": []
  },
  {
   "person_id": "david-kustoff-tn08",

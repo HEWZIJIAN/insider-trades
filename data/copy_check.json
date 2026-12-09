@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:17:55+00:00",
+ "generated_at": "2026-12-09T01:24:20+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -17,8 +17,8 @@
   "disclaimer": "A backtest of public filings, not investment advice. Amounts are disclosed as ranges, so position sizing cannot be reproduced."
  },
  "counts": {
-  "eligible_buys": 1673,
-  "measured": 1632,
+  "eligible_buys": 1674,
+  "measured": 1633,
   "unmeasurable": 41
  },
  "people": [
@@ -129,11 +129,11 @@
     },
     "d90": {
      "status": "ok",
-     "n": 65,
-     "win_rate_vs_benchmark_pct": 46.2,
-     "avg_return_pct": 3.76,
-     "avg_excess_pct": -0.66,
-     "median_excess_pct": -2.45
+     "n": 66,
+     "win_rate_vs_benchmark_pct": 47.0,
+     "avg_return_pct": 4.0,
+     "avg_excess_pct": -0.28,
+     "median_excess_pct": -2.44
     },
     "today": {
      "status": "ok",
@@ -1624,6 +1624,35 @@
    }
   },
   {
+   "person_id": "carol-devine-miller-wv01",
+   "person": "Carol Devine Miller",
+   "measured_buys": 1,
+   "underlying_filing_rows": 1,
+   "distinct_baseline_dates": 1,
+   "by_horizon": {
+    "d7": {
+     "status": "insufficient_data",
+     "n": 1,
+     "needed": 5
+    },
+    "d30": {
+     "status": "insufficient_data",
+     "n": 0,
+     "needed": 5
+    },
+    "d90": {
+     "status": "insufficient_data",
+     "n": 0,
+     "needed": 5
+    },
+    "today": {
+     "status": "insufficient_data",
+     "n": 1,
+     "needed": 5
+    }
+   }
+  },
+  {
    "person_id": "laurel-lee-fl15",
    "person": "Laurel Lee",
    "measured_buys": 1,
@@ -2079,6 +2108,46 @@
      "return_pct": 0.0,
      "benchmark_return_pct": 0.0,
      "excess_pct": 0.0
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037987-3",
+   "person_id": "carol-devine-miller-wv01",
+   "person": "Carol Devine Miller",
+   "ticker": "SPGI",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-01",
+   "trade_date": "2026-11-02",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-02",
+   "baseline_price": 468.0,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-07",
+     "price": 475.33,
+     "return_pct": 1.57,
+     "benchmark_return_pct": -2.4,
+     "excess_pct": 3.97
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-07",
+     "price": 475.33,
+     "return_pct": 1.57,
+     "benchmark_return_pct": -2.4,
+     "excess_pct": 3.97
     }
    }
   },
@@ -8431,8 +8500,12 @@
      "excess_pct": -10.81
     },
     "d90": {
-     "status": "pending",
-     "detail": "+90d falls in the future"
+     "status": "ok",
+     "as_of": "2026-12-07",
+     "price": 242.2,
+     "return_pct": 20.07,
+     "benchmark_return_pct": -4.84,
+     "excess_pct": 24.91
     },
     "today": {
      "status": "ok",
