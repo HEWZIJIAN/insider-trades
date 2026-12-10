@@ -90,6 +90,21 @@
   "positions": []
  },
  {
+  "person_id": "maria-elvira-salazar-fl27",
+  "name": "Maria Elvira Salazar",
+  "roles": [
+   "House (FL27)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 146,
+  "document_count": 0,
+  "first_seen": "2026-04-01",
+  "last_seen": "2026-12-01",
+  "positions": []
+ },
+ {
   "person_id": "scott-h-peters-ca50",
   "name": "Scott H. Peters",
   "roles": [
@@ -132,21 +147,6 @@
   "document_count": 0,
   "first_seen": "2026-01-07",
   "last_seen": "2026-11-04",
-  "positions": []
- },
- {
-  "person_id": "maria-elvira-salazar-fl27",
-  "name": "Maria Elvira Salazar",
-  "roles": [
-   "House (FL27)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 126,
-  "document_count": 0,
-  "first_seen": "2026-04-01",
-  "last_seen": "2026-11-01",
   "positions": []
  },
  {
@@ -627,6 +627,36 @@
   "positions": []
  },
  {
+  "person_id": "diana-harshbarger-tn01",
+  "name": "Diana Harshbarger",
+  "roles": [
+   "House (TN01)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 0,
+  "document_count": 21,
+  "first_seen": "2026-05-06",
+  "last_seen": "2026-11-23",
+  "positions": []
+ },
+ {
+  "person_id": "steve-cohen-tn09",
+  "name": "Steve Cohen",
+  "roles": [
+   "House (TN09)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 20,
+  "document_count": 0,
+  "first_seen": "2025-12-30",
+  "last_seen": "2026-12-03",
+  "positions": []
+ },
+ {
   "person_id": "glabe-scott",
   "name": "Glabe Scott",
   "roles": [
@@ -652,21 +682,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926036963/0001437749-26-036963-index.htm"
    }
   ]
- },
- {
-  "person_id": "steve-cohen-tn09",
-  "name": "Steve Cohen",
-  "roles": [
-   "House (TN09)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 19,
-  "document_count": 0,
-  "first_seen": "2025-12-30",
-  "last_seen": "2026-11-16",
-  "positions": []
  },
  {
   "person_id": "president-donald-j-trump",
@@ -714,18 +729,18 @@
   "positions": []
  },
  {
-  "person_id": "diana-harshbarger-tn01",
-  "name": "Diana Harshbarger",
+  "person_id": "john-j-mr-mcguire-va05",
+  "name": "John J Mr McGuire",
   "roles": [
-   "House (TN01)"
+   "House (VA05)"
   ],
   "sources": [
    "house_clerk_ptr"
   ],
-  "trade_count": 0,
-  "document_count": 17,
-  "first_seen": "2026-05-06",
-  "last_seen": "2026-10-27",
+  "trade_count": 16,
+  "document_count": 0,
+  "first_seen": "2026-08-07",
+  "last_seen": "2026-12-04",
   "positions": []
  },
  {
@@ -926,6 +941,21 @@
   "positions": []
  },
  {
+  "person_id": "harold-dallas-rogers-ky05",
+  "name": "Harold Dallas Rogers",
+  "roles": [
+   "House (KY05)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 0,
+  "document_count": 11,
+  "first_seen": "2026-02-13",
+  "last_seen": "2026-12-03",
+  "positions": []
+ },
+ {
   "person_id": "ed-case-hi01",
   "name": "Ed Case",
   "roles": [
@@ -938,21 +968,6 @@
   "document_count": 0,
   "first_seen": "2024-12-31",
   "last_seen": "2026-11-21",
-  "positions": []
- },
- {
-  "person_id": "john-j-mr-mcguire-va05",
-  "name": "John J Mr McGuire",
-  "roles": [
-   "House (VA05)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 11,
-  "document_count": 0,
-  "first_seen": "2026-08-07",
-  "last_seen": "2026-11-04",
   "positions": []
  },
  {
@@ -1148,21 +1163,6 @@
   "positions": []
  },
  {
-  "person_id": "harold-dallas-rogers-ky05",
-  "name": "Harold Dallas Rogers",
-  "roles": [
-   "House (KY05)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 0,
-  "document_count": 8,
-  "first_seen": "2026-02-13",
-  "last_seen": "2026-09-23",
-  "positions": []
- },
- {
   "person_id": "laurel-lee-fl15",
   "name": "Laurel Lee",
   "roles": [
@@ -1268,6 +1268,21 @@
   "positions": []
  },
  {
+  "person_id": "tony-wied-wi08",
+  "name": "Tony Wied",
+  "roles": [
+   "House (WI08)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 0,
+  "document_count": 7,
+  "first_seen": "2026-03-09",
+  "last_seen": "2026-12-04",
+  "positions": []
+ },
+ {
   "person_id": "michael-t-mccaul-tx10",
   "name": "Michael T. McCaul",
   "roles": [
@@ -1336,21 +1351,6 @@
   "document_count": 6,
   "first_seen": "2026-02-09",
   "last_seen": "2026-11-10",
-  "positions": []
- },
- {
-  "person_id": "tony-wied-wi08",
-  "name": "Tony Wied",
-  "roles": [
-   "House (WI08)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 0,
-  "document_count": 6,
-  "first_seen": "2026-03-09",
-  "last_seen": "2026-10-02",
   "positions": []
  },
  {
@@ -1512,6 +1512,21 @@
   "document_count": 0,
   "first_seen": "2025-12-22",
   "last_seen": "2025-12-22",
+  "positions": []
+ },
+ {
+  "person_id": "sam-t-liccardo-ca16",
+  "name": "Sam T. Liccardo",
+  "roles": [
+   "House (CA16)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 2,
+  "document_count": 1,
+  "first_seen": "2026-07-22",
+  "last_seen": "2026-11-30",
   "positions": []
  },
  {
@@ -1710,21 +1725,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000147450624000146/0001474506-24-000146-index.htm"
    }
   ]
- },
- {
-  "person_id": "sam-t-liccardo-ca16",
-  "name": "Sam T. Liccardo",
-  "roles": [
-   "House (CA16)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 2,
-  "document_count": 0,
-  "first_seen": "2026-07-22",
-  "last_seen": "2026-11-30",
-  "positions": []
  },
  {
   "person_id": "jennifer-mcclellan-va04",
