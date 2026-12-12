@@ -68,10 +68,10 @@
   "sources": [
    "house_clerk_ptr"
   ],
-  "trade_count": 190,
+  "trade_count": 194,
   "document_count": 0,
   "first_seen": "2026-01-15",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-12-10",
   "positions": []
  },
  {
@@ -941,6 +941,21 @@
   "positions": []
  },
  {
+  "person_id": "rohit-khanna-ca17",
+  "name": "Rohit Khanna",
+  "roles": [
+   "House (CA17)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 0,
+  "document_count": 11,
+  "first_seen": "2026-02-06",
+  "last_seen": "2026-12-10",
+  "positions": []
+ },
+ {
   "person_id": "harold-dallas-rogers-ky05",
   "name": "Harold Dallas Rogers",
   "roles": [
@@ -1028,21 +1043,6 @@
   "document_count": 1,
   "first_seen": "2026-02-11",
   "last_seen": "2026-11-24",
-  "positions": []
- },
- {
-  "person_id": "rohit-khanna-ca17",
-  "name": "Rohit Khanna",
-  "roles": [
-   "House (CA17)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 0,
-  "document_count": 10,
-  "first_seen": "2026-02-06",
-  "last_seen": "2026-11-05",
   "positions": []
  },
  {
@@ -1429,6 +1429,21 @@
   "positions": []
  },
  {
+  "person_id": "jake-auchincloss-ma04",
+  "name": "Jake Auchincloss",
+  "roles": [
+   "House (MA04)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 4,
+  "document_count": 0,
+  "first_seen": "2026-02-17",
+  "last_seen": "2026-11-17",
+  "positions": []
+ },
+ {
   "person_id": "james-a-himes-ct04",
   "name": "James A. Himes",
   "roles": [
@@ -1614,21 +1629,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926021435/0001437749-26-021435-index.htm"
    }
   ]
- },
- {
-  "person_id": "jake-auchincloss-ma04",
-  "name": "Jake Auchincloss",
-  "roles": [
-   "House (MA04)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 3,
-  "document_count": 0,
-  "first_seen": "2026-02-17",
-  "last_seen": "2026-05-18",
-  "positions": []
  },
  {
   "person_id": "chip-roy-tx21",
