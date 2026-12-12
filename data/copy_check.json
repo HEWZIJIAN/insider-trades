@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:41:12+00:00",
+ "generated_at": "2026-12-12T19:15:56+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -262,7 +262,7 @@
      "status": "ok",
      "n": 54,
      "win_rate_vs_benchmark_pct": 50.0,
-     "avg_return_pct": -4.61,
+     "avg_return_pct": -4.6,
      "avg_excess_pct": -3.13,
      "median_excess_pct": 0.15
     }
@@ -2602,11 +2602,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-10",
-     "price": 77.84,
-     "return_pct": -6.58,
+     "as_of": "2026-12-11",
+     "price": 78.41,
+     "return_pct": -5.89,
      "benchmark_return_pct": -4.54,
-     "excess_pct": -2.04
+     "excess_pct": -1.35
     }
    }
   },
@@ -2802,11 +2802,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-10",
-     "price": 1428.65,
-     "return_pct": -1.14,
+     "as_of": "2026-12-11",
+     "price": 1425.41,
+     "return_pct": -1.36,
      "benchmark_return_pct": -4.54,
-     "excess_pct": 3.4
+     "excess_pct": 3.18
     }
    }
   },
@@ -3042,11 +3042,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-10",
-     "price": 77.84,
-     "return_pct": -6.58,
+     "as_of": "2026-12-11",
+     "price": 78.41,
+     "return_pct": -5.89,
      "benchmark_return_pct": -4.54,
-     "excess_pct": -2.04
+     "excess_pct": -1.35
     }
    }
   },
