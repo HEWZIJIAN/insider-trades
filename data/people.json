@@ -8,10 +8,10 @@
   "sources": [
    "house_clerk_ptr"
   ],
-  "trade_count": 1005,
+  "trade_count": 1085,
   "document_count": 0,
   "first_seen": "2026-01-09",
-  "last_seen": "2026-11-09",
+  "last_seen": "2026-12-15",
   "positions": []
  },
  {
@@ -143,10 +143,10 @@
   "sources": [
    "house_clerk_ptr"
   ],
-  "trade_count": 127,
+  "trade_count": 138,
   "document_count": 0,
   "first_seen": "2026-01-07",
-  "last_seen": "2026-11-04",
+  "last_seen": "2026-12-07",
   "positions": []
  },
  {
@@ -1575,6 +1575,21 @@
   "positions": []
  },
  {
+  "person_id": "william-r-timmons-sc04",
+  "name": "William R. Timmons",
+  "roles": [
+   "House (SC04)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 3,
+  "document_count": 0,
+  "first_seen": "2026-06-17",
+  "last_seen": "2026-11-19",
+  "positions": []
+ },
+ {
   "person_id": "terri-a-sewell-al07",
   "name": "Terri A. Sewell",
   "roles": [
@@ -1807,21 +1822,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926021437/0001437749-26-021437-index.htm"
    }
   ]
- },
- {
-  "person_id": "william-r-timmons-sc04",
-  "name": "William R. Timmons",
-  "roles": [
-   "House (SC04)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 2,
-  "document_count": 0,
-  "first_seen": "2026-06-17",
-  "last_seen": "2026-06-22",
-  "positions": []
  },
  {
   "person_id": "nicholas-begich-ak00",
