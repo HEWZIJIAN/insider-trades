@@ -1,58 +1,58 @@
 {
  "house_clerk_ptr": {
   "source": "house_clerk_ptr",
-  "last_attempt": "2026-12-15T11:08:12+00:00",
-  "last_success": "2026-12-15T11:08:12+00:00",
+  "last_attempt": "2026-12-16T05:08:07+00:00",
+  "last_success": "2026-12-16T05:08:07+00:00",
   "ok": true,
-  "detail": "513 filings (512 reused), 4115 trades parsed, 72 unparsed, 0 errors",
-  "count": 4115
+  "detail": "516 filings (513 reused), 4127 trades parsed, 72 unparsed, 0 errors",
+  "count": 4127
  },
  "sec_form4": {
   "source": "sec_form4",
-  "last_attempt": "2026-12-15T11:08:13+00:00",
-  "last_success": "2026-12-15T11:08:13+00:00",
+  "last_attempt": "2026-12-16T05:08:07+00:00",
+  "last_success": "2026-12-16T05:08:07+00:00",
   "ok": true,
   "detail": "155 rows (131 filings reused), 36 open-market (P/S), 0 errors",
   "count": 155
  },
  "oge_278t": {
   "source": "oge_278t",
-  "last_attempt": "2026-12-15T11:08:13+00:00",
-  "last_success": "2026-12-15T11:08:13+00:00",
+  "last_attempt": "2026-12-16T05:08:08+00:00",
+  "last_success": "2026-12-16T05:08:08+00:00",
   "ok": true,
   "detail": "83 documents (83 reused), 498 transactions parsed, 23 linked-only, 0 errors",
   "count": 498
  },
  "prices": {
   "source": "prices",
-  "last_attempt": "2026-12-15T11:08:32+00:00",
-  "last_success": "2026-12-15T11:08:32+00:00",
+  "last_attempt": "2026-12-16T05:08:20+00:00",
+  "last_success": "2026-12-16T05:08:20+00:00",
   "ok": true,
   "detail": "equities=True crypto=True",
   "count": null
  },
  "copy_check": {
   "source": "copy_check",
-  "last_attempt": "2026-12-15T11:09:52+00:00",
-  "last_success": "2026-12-15T11:09:52+00:00",
+  "last_attempt": "2026-12-16T05:14:30+00:00",
+  "last_success": "2026-12-16T05:14:30+00:00",
   "ok": true,
-  "detail": "1658/1699 eligible buys measured",
-  "count": 1658
+  "detail": "1661/1702 eligible buys measured",
+  "count": 1661
  },
  "alerts": {
   "source": "alerts",
-  "last_attempt": "2026-12-15T11:09:52+00:00",
-  "last_success": "2026-12-15T11:09:52+00:00",
+  "last_attempt": "2026-12-16T05:14:30+00:00",
+  "last_success": "2026-12-16T05:14:30+00:00",
   "ok": true,
-  "detail": "sent 1 of 1 new",
-  "count": 1
+  "detail": "sent 3 of 3 new; 59 below the $50,001 alert threshold",
+  "count": 3
  },
  "crypto": {
   "source": "crypto",
-  "last_attempt": "2026-12-15T11:08:32+00:00",
-  "last_success": "2026-12-14T13:35:16+00:00",
-  "ok": false,
-  "detail": "2 wallets, 50 transfers (0 swaps treated as trades, 49 likely airdrop spam); issues: World Liberty Financial (multisig): GET failed after 3 attempts: https://eth.blockscout.com/api/v2/addresses/0x5be9a4959308a0d0c7bc0870e319314d8d957dbb/token-transfers?type=ERC-20",
-  "count": 50
+  "last_attempt": "2026-12-16T05:08:20+00:00",
+  "last_success": "2026-12-16T05:08:20+00:00",
+  "ok": true,
+  "detail": "2 wallets, 100 transfers (0 swaps treated as trades, 50 likely airdrop spam)",
+  "count": 100
  }
 }

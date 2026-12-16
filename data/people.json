@@ -255,6 +255,21 @@
   "positions": []
  },
  {
+  "person_id": "jonathan-jackson-il01",
+  "name": "Jonathan Jackson",
+  "roles": [
+   "House (IL01)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 62,
+  "document_count": 0,
+  "first_seen": "2026-01-05",
+  "last_seen": "2026-12-02",
+  "positions": []
+ },
+ {
   "person_id": "lane-jackson",
   "name": "Lane, Jackson",
   "roles": [
@@ -270,21 +285,6 @@
   "positions": []
  },
  {
-  "person_id": "jonathan-jackson-il01",
-  "name": "Jonathan Jackson",
-  "roles": [
-   "House (IL01)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 54,
-  "document_count": 0,
-  "first_seen": "2026-01-05",
-  "last_seen": "2026-11-02",
-  "positions": []
- },
- {
   "person_id": "byron-donalds-fl19",
   "name": "Byron Donalds",
   "roles": [
@@ -297,6 +297,21 @@
   "document_count": 0,
   "first_seen": "2025-12-18",
   "last_seen": "2026-11-01",
+  "positions": []
+ },
+ {
+  "person_id": "world-liberty-financial-multisig",
+  "name": "World Liberty Financial (multisig)",
+  "roles": [
+   "Wallet on ethereum"
+  ],
+  "sources": [
+   "crypto"
+  ],
+  "trade_count": 50,
+  "document_count": 0,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "positions": []
  },
  {
@@ -327,6 +342,21 @@
   "document_count": 0,
   "first_seen": "2026-01-02",
   "last_seen": "2026-07-10",
+  "positions": []
+ },
+ {
+  "person_id": "suzan-k-delbene-wa01",
+  "name": "Suzan K. DelBene",
+  "roles": [
+   "House (WA01)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 49,
+  "document_count": 0,
+  "first_seen": "2025-12-17",
+  "last_seen": "2026-11-20",
   "positions": []
  },
  {
@@ -372,21 +402,6 @@
   "document_count": 0,
   "first_seen": "2024-11-26",
   "last_seen": "2026-11-12",
-  "positions": []
- },
- {
-  "person_id": "suzan-k-delbene-wa01",
-  "name": "Suzan K. DelBene",
-  "roles": [
-   "House (WA01)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 46,
-  "document_count": 0,
-  "first_seen": "2025-12-17",
-  "last_seen": "2026-11-04",
   "positions": []
  },
  {
@@ -1414,6 +1429,21 @@
   "positions": []
  },
  {
+  "person_id": "rudy-c-yakym-in02",
+  "name": "Rudy C. Yakym",
+  "roles": [
+   "House (IN02)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 4,
+  "document_count": 0,
+  "first_seen": "2026-04-06",
+  "last_seen": "2026-12-14",
+  "positions": []
+ },
+ {
   "person_id": "jake-auchincloss-ma04",
   "name": "Jake Auchincloss",
   "roles": [
@@ -1557,21 +1587,6 @@
   "document_count": 0,
   "first_seen": "2026-03-26",
   "last_seen": "2026-11-06",
-  "positions": []
- },
- {
-  "person_id": "rudy-c-yakym-in02",
-  "name": "Rudy C. Yakym",
-  "roles": [
-   "House (IN02)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 3,
-  "document_count": 0,
-  "first_seen": "2026-04-06",
-  "last_seen": "2026-10-20",
   "positions": []
  },
  {
