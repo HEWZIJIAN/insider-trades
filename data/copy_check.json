@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:02:31+00:00",
+ "generated_at": "2026-12-18T17:26:13+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -4226,11 +4226,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-16",
-     "price": 77.18,
-     "return_pct": -7.37,
+     "as_of": "2026-12-17",
+     "price": 76.73,
+     "return_pct": -7.91,
      "benchmark_return_pct": -2.67,
-     "excess_pct": -4.7
+     "excess_pct": -5.24
     }
    }
   },
@@ -4426,11 +4426,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-16",
-     "price": 1393.54,
-     "return_pct": -3.57,
+     "as_of": "2026-12-17",
+     "price": 1401.25,
+     "return_pct": -3.03,
      "benchmark_return_pct": -2.67,
-     "excess_pct": -0.9
+     "excess_pct": -0.36
     }
    }
   },
@@ -4666,11 +4666,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-16",
-     "price": 77.18,
-     "return_pct": -7.37,
+     "as_of": "2026-12-17",
+     "price": 76.73,
+     "return_pct": -7.91,
      "benchmark_return_pct": -2.67,
-     "excess_pct": -4.7
+     "excess_pct": -5.24
     }
    }
   },
