@@ -1253,6 +1253,42 @@
   "positions": []
  },
  {
+  "person_id": "binderbauer-michl",
+  "name": "Binderbauer Michl",
+  "roles": [
+   "Director, Co-Chief Executive Officer @ DJT"
+  ],
+  "sources": [
+   "sec_form4"
+  ],
+  "trade_count": 7,
+  "document_count": 0,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "positions": [
+   {
+    "ticker": "DJT",
+    "security": "Common Stock",
+    "security_kind": "non-derivative",
+    "shares_owned": 270830.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040350/0001437749-26-040350-index.htm"
+   },
+   {
+    "ticker": "DJT",
+    "security": "Stock Option (Right to Buy)",
+    "security_kind": "derivative",
+    "shares_owned": 1952068.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040350/0001437749-26-040350-index.htm"
+   }
+  ]
+ },
+ {
   "person_id": "tony-wied-wi08",
   "name": "Tony Wied",
   "roles": [
@@ -1296,6 +1332,42 @@
   "first_seen": "2025-05-14",
   "last_seen": "2025-05-14",
   "positions": []
+ },
+ {
+  "person_id": "toretta-jonathan-paul",
+  "name": "Toretta Jonathan Paul",
+  "roles": [
+   "Chief Dev. Officer/CEO, TAE Gl @ DJT"
+  ],
+  "sources": [
+   "sec_form4"
+  ],
+  "trade_count": 6,
+  "document_count": 0,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "positions": [
+   {
+    "ticker": "DJT",
+    "security": "Common Stock",
+    "security_kind": "non-derivative",
+    "shares_owned": 27783.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040352/0001437749-26-040352-index.htm"
+   },
+   {
+    "ticker": "DJT",
+    "security": "Stock Option (Right to Buy)",
+    "security_kind": "derivative",
+    "shares_owned": 1084743.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040352/0001437749-26-040352-index.htm"
+   }
+  ]
  },
  {
   "person_id": "mcgurn-kevin",
@@ -2109,6 +2181,110 @@
     "as_of_disclosure_date": "2021-09-10",
     "ownership": "I",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000110465921114761/0001104659-21-114761-index.htm"
+   }
+  ]
+ },
+ {
+  "person_id": "burgher-cedric-w",
+  "name": "BURGHER CEDRIC W.",
+  "roles": [
+   "Chief Financial Officer @ DJT"
+  ],
+  "sources": [
+   "sec_form4"
+  ],
+  "trade_count": 1,
+  "document_count": 0,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "positions": [
+   {
+    "ticker": "DJT",
+    "security": "Common Stock",
+    "security_kind": "non-derivative",
+    "shares_owned": 773111.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040354/0001437749-26-040354-index.htm"
+   }
+  ]
+ },
+ {
+  "person_id": "taylor-darrell-wayne",
+  "name": "Taylor Darrell Wayne",
+  "roles": [
+   "General Counsel @ DJT"
+  ],
+  "sources": [
+   "sec_form4"
+  ],
+  "trade_count": 1,
+  "document_count": 0,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "positions": [
+   {
+    "ticker": "DJT",
+    "security": "Common Stock",
+    "security_kind": "non-derivative",
+    "shares_owned": 386555.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040353/0001437749-26-040353-index.htm"
+   }
+  ]
+ },
+ {
+  "person_id": "ferreira-sonet",
+  "name": "Ferreira Sonet",
+  "roles": [
+   "Chief Accounting Officer @ DJT"
+  ],
+  "sources": [
+   "sec_form4"
+  ],
+  "trade_count": 1,
+  "document_count": 0,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "positions": [
+   {
+    "ticker": "DJT",
+    "security": "Common Stock",
+    "security_kind": "non-derivative",
+    "shares_owned": 144958.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040351/0001437749-26-040351-index.htm"
+   }
+  ]
+ },
+ {
+  "person_id": "woodbury-jeffrey-j",
+  "name": "Woodbury Jeffrey J",
+  "roles": [
+   "President/COO @ DJT"
+  ],
+  "sources": [
+   "sec_form4"
+  ],
+  "trade_count": 1,
+  "document_count": 0,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "positions": [
+   {
+    "ticker": "DJT",
+    "security": "Common Stock",
+    "security_kind": "non-derivative",
+    "shares_owned": 869750.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-18",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040348/0001437749-26-040348-index.htm"
    }
   ]
  },
