@@ -300,36 +300,6 @@
   "positions": []
  },
  {
-  "person_id": "world-liberty-financial-multisig",
-  "name": "World Liberty Financial (multisig)",
-  "roles": [
-   "Wallet on ethereum"
-  ],
-  "sources": [
-   "crypto"
-  ],
-  "trade_count": 50,
-  "document_count": 0,
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
-  "positions": []
- },
- {
-  "person_id": "donald-trump-labelled-wallet",
-  "name": "Donald Trump (labelled wallet)",
-  "roles": [
-   "Wallet on ethereum"
-  ],
-  "sources": [
-   "crypto"
-  ],
-  "trade_count": 50,
-  "document_count": 0,
-  "first_seen": "2026-05-16",
-  "last_seen": "2026-12-01",
-  "positions": []
- },
- {
   "person_id": "dan-newhouse-wa04",
   "name": "Dan Newhouse",
   "roles": [
