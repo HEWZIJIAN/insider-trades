@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:17:42+00:00",
+ "generated_at": "2026-12-19T00:49:12+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -58,7 +58,7 @@
      "n": 518,
      "win_rate_vs_benchmark_pct": 43.8,
      "avg_return_pct": 1.58,
-     "avg_excess_pct": 0.38,
+     "avg_excess_pct": 0.39,
      "median_excess_pct": -2.69
     }
    }
@@ -2138,11 +2138,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-17",
-     "price": 26.69,
-     "return_pct": 5.2,
+     "as_of": "2026-12-18",
+     "price": 27.32,
+     "return_pct": 7.69,
      "benchmark_return_pct": 3.3,
-     "excess_pct": 1.9
+     "excess_pct": 4.39
     }
    }
   },
@@ -2462,11 +2462,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-17",
-     "price": 149.7,
-     "return_pct": 0.12,
+     "as_of": "2026-12-18",
+     "price": 148.82,
+     "return_pct": -0.47,
      "benchmark_return_pct": 3.11,
-     "excess_pct": -2.99
+     "excess_pct": -3.58
     }
    }
   },
@@ -2642,11 +2642,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-17",
-     "price": 8.45,
-     "return_pct": 9.17,
+     "as_of": "2026-12-18",
+     "price": 8.35,
+     "return_pct": 7.88,
      "benchmark_return_pct": 3.11,
-     "excess_pct": 6.06
+     "excess_pct": 4.77
     }
    }
   },
@@ -2930,11 +2930,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-17",
-     "price": 349.76,
-     "return_pct": 17.13,
+     "as_of": "2026-12-18",
+     "price": 354.25,
+     "return_pct": 18.63,
      "benchmark_return_pct": 3.11,
-     "excess_pct": 14.02
+     "excess_pct": 15.52
     }
    }
   },
@@ -3218,11 +3218,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-17",
-     "price": 31.28,
-     "return_pct": 0.03,
+     "as_of": "2026-12-18",
+     "price": 31.18,
+     "return_pct": -0.29,
      "benchmark_return_pct": 3.11,
-     "excess_pct": -3.08
+     "excess_pct": -3.4
     }
    }
   },
