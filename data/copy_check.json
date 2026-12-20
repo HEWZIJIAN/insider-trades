@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:46:44+00:00",
+ "generated_at": "2026-12-20T01:41:32+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -3326,11 +3326,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-17",
-     "price": 44.0,
-     "return_pct": -1.81,
+     "as_of": "2026-12-18",
+     "price": 43.89,
+     "return_pct": -2.05,
      "benchmark_return_pct": 4.3,
-     "excess_pct": -6.11
+     "excess_pct": -6.35
     }
    }
   },
