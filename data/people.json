@@ -210,21 +210,6 @@
   "positions": []
  },
  {
-  "person_id": "dan-newhouse-wa04",
-  "name": "Dan Newhouse",
-  "roles": [
-   "House (WA04)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 77,
-  "document_count": 0,
-  "first_seen": "2026-01-02",
-  "last_seen": "2026-12-11",
-  "positions": []
- },
- {
   "person_id": "sheri-biggs-sc03",
   "name": "Sheri Biggs",
   "roles": [
@@ -312,6 +297,21 @@
   "document_count": 0,
   "first_seen": "2025-12-18",
   "last_seen": "2026-11-01",
+  "positions": []
+ },
+ {
+  "person_id": "dan-newhouse-wa04",
+  "name": "Dan Newhouse",
+  "roles": [
+   "House (WA04)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 50,
+  "document_count": 0,
+  "first_seen": "2026-01-02",
+  "last_seen": "2026-07-10",
   "positions": []
  },
  {
@@ -540,21 +540,6 @@
   "positions": []
  },
  {
-  "person_id": "diana-harshbarger-tn01",
-  "name": "Diana Harshbarger",
-  "roles": [
-   "House (TN01)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 0,
-  "document_count": 24,
-  "first_seen": "2026-05-06",
-  "last_seen": "2026-12-14",
-  "positions": []
- },
- {
   "person_id": "lloyd-doggett-tx37",
   "name": "Lloyd Doggett",
   "roles": [
@@ -624,6 +609,21 @@
   "document_count": 0,
   "first_seen": "2025-12-30",
   "last_seen": "2026-12-08",
+  "positions": []
+ },
+ {
+  "person_id": "diana-harshbarger-tn01",
+  "name": "Diana Harshbarger",
+  "roles": [
+   "House (TN01)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 0,
+  "document_count": 21,
+  "first_seen": "2026-05-06",
+  "last_seen": "2026-11-23",
   "positions": []
  },
  {
@@ -1319,6 +1319,42 @@
   "positions": []
  },
  {
+  "person_id": "schwab-michael-b",
+  "name": "SCHWAB MICHAEL B",
+  "roles": [
+   "Director @ DJT"
+  ],
+  "sources": [
+   "sec_form4"
+  ],
+  "trade_count": 6,
+  "document_count": 0,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "positions": [
+   {
+    "ticker": "DJT",
+    "security": "Common Stock",
+    "security_kind": "non-derivative",
+    "shares_owned": 1352.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-21",
+    "ownership": "I",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040467/0001437749-26-040467-index.htm"
+   },
+   {
+    "ticker": "DJT",
+    "security": "Stock Option (Right to Buy)",
+    "security_kind": "derivative",
+    "shares_owned": 271797.0,
+    "as_of_trade_date": "2026-12-16",
+    "as_of_disclosure_date": "2026-12-21",
+    "ownership": "D",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040467/0001437749-26-040467-index.htm"
+   }
+  ]
+ },
+ {
   "person_id": "toretta-jonathan-paul",
   "name": "Toretta Jonathan Paul",
   "roles": [
@@ -1797,51 +1833,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000147450624000146/0001474506-24-000146-index.htm"
    }
   ]
- },
- {
-  "person_id": "david-kustoff-tn08",
-  "name": "David Kustoff",
-  "roles": [
-   "House (TN08)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 1,
-  "document_count": 1,
-  "first_seen": "2026-10-12",
-  "last_seen": "2026-12-16",
-  "positions": []
- },
- {
-  "person_id": "nicole-malliotakis-ny11",
-  "name": "Nicole Malliotakis",
-  "roles": [
-   "House (NY11)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 0,
-  "document_count": 2,
-  "first_seen": "2026-07-14",
-  "last_seen": "2026-12-14",
-  "positions": []
- },
- {
-  "person_id": "john-james-mi10",
-  "name": "John James",
-  "roles": [
-   "House (MI10)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 2,
-  "document_count": 0,
-  "first_seen": "2026-06-12",
-  "last_seen": "2026-11-19",
-  "positions": []
  },
  {
   "person_id": "jennifer-mcclellan-va04",
@@ -2349,6 +2340,21 @@
   "positions": []
  },
  {
+  "person_id": "david-kustoff-tn08",
+  "name": "David Kustoff",
+  "roles": [
+   "House (TN08)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 1,
+  "document_count": 0,
+  "first_seen": "2026-10-12",
+  "last_seen": "2026-10-12",
+  "positions": []
+ },
+ {
   "person_id": "vince-fong-ca20",
   "name": "Vince Fong",
   "roles": [
@@ -2421,6 +2427,21 @@
   "document_count": 1,
   "first_seen": "2026-07-21",
   "last_seen": "2026-07-21",
+  "positions": []
+ },
+ {
+  "person_id": "nicole-malliotakis-ny11",
+  "name": "Nicole Malliotakis",
+  "roles": [
+   "House (NY11)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 0,
+  "document_count": 1,
+  "first_seen": "2026-07-14",
+  "last_seen": "2026-07-14",
   "positions": []
  },
  {
@@ -2534,6 +2555,21 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926021433/0001437749-26-021433-index.htm"
    }
   ]
+ },
+ {
+  "person_id": "john-james-mi10",
+  "name": "John James",
+  "roles": [
+   "House (MI10)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 1,
+  "document_count": 0,
+  "first_seen": "2026-06-12",
+  "last_seen": "2026-06-12",
+  "positions": []
  },
  {
   "person_id": "earl-leroy-carter-ga01",
