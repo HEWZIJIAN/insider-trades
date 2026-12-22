@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:06:31+00:00",
+ "generated_at": "2026-12-22T06:31:45+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -17,8 +17,8 @@
   "disclaimer": "A backtest of public filings, not investment advice. Amounts are disclosed as ranges, so position sizing cannot be reproduced."
  },
  "counts": {
-  "eligible_buys": 1747,
-  "measured": 1706,
+  "eligible_buys": 1766,
+  "measured": 1725,
   "unmeasurable": 41
  },
  "people": [
@@ -310,6 +310,47 @@
    }
   },
   {
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "measured_buys": 40,
+   "underlying_filing_rows": 40,
+   "distinct_baseline_dates": 3,
+   "by_horizon": {
+    "d7": {
+     "status": "ok",
+     "n": 40,
+     "win_rate_vs_benchmark_pct": 60.0,
+     "avg_return_pct": 4.25,
+     "avg_excess_pct": 2.07,
+     "median_excess_pct": 1.86
+    },
+    "d30": {
+     "status": "ok",
+     "n": 22,
+     "win_rate_vs_benchmark_pct": 45.5,
+     "avg_return_pct": 0.65,
+     "avg_excess_pct": -0.94,
+     "median_excess_pct": -1.12
+    },
+    "d90": {
+     "status": "ok",
+     "n": 22,
+     "win_rate_vs_benchmark_pct": 31.8,
+     "avg_return_pct": -4.84,
+     "avg_excess_pct": -4.87,
+     "median_excess_pct": -6.68
+    },
+    "today": {
+     "status": "ok",
+     "n": 40,
+     "win_rate_vs_benchmark_pct": 52.5,
+     "avg_return_pct": 5.5,
+     "avg_excess_pct": 2.42,
+     "median_excess_pct": 1.34
+    }
+   }
+  },
+  {
    "person_id": "julie-johnson-tx32",
    "person": "Julie Johnson",
    "measured_buys": 37,
@@ -590,50 +631,9 @@
      "status": "ok",
      "n": 22,
      "win_rate_vs_benchmark_pct": 50.0,
-     "avg_return_pct": -2.97,
-     "avg_excess_pct": -2.36,
+     "avg_return_pct": -2.81,
+     "avg_excess_pct": -2.2,
      "median_excess_pct": -3.11
-    }
-   }
-  },
-  {
-   "person_id": "dan-newhouse-wa04",
-   "person": "Dan Newhouse",
-   "measured_buys": 22,
-   "underlying_filing_rows": 22,
-   "distinct_baseline_dates": 2,
-   "by_horizon": {
-    "d7": {
-     "status": "ok",
-     "n": 22,
-     "win_rate_vs_benchmark_pct": 54.5,
-     "avg_return_pct": 0.28,
-     "avg_excess_pct": 0.31,
-     "median_excess_pct": 0.66
-    },
-    "d30": {
-     "status": "ok",
-     "n": 22,
-     "win_rate_vs_benchmark_pct": 45.5,
-     "avg_return_pct": 0.65,
-     "avg_excess_pct": -0.94,
-     "median_excess_pct": -1.12
-    },
-    "d90": {
-     "status": "ok",
-     "n": 22,
-     "win_rate_vs_benchmark_pct": 31.8,
-     "avg_return_pct": -4.84,
-     "avg_excess_pct": -4.87,
-     "median_excess_pct": -6.68
-    },
-    "today": {
-     "status": "ok",
-     "n": 22,
-     "win_rate_vs_benchmark_pct": 40.9,
-     "avg_return_pct": 2.57,
-     "avg_excess_pct": 0.96,
-     "median_excess_pct": -7.83
     }
    }
   },
@@ -1456,6 +1456,35 @@
    }
   },
   {
+   "person_id": "john-james-mi10",
+   "person": "John James",
+   "measured_buys": 2,
+   "underlying_filing_rows": 2,
+   "distinct_baseline_dates": 2,
+   "by_horizon": {
+    "d7": {
+     "status": "insufficient_data",
+     "n": 2,
+     "needed": 5
+    },
+    "d30": {
+     "status": "insufficient_data",
+     "n": 2,
+     "needed": 5
+    },
+    "d90": {
+     "status": "insufficient_data",
+     "n": 1,
+     "needed": 5
+    },
+    "today": {
+     "status": "insufficient_data",
+     "n": 2,
+     "needed": 5
+    }
+   }
+  },
+  {
    "person_id": "william-r-keating-ma09",
    "person": "William R. Keating",
    "measured_buys": 2,
@@ -1748,35 +1777,6 @@
   {
    "person_id": "daniel-meuser-pa09",
    "person": "Daniel Meuser",
-   "measured_buys": 1,
-   "underlying_filing_rows": 1,
-   "distinct_baseline_dates": 1,
-   "by_horizon": {
-    "d7": {
-     "status": "insufficient_data",
-     "n": 1,
-     "needed": 5
-    },
-    "d30": {
-     "status": "insufficient_data",
-     "n": 1,
-     "needed": 5
-    },
-    "d90": {
-     "status": "insufficient_data",
-     "n": 1,
-     "needed": 5
-    },
-    "today": {
-     "status": "insufficient_data",
-     "n": 1,
-     "needed": 5
-    }
-   }
-  },
-  {
-   "person_id": "john-james-mi10",
-   "person": "John James",
    "measured_buys": 1,
    "underlying_filing_rows": 1,
    "distinct_baseline_dates": 1,
@@ -2143,6 +2143,726 @@
      "return_pct": 7.69,
      "benchmark_return_pct": 5.08,
      "excess_pct": 2.61
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-9",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "ADSK",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 225.81,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 222.76,
+     "return_pct": -1.35,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -6.23
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 222.76,
+     "return_pct": -1.35,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -6.23
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-8",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "AMAT",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 297.27,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 317.75,
+     "return_pct": 6.89,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 2.01
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 317.75,
+     "return_pct": 6.89,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 2.01
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-6",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "AXP",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 300.11,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 299.53,
+     "return_pct": -0.19,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -5.07
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 299.53,
+     "return_pct": -0.19,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -5.07
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-5",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "AEE",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 105.78,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 107.18,
+     "return_pct": 1.32,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -3.56
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 107.18,
+     "return_pct": 1.32,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -3.56
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-4",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "ALB",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 78.18,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 81.28,
+     "return_pct": 3.97,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -0.91
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 81.28,
+     "return_pct": 3.97,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -0.91
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-3",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "AMD",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 408.5,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 504.94,
+     "return_pct": 23.61,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 18.73
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 504.94,
+     "return_pct": 23.61,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 18.73
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-26",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "VRT",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 170.58,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 195.08,
+     "return_pct": 14.36,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 9.48
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 195.08,
+     "return_pct": 14.36,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 9.48
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-23",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "NVDA",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 123.62,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 141.44,
+     "return_pct": 14.42,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 9.54
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 141.44,
+     "return_pct": 14.42,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 9.54
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-20",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "GEV",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 703.58,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 822.17,
+     "return_pct": 16.86,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 11.98
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 822.17,
+     "return_pct": 16.86,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 11.98
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-2",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "AEIS",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 207.34,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 231.38,
+     "return_pct": 11.59,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 6.71
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 231.38,
+     "return_pct": 11.59,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 6.71
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-18",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "ETN",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 317.45,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 337.04,
+     "return_pct": 6.17,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 1.29
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 337.04,
+     "return_pct": 6.17,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 1.29
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-17",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "DELL",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 298.61,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 354.25,
+     "return_pct": 18.63,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 13.75
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 354.25,
+     "return_pct": 18.63,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 13.75
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-16",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "DECK",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 76.06,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 75.68,
+     "return_pct": -0.5,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -5.38
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 75.68,
+     "return_pct": -0.5,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -5.38
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-14",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "CEG",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 235.7,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 273.67,
+     "return_pct": 16.11,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 11.23
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 273.67,
+     "return_pct": 16.11,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 11.23
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-13",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "CAT",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 532.2,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 581.44,
+     "return_pct": 9.25,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 4.37
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 581.44,
+     "return_pct": 9.25,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 4.37
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-12",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "AVGO",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 348.12,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 399.79,
+     "return_pct": 14.84,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 9.96
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 399.79,
+     "return_pct": 14.84,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 9.96
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-11",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "BKNG",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 151.4,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 151.25,
+     "return_pct": -0.1,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -4.98
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 151.25,
+     "return_pct": -0.1,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": -4.98
+    }
+   }
+  },
+  {
+   "trade_id": "house-20038037-10",
+   "person_id": "dan-newhouse-wa04",
+   "person": "Dan Newhouse",
+   "ticker": "BKR",
+   "asset_class": "equity",
+   "disclosure_date": "2026-12-11",
+   "trade_date": "2026-12-11",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-14",
+   "baseline_price": 44.62,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 48.08,
+     "return_pct": 7.75,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 2.87
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 48.08,
+     "return_pct": 7.75,
+     "benchmark_return_pct": 4.88,
+     "excess_pct": 2.87
     }
    }
   },
@@ -4058,11 +4778,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 119.17,
-     "return_pct": 17.48,
+     "as_of": "2026-12-21",
+     "price": 119.34,
+     "return_pct": 17.65,
      "benchmark_return_pct": -1.04,
-     "excess_pct": 18.52
+     "excess_pct": 18.69
     }
    }
   },
@@ -4178,11 +4898,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 409.15,
-     "return_pct": 2.73,
+     "as_of": "2026-12-21",
+     "price": 422.12,
+     "return_pct": 5.99,
      "benchmark_return_pct": -1.04,
-     "excess_pct": 3.77
+     "excess_pct": 7.03
     }
    }
   },
@@ -5183,6 +5903,50 @@
      "return_pct": 2.86,
      "benchmark_return_pct": 1.27,
      "excess_pct": 1.59
+    }
+   }
+  },
+  {
+   "trade_id": "house-20036884-1",
+   "person_id": "john-james-mi10",
+   "person": "John James",
+   "ticker": "ANT",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-19",
+   "trade_date": "2026-11-19",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-11-20",
+   "baseline_price": 88.91,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-11-27",
+     "price": 91.88,
+     "return_pct": 3.34,
+     "benchmark_return_pct": 5.58,
+     "excess_pct": -2.24
+    },
+    "d30": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 155.07,
+     "return_pct": 74.41,
+     "benchmark_return_pct": 5.45,
+     "excess_pct": 68.96
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-18",
+     "price": 155.07,
+     "return_pct": 74.41,
+     "benchmark_return_pct": 6.04,
+     "excess_pct": 68.37
     }
    }
   },
