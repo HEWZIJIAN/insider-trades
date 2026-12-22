@@ -150,6 +150,21 @@
   "positions": []
  },
  {
+  "person_id": "jared-moskowitz-fl23",
+  "name": "Jared Moskowitz",
+  "roles": [
+   "House (FL23)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 121,
+  "document_count": 0,
+  "first_seen": "2025-12-31",
+  "last_seen": "2026-11-30",
+  "positions": []
+ },
+ {
   "person_id": "zinberg-joel",
   "name": "Zinberg, Joel",
   "roles": [
@@ -177,21 +192,6 @@
   "document_count": 0,
   "first_seen": "2025-01-21",
   "last_seen": "2026-11-16",
-  "positions": []
- },
- {
-  "person_id": "jared-moskowitz-fl23",
-  "name": "Jared Moskowitz",
-  "roles": [
-   "House (FL23)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 84,
-  "document_count": 0,
-  "first_seen": "2025-12-31",
-  "last_seen": "2026-07-31",
   "positions": []
  },
  {

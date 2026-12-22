@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:32:23+00:00",
+ "generated_at": "2026-12-22T20:41:19+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -17,9 +17,9 @@
   "disclaimer": "A backtest of public filings, not investment advice. Amounts are disclosed as ranges, so position sizing cannot be reproduced."
  },
  "counts": {
-  "eligible_buys": 1766,
-  "measured": 1725,
-  "unmeasurable": 41
+  "eligible_buys": 1792,
+  "measured": 1750,
+  "unmeasurable": 42
  },
  "people": [
   {
@@ -319,10 +319,10 @@
     "d7": {
      "status": "ok",
      "n": 40,
-     "win_rate_vs_benchmark_pct": 60.0,
-     "avg_return_pct": 4.26,
-     "avg_excess_pct": 2.08,
-     "median_excess_pct": 1.86
+     "win_rate_vs_benchmark_pct": 62.5,
+     "avg_return_pct": 4.35,
+     "avg_excess_pct": 2.17,
+     "median_excess_pct": 1.98
     },
     "d30": {
      "status": "ok",
@@ -343,10 +343,51 @@
     "today": {
      "status": "ok",
      "n": 40,
-     "win_rate_vs_benchmark_pct": 52.5,
-     "avg_return_pct": 5.51,
-     "avg_excess_pct": 2.44,
-     "median_excess_pct": 1.34
+     "win_rate_vs_benchmark_pct": 55.0,
+     "avg_return_pct": 5.61,
+     "avg_excess_pct": 2.53,
+     "median_excess_pct": 1.7
+    }
+   }
+  },
+  {
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "measured_buys": 39,
+   "underlying_filing_rows": 74,
+   "distinct_baseline_dates": 6,
+   "by_horizon": {
+    "d7": {
+     "status": "ok",
+     "n": 39,
+     "win_rate_vs_benchmark_pct": 51.3,
+     "avg_return_pct": 1.34,
+     "avg_excess_pct": 0.68,
+     "median_excess_pct": 0.09
+    },
+    "d30": {
+     "status": "ok",
+     "n": 27,
+     "win_rate_vs_benchmark_pct": 22.2,
+     "avg_return_pct": -0.77,
+     "avg_excess_pct": -6.16,
+     "median_excess_pct": -5.55
+    },
+    "d90": {
+     "status": "ok",
+     "n": 27,
+     "win_rate_vs_benchmark_pct": 48.1,
+     "avg_return_pct": 9.55,
+     "avg_excess_pct": 2.22,
+     "median_excess_pct": -1.76
+    },
+    "today": {
+     "status": "ok",
+     "n": 39,
+     "win_rate_vs_benchmark_pct": 43.6,
+     "avg_return_pct": 9.42,
+     "avg_excess_pct": 5.36,
+     "median_excess_pct": -1.42
     }
    }
   },
@@ -470,47 +511,6 @@
      "avg_return_pct": 48.02,
      "avg_excess_pct": 25.93,
      "median_excess_pct": 7.72
-    }
-   }
-  },
-  {
-   "person_id": "jared-moskowitz-fl23",
-   "person": "Jared Moskowitz",
-   "measured_buys": 27,
-   "underlying_filing_rows": 49,
-   "distinct_baseline_dates": 5,
-   "by_horizon": {
-    "d7": {
-     "status": "ok",
-     "n": 27,
-     "win_rate_vs_benchmark_pct": 33.3,
-     "avg_return_pct": 0.83,
-     "avg_excess_pct": -1.02,
-     "median_excess_pct": -1.28
-    },
-    "d30": {
-     "status": "ok",
-     "n": 27,
-     "win_rate_vs_benchmark_pct": 22.2,
-     "avg_return_pct": -0.77,
-     "avg_excess_pct": -6.16,
-     "median_excess_pct": -5.55
-    },
-    "d90": {
-     "status": "ok",
-     "n": 27,
-     "win_rate_vs_benchmark_pct": 48.1,
-     "avg_return_pct": 9.55,
-     "avg_excess_pct": 2.22,
-     "median_excess_pct": -1.76
-    },
-    "today": {
-     "status": "ok",
-     "n": 27,
-     "win_rate_vs_benchmark_pct": 37.0,
-     "avg_return_pct": 11.18,
-     "avg_excess_pct": 4.85,
-     "median_excess_pct": -3.02
     }
    }
   },
@@ -2162,11 +2162,11 @@
    "horizons": {
     "d7": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 222.76,
-     "return_pct": -1.35,
+     "as_of": "2026-12-21",
+     "price": 215.97,
+     "return_pct": -4.36,
      "benchmark_return_pct": 4.88,
-     "excess_pct": -6.23
+     "excess_pct": -9.24
     },
     "d30": {
      "status": "pending",
@@ -2178,11 +2178,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 222.76,
-     "return_pct": -1.35,
+     "as_of": "2026-12-21",
+     "price": 215.97,
+     "return_pct": -4.36,
      "benchmark_return_pct": 4.88,
-     "excess_pct": -6.23
+     "excess_pct": -9.24
     }
    }
   },
@@ -2322,11 +2322,11 @@
    "horizons": {
     "d7": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 81.28,
-     "return_pct": 3.97,
+     "as_of": "2026-12-21",
+     "price": 84.24,
+     "return_pct": 7.75,
      "benchmark_return_pct": 4.88,
-     "excess_pct": -0.91
+     "excess_pct": 2.87
     },
     "d30": {
      "status": "pending",
@@ -2338,11 +2338,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 81.28,
-     "return_pct": 3.97,
+     "as_of": "2026-12-21",
+     "price": 84.24,
+     "return_pct": 7.75,
      "benchmark_return_pct": 4.88,
-     "excess_pct": -0.91
+     "excess_pct": 2.87
     }
    }
   },
@@ -2682,11 +2682,11 @@
    "horizons": {
     "d7": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 273.67,
-     "return_pct": 16.11,
+     "as_of": "2026-12-21",
+     "price": 280.73,
+     "return_pct": 19.1,
      "benchmark_return_pct": 4.88,
-     "excess_pct": 11.23
+     "excess_pct": 14.22
     },
     "d30": {
      "status": "pending",
@@ -2698,11 +2698,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 273.67,
-     "return_pct": 16.11,
+     "as_of": "2026-12-21",
+     "price": 280.73,
+     "return_pct": 19.1,
      "benchmark_return_pct": 4.88,
-     "excess_pct": 11.23
+     "excess_pct": 14.22
     }
    }
   },
@@ -5747,6 +5747,1021 @@
    }
   },
   {
+   "trade_id": "house-20037985-6",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "ANT",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 110.76,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 116.8,
+     "return_pct": 5.45,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 7.44
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 148.5,
+     "return_pct": 34.07,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 35.09
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-5",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "ANT",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 110.76,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 116.8,
+     "return_pct": 5.45,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 7.44
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 148.5,
+     "return_pct": 34.07,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 35.09
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-33",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "TRV",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 400.06,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 408.5,
+     "return_pct": 2.11,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 4.1
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 379.08,
+     "return_pct": -5.24,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -4.22
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-32",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "SPCX",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 137.5,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 135.13,
+     "return_pct": -1.72,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 0.27
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 151.77,
+     "return_pct": 10.38,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 11.4
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-27",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "SEIC",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 104.69,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 107.52,
+     "return_pct": 2.7,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 4.69
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 99.28,
+     "return_pct": -5.17,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -4.15
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-25",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "PANW",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 397.57,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 471.11,
+     "return_pct": 18.5,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 20.49
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 493.26,
+     "return_pct": 24.07,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 25.09
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-24",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "PANW",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 397.57,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 471.11,
+     "return_pct": 18.5,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 20.49
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 493.26,
+     "return_pct": 24.07,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 25.09
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-17",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "KO",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 93.98,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 97.05,
+     "return_pct": 3.27,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 5.26
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 92.78,
+     "return_pct": -1.28,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -0.26
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-14",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "CASY",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-27",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 691.55,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 720.5,
+     "return_pct": 4.19,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 6.18
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 757.97,
+     "return_pct": 9.6,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 10.62
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-7",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "ANT",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-25",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 110.76,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 116.8,
+     "return_pct": 5.45,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 7.44
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 148.5,
+     "return_pct": 34.07,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 35.09
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-34",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "TRV",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-25",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 400.06,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 408.5,
+     "return_pct": 2.11,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 4.1
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 379.08,
+     "return_pct": -5.24,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -4.22
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-31",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "SPCX",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-25",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 137.5,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 135.13,
+     "return_pct": -1.72,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 0.27
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 151.77,
+     "return_pct": 10.38,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 11.4
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-30",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "SPCX",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-25",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 137.5,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 135.13,
+     "return_pct": -1.72,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 0.27
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 151.77,
+     "return_pct": 10.38,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 11.4
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-29",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "SEIC",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-25",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 104.69,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 107.52,
+     "return_pct": 2.7,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 4.69
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 99.28,
+     "return_pct": -5.17,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -4.15
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-15",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "CTAS",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-25",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 224.15,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 221.75,
+     "return_pct": -1.07,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 0.92
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 223.06,
+     "return_pct": -0.49,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 0.53
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-13",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "CASY",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-25",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 691.55,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 720.5,
+     "return_pct": 4.19,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 6.18
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 757.97,
+     "return_pct": 9.6,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 10.62
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-36",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "TRV",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-20",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 400.06,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 408.5,
+     "return_pct": 2.11,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 4.1
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 379.08,
+     "return_pct": -5.24,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -4.22
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-35",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "TRV",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-20",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 400.06,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 408.5,
+     "return_pct": 2.11,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 4.1
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 379.08,
+     "return_pct": -5.24,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -4.22
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-28",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "SEIC",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-20",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 104.69,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 107.52,
+     "return_pct": 2.7,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 4.69
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 99.28,
+     "return_pct": -5.17,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -4.15
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-16",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "KO",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-20",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 93.98,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 97.05,
+     "return_pct": 3.27,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 5.26
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 92.78,
+     "return_pct": -1.28,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -0.26
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-12",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "CASY",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-20",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 691.55,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 720.5,
+     "return_pct": 4.19,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 6.18
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 757.97,
+     "return_pct": 9.6,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 10.62
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-4",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "AXP",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-06",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 314.51,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 309.88,
+     "return_pct": -1.47,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 0.52
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 299.53,
+     "return_pct": -4.76,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -3.74
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-23",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "MNST",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-06",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 42.46,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 43.91,
+     "return_pct": 3.41,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 5.4
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 43.57,
+     "return_pct": 2.61,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 3.63
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-18",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "HCA",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-06",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 466.23,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 466.82,
+     "return_pct": 0.13,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": 2.12
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 492.43,
+     "return_pct": 5.62,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": 6.64
+    }
+   }
+  },
+  {
+   "trade_id": "house-20037985-10",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "BRK.B",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-06",
+   "benchmark": "SPY",
+   "measurable": false,
+   "reason": "no free price history available for BRK.B",
+   "baseline_date": null,
+   "baseline_price": null,
+   "horizons": {}
+  },
+  {
+   "trade_id": "house-20037985-1",
+   "person_id": "jared-moskowitz-fl23",
+   "person": "Jared Moskowitz",
+   "ticker": "GOOG",
+   "asset_class": "equity",
+   "disclosure_date": "2026-11-30",
+   "trade_date": "2026-11-06",
+   "benchmark": "SPY",
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-12-01",
+   "baseline_price": 296.6,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-12-08",
+     "price": 280.06,
+     "return_pct": -5.58,
+     "benchmark_return_pct": -1.99,
+     "excess_pct": -3.59
+    },
+    "d30": {
+     "status": "pending",
+     "detail": "+30d falls in the future"
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-12-21",
+     "price": 285.87,
+     "return_pct": -3.62,
+     "benchmark_return_pct": -1.02,
+     "excess_pct": -2.6
+    }
+   }
+  },
+  {
    "trade_id": "house-20037919-2",
    "person_id": "david-j-taylor-oh02",
    "person": "David J. Taylor",
@@ -5942,11 +6957,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-18",
-     "price": 155.07,
-     "return_pct": 74.41,
+     "as_of": "2026-12-21",
+     "price": 148.5,
+     "return_pct": 67.02,
      "benchmark_return_pct": 6.04,
-     "excess_pct": 68.37
+     "excess_pct": 60.98
     }
    }
   },
