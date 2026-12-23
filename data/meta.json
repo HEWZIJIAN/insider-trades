@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T14:45:31+00:00",
+ "generated_at": "2026-12-23T20:26:28+00:00",
  "counts": {
-  "records": 5078,
-  "parsed_trades": 4935,
+  "records": 8141,
+  "parsed_trades": 7998,
   "linked_documents": 143,
-  "copy_eligible": 3896,
-  "people": 167,
+  "copy_eligible": 6882,
+  "people": 168,
   "by_source": {
-   "house_ptr": 4379,
+   "house_ptr": 7442,
    "sec_form4": 178,
    "oge_278t": 521,
    "crypto": 0
@@ -16,55 +16,55 @@
  "sources": {
   "house_clerk_ptr": {
    "source": "house_clerk_ptr",
-   "last_attempt": "2026-12-23T14:45:15+00:00",
-   "last_success": "2026-12-23T14:45:15+00:00",
+   "last_attempt": "2026-12-23T20:26:12+00:00",
+   "last_success": "2026-12-23T20:26:12+00:00",
    "ok": true,
-   "detail": "532 filings (532 reused), 4302 trades parsed, 77 unparsed, 0 errors",
-   "count": 4302
+   "detail": "535 filings (532 reused), 7365 trades parsed, 77 unparsed, 0 errors",
+   "count": 7365
   },
   "sec_form4": {
    "source": "sec_form4",
-   "last_attempt": "2026-12-23T14:45:15+00:00",
-   "last_success": "2026-12-23T14:45:15+00:00",
+   "last_attempt": "2026-12-23T20:26:12+00:00",
+   "last_success": "2026-12-23T20:26:12+00:00",
    "ok": true,
    "detail": "178 rows (138 filings reused), 36 open-market (P/S), 0 errors",
    "count": 178
   },
   "oge_278t": {
    "source": "oge_278t",
-   "last_attempt": "2026-12-23T14:45:16+00:00",
-   "last_success": "2026-12-23T14:45:16+00:00",
+   "last_attempt": "2026-12-23T20:26:13+00:00",
+   "last_success": "2026-12-23T20:26:13+00:00",
    "ok": true,
    "detail": "83 documents (83 reused), 498 transactions parsed, 23 linked-only, 0 errors",
    "count": 498
   },
   "prices": {
    "source": "prices",
-   "last_attempt": "2026-12-23T14:45:30+00:00",
-   "last_success": "2026-12-23T14:45:30+00:00",
+   "last_attempt": "2026-12-23T20:26:27+00:00",
+   "last_success": "2026-12-23T20:26:27+00:00",
    "ok": true,
    "detail": "equities=True crypto=True",
    "count": null
   },
   "copy_check": {
    "source": "copy_check",
-   "last_attempt": "2026-12-23T07:01:15+00:00",
-   "last_success": "2026-12-23T07:01:15+00:00",
+   "last_attempt": "2026-12-23T14:46:51+00:00",
+   "last_success": "2026-12-23T14:46:51+00:00",
    "ok": true,
    "detail": "1750/1792 eligible buys measured",
    "count": 1750
   },
   "alerts": {
    "source": "alerts",
-   "last_attempt": "2026-12-23T07:01:15+00:00",
-   "last_success": "2026-12-23T07:01:15+00:00",
+   "last_attempt": "2026-12-23T14:46:51+00:00",
+   "last_success": "2026-12-23T14:46:51+00:00",
    "ok": true,
    "detail": "no new trades",
    "count": 0
   },
   "crypto": {
    "source": "crypto",
-   "last_attempt": "2026-12-23T14:45:30+00:00",
+   "last_attempt": "2026-12-23T20:26:27+00:00",
    "last_success": "2026-12-19T19:43:00+00:00",
    "ok": false,
    "detail": "2 wallets, 0 transfers (0 swaps treated as trades, 0 likely airdrop spam); issues: World Liberty Financial (multisig): GET failed after 3 attempts: https://eth.blockscout.com/api/v2/addresses/0x5be9a4959308a0d0c7bc0870e319314d8d957dbb/token-transfers?type=ERC-20; Donald Trump (labelled wallet): GET failed after 3 attempts: https://eth.blockscout.com/api/v2/addresses/0x94845333028b1204fbe14e1278fd4adde46b22ce/token-transfers?type=ERC-20",
