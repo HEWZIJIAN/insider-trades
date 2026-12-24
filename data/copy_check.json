@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:49:06+00:00",
+ "generated_at": "2026-12-24T20:32:18+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -56,10 +56,10 @@
     "today": {
      "status": "ok",
      "n": 1463,
-     "win_rate_vs_benchmark_pct": 37.5,
-     "avg_return_pct": 43.45,
-     "avg_excess_pct": -3.83,
-     "median_excess_pct": -13.32
+     "win_rate_vs_benchmark_pct": 37.8,
+     "avg_return_pct": 43.57,
+     "avg_excess_pct": -3.71,
+     "median_excess_pct": -13.11
     }
    }
   },
@@ -918,9 +918,9 @@
      "status": "ok",
      "n": 12,
      "win_rate_vs_benchmark_pct": 41.7,
-     "avg_return_pct": -5.99,
-     "avg_excess_pct": -10.12,
-     "median_excess_pct": -3.38
+     "avg_return_pct": -5.96,
+     "avg_excess_pct": -10.1,
+     "median_excess_pct": -3.22
     }
    }
   },
@@ -5183,11 +5183,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 80.29,
-     "return_pct": -5.64,
+     "as_of": "2026-12-23",
+     "price": 80.56,
+     "return_pct": -5.32,
      "benchmark_return_pct": -0.6,
-     "excess_pct": -5.04
+     "excess_pct": -4.72
     }
    }
   },
@@ -5223,11 +5223,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 80.29,
-     "return_pct": -5.64,
+     "as_of": "2026-12-23",
+     "price": 80.56,
+     "return_pct": -5.32,
      "benchmark_return_pct": -0.6,
-     "excess_pct": -5.04
+     "excess_pct": -4.72
     }
    }
   },
@@ -6663,11 +6663,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 73.52,
-     "return_pct": -7.53,
+     "as_of": "2026-12-23",
+     "price": 73.88,
+     "return_pct": -7.08,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -6.91
+     "excess_pct": -6.46
     }
    }
   },
@@ -6743,11 +6743,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 78.22,
-     "return_pct": -3.57,
+     "as_of": "2026-12-23",
+     "price": 79.4,
+     "return_pct": -2.12,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -2.95
+     "excess_pct": -1.5
     }
    }
   },
@@ -6903,11 +6903,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 151.74,
-     "return_pct": -2.25,
+     "as_of": "2026-12-23",
+     "price": 152.58,
+     "return_pct": -1.71,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -1.63
+     "excess_pct": -1.09
     }
    }
   },
@@ -6943,11 +6943,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 13.57,
-     "return_pct": -4.91,
+     "as_of": "2026-12-23",
+     "price": 14.01,
+     "return_pct": -1.82,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -4.29
+     "excess_pct": -1.2
     }
    }
   },
@@ -6983,11 +6983,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 12.5,
-     "return_pct": 1.46,
+     "as_of": "2026-12-23",
+     "price": 12.59,
+     "return_pct": 2.19,
      "benchmark_return_pct": -0.62,
-     "excess_pct": 2.08
+     "excess_pct": 2.81
     }
    }
   },
@@ -7023,11 +7023,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 83.78,
-     "return_pct": -7.59,
+     "as_of": "2026-12-23",
+     "price": 84.81,
+     "return_pct": -6.45,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -6.97
+     "excess_pct": -5.83
     }
    }
   },
@@ -7063,11 +7063,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 82.21,
-     "return_pct": -1.23,
+     "as_of": "2026-12-23",
+     "price": 83.6,
+     "return_pct": 0.44,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -0.61
+     "excess_pct": 1.06
     }
    }
   },
@@ -7463,11 +7463,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 78.22,
-     "return_pct": -3.57,
+     "as_of": "2026-12-23",
+     "price": 79.4,
+     "return_pct": -2.12,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -2.95
+     "excess_pct": -1.5
     }
    }
   },
@@ -7543,11 +7543,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.68,
-     "return_pct": 3.04,
+     "as_of": "2026-12-23",
+     "price": 606.11,
+     "return_pct": 2.1,
      "benchmark_return_pct": -0.62,
-     "excess_pct": 3.66
+     "excess_pct": 2.72
     }
    }
   },
@@ -7583,11 +7583,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 42.0,
-     "return_pct": -7.06,
+     "as_of": "2026-12-23",
+     "price": 43.24,
+     "return_pct": -4.32,
      "benchmark_return_pct": -0.62,
-     "excess_pct": -6.44
+     "excess_pct": -3.7
     }
    }
   },
@@ -10682,11 +10682,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 270.18,
-     "return_pct": 6.23,
+     "as_of": "2026-12-23",
+     "price": 278.11,
+     "return_pct": 9.35,
      "benchmark_return_pct": -2.35,
-     "excess_pct": 8.58
+     "excess_pct": 11.7
     }
    }
   },
@@ -10858,11 +10858,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 174.1,
-     "return_pct": -7.48,
+     "as_of": "2026-12-23",
+     "price": 183.29,
+     "return_pct": -2.59,
      "benchmark_return_pct": -2.35,
-     "excess_pct": -5.13
+     "excess_pct": -0.24
     }
    }
   },
@@ -10990,11 +10990,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 25.54,
-     "return_pct": 3.99,
+     "as_of": "2026-12-23",
+     "price": 24.08,
+     "return_pct": -1.95,
      "benchmark_return_pct": -2.35,
-     "excess_pct": 6.34
+     "excess_pct": 0.4
     }
    }
   },
@@ -11078,11 +11078,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 54.99,
-     "return_pct": -11.38,
+     "as_of": "2026-12-23",
+     "price": 56.0,
+     "return_pct": -9.75,
      "benchmark_return_pct": -2.35,
-     "excess_pct": -9.03
+     "excess_pct": -7.4
     }
    }
   },
@@ -11254,11 +11254,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": 5.72,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": 6.84,
      "benchmark_return_pct": -2.35,
-     "excess_pct": 8.07
+     "excess_pct": 9.19
     }
    }
   },
@@ -11386,11 +11386,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.68,
-     "return_pct": 3.02,
+     "as_of": "2026-12-23",
+     "price": 606.11,
+     "return_pct": 2.08,
      "benchmark_return_pct": -2.35,
-     "excess_pct": 5.37
+     "excess_pct": 4.43
     }
    }
   },
@@ -11518,11 +11518,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 135.56,
-     "return_pct": 5.16,
+     "as_of": "2026-12-23",
+     "price": 135.41,
+     "return_pct": 5.04,
      "benchmark_return_pct": -2.35,
-     "excess_pct": 7.51
+     "excess_pct": 7.39
     }
    }
   },
@@ -11650,11 +11650,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 56.87,
-     "return_pct": -8.14,
+     "as_of": "2026-12-23",
+     "price": 58.22,
+     "return_pct": -5.96,
      "benchmark_return_pct": -2.35,
-     "excess_pct": -5.79
+     "excess_pct": -3.61
     }
    }
   },
@@ -11914,11 +11914,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 325.06,
-     "return_pct": -14.21,
+     "as_of": "2026-12-23",
+     "price": 313.49,
+     "return_pct": -17.27,
      "benchmark_return_pct": -2.35,
-     "excess_pct": -11.86
+     "excess_pct": -14.92
     }
    }
   },
@@ -12178,11 +12178,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.6,
-     "return_pct": -2.02,
+     "as_of": "2026-12-23",
+     "price": 164.4,
+     "return_pct": -0.94,
      "benchmark_return_pct": -2.35,
-     "excess_pct": 0.33
+     "excess_pct": 1.41
     }
    }
   },
@@ -15743,11 +15743,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 81.28,
-     "return_pct": 3.62,
+     "as_of": "2026-12-23",
+     "price": 80.92,
+     "return_pct": 3.16,
      "benchmark_return_pct": -3.87,
-     "excess_pct": 7.49
+     "excess_pct": 7.03
     }
    }
   },
@@ -15787,11 +15787,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 183.08,
-     "return_pct": -17.52,
+     "as_of": "2026-12-23",
+     "price": 178.18,
+     "return_pct": -19.72,
      "benchmark_return_pct": -3.87,
-     "excess_pct": -13.65
+     "excess_pct": -15.85
     }
    }
   },
@@ -16051,11 +16051,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 173.27,
-     "return_pct": -25.05,
+     "as_of": "2026-12-23",
+     "price": 172.74,
+     "return_pct": -25.28,
      "benchmark_return_pct": -3.87,
-     "excess_pct": -21.18
+     "excess_pct": -21.41
     }
    }
   },
@@ -16227,11 +16227,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 54.13,
-     "return_pct": 24.12,
+     "as_of": "2026-12-23",
+     "price": 51.38,
+     "return_pct": 17.82,
      "benchmark_return_pct": -3.87,
-     "excess_pct": 27.99
+     "excess_pct": 21.69
     }
    }
   },
@@ -16271,11 +16271,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 310.1,
-     "return_pct": -38.61,
+     "as_of": "2026-12-23",
+     "price": 298.25,
+     "return_pct": -40.95,
      "benchmark_return_pct": -3.87,
-     "excess_pct": -34.74
+     "excess_pct": -37.08
     }
    }
   },
@@ -16315,11 +16315,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.68,
-     "return_pct": -35.31,
+     "as_of": "2026-12-23",
+     "price": 606.11,
+     "return_pct": -35.9,
      "benchmark_return_pct": -3.87,
-     "excess_pct": -31.44
+     "excess_pct": -32.03
     }
    }
   },
@@ -16403,11 +16403,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 12.19,
-     "return_pct": -15.81,
+     "as_of": "2026-12-23",
+     "price": 12.41,
+     "return_pct": -14.3,
      "benchmark_return_pct": -3.87,
-     "excess_pct": -11.94
+     "excess_pct": -10.43
     }
    }
   },
@@ -21496,11 +21496,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 112.0,
-     "return_pct": -9.04,
+     "as_of": "2026-12-23",
+     "price": 113.06,
+     "return_pct": -8.18,
      "benchmark_return_pct": -3.59,
-     "excess_pct": -5.45
+     "excess_pct": -4.59
     }
    }
   },
@@ -21832,11 +21832,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 12.5,
-     "return_pct": -38.12,
+     "as_of": "2026-12-23",
+     "price": 12.45,
+     "return_pct": -38.37,
      "benchmark_return_pct": -3.59,
-     "excess_pct": -34.53
+     "excess_pct": -34.78
     }
    }
   },
@@ -22024,11 +22024,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.59,
-     "return_pct": 3.33,
+     "as_of": "2026-12-23",
+     "price": 14.88,
+     "return_pct": 5.38,
      "benchmark_return_pct": -3.59,
-     "excess_pct": 6.92
+     "excess_pct": 8.97
     }
    }
   },
@@ -22072,11 +22072,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 377.83,
-     "return_pct": 11.57,
+     "as_of": "2026-12-23",
+     "price": 378.84,
+     "return_pct": 11.87,
      "benchmark_return_pct": -3.59,
-     "excess_pct": 15.16
+     "excess_pct": 15.46
     }
    }
   },
@@ -22120,11 +22120,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 90.31,
-     "return_pct": -1.91,
+     "as_of": "2026-12-23",
+     "price": 91.75,
+     "return_pct": -0.35,
      "benchmark_return_pct": -3.59,
-     "excess_pct": 1.68
+     "excess_pct": 3.24
     }
    }
   },
@@ -22168,11 +22168,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 179.52,
-     "return_pct": 27.61,
+     "as_of": "2026-12-23",
+     "price": 188.43,
+     "return_pct": 33.94,
      "benchmark_return_pct": -3.59,
-     "excess_pct": 31.2
+     "excess_pct": 37.53
     }
    }
   },
@@ -22312,11 +22312,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 113.99,
-     "return_pct": -10.07,
+     "as_of": "2026-12-23",
+     "price": 113.89,
+     "return_pct": -10.15,
      "benchmark_return_pct": -3.59,
-     "excess_pct": -6.48
+     "excess_pct": -6.56
     }
    }
   },
@@ -27781,11 +27781,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 135.37,
-     "return_pct": -8.8,
+     "as_of": "2026-12-23",
+     "price": 137.75,
+     "return_pct": -7.2,
      "benchmark_return_pct": -3.07,
-     "excess_pct": -5.73
+     "excess_pct": -4.13
     }
    }
   },
@@ -27973,11 +27973,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 90.31,
-     "return_pct": -0.59,
+     "as_of": "2026-12-23",
+     "price": 91.75,
+     "return_pct": 0.99,
      "benchmark_return_pct": -3.07,
-     "excess_pct": 2.48
+     "excess_pct": 4.06
     }
    }
   },
@@ -28549,11 +28549,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 233.91,
-     "return_pct": -41.4,
+     "as_of": "2026-12-23",
+     "price": 236.22,
+     "return_pct": -40.82,
      "benchmark_return_pct": -3.07,
-     "excess_pct": -38.33
+     "excess_pct": -37.75
     }
    }
   },
@@ -28837,11 +28837,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 140.05,
-     "return_pct": -10.34,
+     "as_of": "2026-12-23",
+     "price": 141.28,
+     "return_pct": -9.55,
      "benchmark_return_pct": -3.07,
-     "excess_pct": -7.27
+     "excess_pct": -6.48
     }
    }
   },
@@ -28933,11 +28933,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 30.5,
-     "return_pct": -15.75,
+     "as_of": "2026-12-23",
+     "price": 30.93,
+     "return_pct": -14.56,
      "benchmark_return_pct": -3.07,
-     "excess_pct": -12.68
+     "excess_pct": -11.49
     }
    }
   },
@@ -29317,11 +29317,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 141.38,
-     "return_pct": -35.73,
+     "as_of": "2026-12-23",
+     "price": 130.3,
+     "return_pct": -40.76,
      "benchmark_return_pct": -3.07,
-     "excess_pct": -32.66
+     "excess_pct": -37.69
     }
    }
   },
@@ -34801,11 +34801,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 242.83,
-     "return_pct": -7.09,
+     "as_of": "2026-12-23",
+     "price": 242.6,
+     "return_pct": -7.17,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -5.57
+     "excess_pct": -5.65
     }
    }
   },
@@ -35281,11 +35281,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 246.51,
-     "return_pct": -7.82,
+     "as_of": "2026-12-23",
+     "price": 247.61,
+     "return_pct": -7.4,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -6.3
+     "excess_pct": -5.88
     }
    }
   },
@@ -35473,11 +35473,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 319.48,
-     "return_pct": -47.64,
+     "as_of": "2026-12-23",
+     "price": 323.34,
+     "return_pct": -47.01,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -46.12
+     "excess_pct": -45.49
     }
    }
   },
@@ -35569,11 +35569,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.83,
-     "return_pct": -7.83,
+     "as_of": "2026-12-23",
+     "price": 33.23,
+     "return_pct": -6.71,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -6.31
+     "excess_pct": -5.19
     }
    }
   },
@@ -35617,11 +35617,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.83,
-     "return_pct": -7.83,
+     "as_of": "2026-12-23",
+     "price": 33.23,
+     "return_pct": -6.71,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -6.31
+     "excess_pct": -5.19
     }
    }
   },
@@ -35713,11 +35713,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 76.63,
-     "return_pct": -34.02,
+     "as_of": "2026-12-23",
+     "price": 75.22,
+     "return_pct": -35.24,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -32.5
+     "excess_pct": -33.72
     }
    }
   },
@@ -35857,11 +35857,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 35.78,
-     "return_pct": 3.2,
+     "as_of": "2026-12-23",
+     "price": 35.84,
+     "return_pct": 3.37,
      "benchmark_return_pct": -1.52,
-     "excess_pct": 4.72
+     "excess_pct": 4.89
     }
    }
   },
@@ -36817,11 +36817,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 19.54,
-     "return_pct": -15.45,
+     "as_of": "2026-12-23",
+     "price": 19.6,
+     "return_pct": -15.19,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -13.93
+     "excess_pct": -13.67
     }
    }
   },
@@ -36913,11 +36913,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 458.63,
-     "return_pct": 34.52,
+     "as_of": "2026-12-23",
+     "price": 465.88,
+     "return_pct": 36.65,
      "benchmark_return_pct": -1.52,
-     "excess_pct": 36.04
+     "excess_pct": 38.17
     }
    }
   },
@@ -37009,11 +37009,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 243.38,
-     "return_pct": -32.7,
+     "as_of": "2026-12-23",
+     "price": 227.73,
+     "return_pct": -37.03,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -31.18
+     "excess_pct": -35.51
     }
    }
   },
@@ -37201,11 +37201,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 96.44,
-     "return_pct": -5.45,
+     "as_of": "2026-12-23",
+     "price": 96.32,
+     "return_pct": -5.57,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -3.93
+     "excess_pct": -4.05
     }
    }
   },
@@ -37345,11 +37345,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 5.55,
-     "return_pct": -67.73,
+     "as_of": "2026-12-23",
+     "price": 5.86,
+     "return_pct": -65.93,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -66.21
+     "excess_pct": -64.41
     }
    }
   },
@@ -37537,11 +37537,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 236.78,
-     "return_pct": -10.49,
+     "as_of": "2026-12-23",
+     "price": 233.08,
+     "return_pct": -11.89,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -8.97
+     "excess_pct": -10.37
     }
    }
   },
@@ -37585,11 +37585,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 82.46,
-     "return_pct": -4.33,
+     "as_of": "2026-12-23",
+     "price": 83.8,
+     "return_pct": -2.77,
      "benchmark_return_pct": -1.52,
-     "excess_pct": -2.81
+     "excess_pct": -1.25
     }
    }
   },
@@ -43774,11 +43774,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 97.73,
-     "return_pct": -7.87,
+     "as_of": "2026-12-23",
+     "price": 100.18,
+     "return_pct": -5.56,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -4.69
+     "excess_pct": -2.38
     }
    }
   },
@@ -43822,11 +43822,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 64.76,
-     "return_pct": 17.68,
+     "as_of": "2026-12-23",
+     "price": 63.78,
+     "return_pct": 15.9,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 20.86
+     "excess_pct": 19.08
     }
    }
   },
@@ -43870,11 +43870,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 25.76,
-     "return_pct": 40.0,
+     "as_of": "2026-12-23",
+     "price": 26.4,
+     "return_pct": 43.48,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 43.18
+     "excess_pct": 46.66
     }
    }
   },
@@ -43918,11 +43918,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 327.53,
-     "return_pct": 31.03,
+     "as_of": "2026-12-23",
+     "price": 324.69,
+     "return_pct": 29.9,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 34.21
+     "excess_pct": 33.08
     }
    }
   },
@@ -44269,11 +44269,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 17.08,
-     "return_pct": -1.67,
+     "as_of": "2026-12-23",
+     "price": 17.39,
+     "return_pct": 0.12,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 1.51
+     "excess_pct": 3.3
     }
    }
   },
@@ -44365,11 +44365,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 39.5,
-     "return_pct": -50.58,
+     "as_of": "2026-12-23",
+     "price": 38.04,
+     "return_pct": -52.41,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -47.4
+     "excess_pct": -49.23
     }
    }
   },
@@ -44893,11 +44893,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 31.09,
-     "return_pct": 13.01,
+     "as_of": "2026-12-23",
+     "price": 30.4,
+     "return_pct": 10.51,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 16.19
+     "excess_pct": 13.69
     }
    }
   },
@@ -45037,11 +45037,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 216.01,
-     "return_pct": 20.69,
+     "as_of": "2026-12-23",
+     "price": 221.82,
+     "return_pct": 23.94,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 23.87
+     "excess_pct": 27.12
     }
    }
   },
@@ -45277,11 +45277,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 19.59,
-     "return_pct": 23.91,
+     "as_of": "2026-12-23",
+     "price": 19.52,
+     "return_pct": 23.47,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 27.09
+     "excess_pct": 26.65
     }
    }
   },
@@ -45325,11 +45325,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 90.31,
-     "return_pct": 10.53,
+     "as_of": "2026-12-23",
+     "price": 91.75,
+     "return_pct": 12.29,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 13.71
+     "excess_pct": 15.47
     }
    }
   },
@@ -45565,11 +45565,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 58.24,
-     "return_pct": 29.31,
+     "as_of": "2026-12-23",
+     "price": 59.42,
+     "return_pct": 31.93,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 32.49
+     "excess_pct": 35.11
     }
    }
   },
@@ -45613,11 +45613,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 71.0,
-     "return_pct": -3.41,
+     "as_of": "2026-12-23",
+     "price": 71.81,
+     "return_pct": -2.31,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -0.23
+     "excess_pct": 0.87
     }
    }
   },
@@ -45757,11 +45757,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 244.31,
-     "return_pct": -33.88,
+     "as_of": "2026-12-23",
+     "price": 226.39,
+     "return_pct": -38.73,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -30.7
+     "excess_pct": -35.55
     }
    }
   },
@@ -45901,11 +45901,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 42.84,
-     "return_pct": 11.13,
+     "as_of": "2026-12-23",
+     "price": 42.74,
+     "return_pct": 10.87,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 14.31
+     "excess_pct": 14.05
     }
    }
   },
@@ -46012,7 +46012,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
+     "as_of": "2026-12-23",
      "price": 96.78,
      "return_pct": -34.38,
      "benchmark_return_pct": -3.18,
@@ -46060,11 +46060,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 85.13,
-     "return_pct": -10.96,
+     "as_of": "2026-12-23",
+     "price": 86.18,
+     "return_pct": -9.86,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -7.78
+     "excess_pct": -6.68
     }
    }
   },
@@ -46204,11 +46204,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 56.24,
-     "return_pct": -3.27,
+     "as_of": "2026-12-23",
+     "price": 57.67,
+     "return_pct": -0.81,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -0.09
+     "excess_pct": 2.37
     }
    }
   },
@@ -46300,11 +46300,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 109.08,
-     "return_pct": -15.75,
+     "as_of": "2026-12-23",
+     "price": 108.79,
+     "return_pct": -15.97,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -12.57
+     "excess_pct": -12.79
     }
    }
   },
@@ -46444,11 +46444,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 41.15,
-     "return_pct": 15.1,
+     "as_of": "2026-12-23",
+     "price": 41.67,
+     "return_pct": 16.56,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 18.28
+     "excess_pct": 19.74
     }
    }
   },
@@ -46540,11 +46540,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 21.51,
-     "return_pct": -7.2,
+     "as_of": "2026-12-23",
+     "price": 21.74,
+     "return_pct": -6.21,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -4.02
+     "excess_pct": -3.03
     }
    }
   },
@@ -46588,11 +46588,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 329.13,
-     "return_pct": -0.26,
+     "as_of": "2026-12-23",
+     "price": 312.86,
+     "return_pct": -5.19,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 2.92
+     "excess_pct": -2.01
     }
    }
   },
@@ -46732,11 +46732,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 112.17,
-     "return_pct": -11.24,
+     "as_of": "2026-12-23",
+     "price": 115.06,
+     "return_pct": -8.96,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -8.06
+     "excess_pct": -5.78
     }
    }
   },
@@ -46780,11 +46780,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 170.12,
-     "return_pct": 60.45,
+     "as_of": "2026-12-23",
+     "price": 169.85,
+     "return_pct": 60.19,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 63.63
+     "excess_pct": 63.37
     }
    }
   },
@@ -46972,11 +46972,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 39.5,
-     "return_pct": -50.58,
+     "as_of": "2026-12-23",
+     "price": 38.04,
+     "return_pct": -52.41,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -47.4
+     "excess_pct": -49.23
     }
    }
   },
@@ -47020,11 +47020,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 91.43,
-     "return_pct": 10.58,
+     "as_of": "2026-12-23",
+     "price": 90.61,
+     "return_pct": 9.59,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 13.76
+     "excess_pct": 12.77
     }
    }
   },
@@ -47308,11 +47308,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 27.33,
-     "return_pct": 15.46,
+     "as_of": "2026-12-23",
+     "price": 26.79,
+     "return_pct": 13.18,
      "benchmark_return_pct": -3.18,
-     "excess_pct": 18.64
+     "excess_pct": 16.36
     }
    }
   },
@@ -47356,11 +47356,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 102.12,
-     "return_pct": -19.86,
+     "as_of": "2026-12-23",
+     "price": 103.05,
+     "return_pct": -19.13,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -16.68
+     "excess_pct": -15.95
     }
    }
   },
@@ -47404,11 +47404,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 173.27,
-     "return_pct": -41.39,
+     "as_of": "2026-12-23",
+     "price": 172.74,
+     "return_pct": -41.57,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -38.21
+     "excess_pct": -38.39
     }
    }
   },
@@ -47500,11 +47500,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 129.5,
-     "return_pct": -40.31,
+     "as_of": "2026-12-23",
+     "price": 127.09,
+     "return_pct": -41.42,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -37.13
+     "excess_pct": -38.24
     }
    }
   },
@@ -47548,11 +47548,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 171.13,
-     "return_pct": -14.02,
+     "as_of": "2026-12-23",
+     "price": 172.18,
+     "return_pct": -13.49,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -10.84
+     "excess_pct": -10.31
     }
    }
   },
@@ -48268,11 +48268,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.68,
-     "return_pct": -33.6,
+     "as_of": "2026-12-23",
+     "price": 606.11,
+     "return_pct": -34.21,
      "benchmark_return_pct": -3.18,
-     "excess_pct": -30.42
+     "excess_pct": -31.03
     }
    }
   },
@@ -54571,11 +54571,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.68,
-     "return_pct": -15.85,
+     "as_of": "2026-12-23",
+     "price": 606.11,
+     "return_pct": -16.62,
      "benchmark_return_pct": 1.91,
-     "excess_pct": -17.76
+     "excess_pct": -18.53
     }
    }
   },
@@ -54763,11 +54763,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 64.23,
-     "return_pct": 7.48,
+     "as_of": "2026-12-23",
+     "price": 65.38,
+     "return_pct": 9.4,
      "benchmark_return_pct": 1.91,
-     "excess_pct": 5.57
+     "excess_pct": 7.49
     }
    }
   },
@@ -54811,11 +54811,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.68,
-     "return_pct": -15.85,
+     "as_of": "2026-12-23",
+     "price": 606.11,
+     "return_pct": -16.62,
      "benchmark_return_pct": 1.91,
-     "excess_pct": -17.76
+     "excess_pct": -18.53
     }
    }
   },
@@ -54859,11 +54859,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 102.59,
-     "return_pct": 5.04,
+     "as_of": "2026-12-23",
+     "price": 101.52,
+     "return_pct": 3.94,
      "benchmark_return_pct": 1.91,
-     "excess_pct": 3.13
+     "excess_pct": 2.03
     }
    }
   },
@@ -54955,11 +54955,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.27,
-     "return_pct": 35.35,
+     "as_of": "2026-12-23",
+     "price": 201.35,
+     "return_pct": 36.76,
      "benchmark_return_pct": 1.91,
-     "excess_pct": 33.44
+     "excess_pct": 34.85
     }
    }
   },
@@ -55051,11 +55051,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 313.27,
-     "return_pct": 8.29,
+     "as_of": "2026-12-23",
+     "price": 311.43,
+     "return_pct": 7.65,
      "benchmark_return_pct": 1.91,
-     "excess_pct": 6.38
+     "excess_pct": 5.74
     }
    }
   },
@@ -55099,11 +55099,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 31.53,
-     "return_pct": -10.93,
+     "as_of": "2026-12-23",
+     "price": 32.33,
+     "return_pct": -8.67,
      "benchmark_return_pct": 1.91,
-     "excess_pct": -12.84
+     "excess_pct": -10.58
     }
    }
   },
@@ -55147,11 +55147,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 43.15,
-     "return_pct": -11.32,
+     "as_of": "2026-12-23",
+     "price": 43.86,
+     "return_pct": -9.86,
      "benchmark_return_pct": 1.91,
-     "excess_pct": -13.23
+     "excess_pct": -11.77
     }
    }
   },
@@ -55243,11 +55243,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 15.79,
-     "return_pct": 7.86,
+     "as_of": "2026-12-23",
+     "price": 15.36,
+     "return_pct": 4.92,
      "benchmark_return_pct": 1.91,
-     "excess_pct": 5.95
+     "excess_pct": 3.01
     }
    }
   },
@@ -55435,11 +55435,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 292.71,
-     "return_pct": 0.62,
+     "as_of": "2026-12-23",
+     "price": 283.42,
+     "return_pct": -2.57,
      "benchmark_return_pct": 1.91,
-     "excess_pct": -1.29
+     "excess_pct": -4.48
     }
    }
   },
@@ -55531,11 +55531,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 86.1,
-     "return_pct": 16.46,
+     "as_of": "2026-12-23",
+     "price": 85.94,
+     "return_pct": 16.25,
      "benchmark_return_pct": 1.91,
-     "excess_pct": 14.55
+     "excess_pct": 14.34
     }
    }
   },
@@ -55627,11 +55627,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 378.87,
-     "return_pct": 1.66,
+     "as_of": "2026-12-23",
+     "price": 383.4,
+     "return_pct": 2.88,
      "benchmark_return_pct": 1.91,
-     "excess_pct": -0.25
+     "excess_pct": 0.97
     }
    }
   },
@@ -65623,11 +65623,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 62.87,
-     "return_pct": -16.5,
+     "as_of": "2026-12-23",
+     "price": 62.97,
+     "return_pct": -16.36,
      "benchmark_return_pct": 12.09,
-     "excess_pct": -28.59
+     "excess_pct": -28.45
     }
    }
   },
@@ -65989,11 +65989,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 82.21,
-     "return_pct": 21.61,
+     "as_of": "2026-12-23",
+     "price": 83.6,
+     "return_pct": 23.67,
      "benchmark_return_pct": 12.09,
-     "excess_pct": 9.52
+     "excess_pct": 11.58
     }
    }
   },
@@ -66820,11 +66820,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.68,
-     "return_pct": 44.56,
+     "as_of": "2026-12-23",
+     "price": 606.11,
+     "return_pct": 43.25,
      "benchmark_return_pct": 12.09,
-     "excess_pct": 32.47
+     "excess_pct": 31.16
     }
    }
   },
@@ -66964,11 +66964,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 17.06,
-     "return_pct": -0.12,
+     "as_of": "2026-12-23",
+     "price": 17.35,
+     "return_pct": 1.58,
      "benchmark_return_pct": 12.09,
-     "excess_pct": -12.21
+     "excess_pct": -10.51
     }
    }
   },
@@ -68434,11 +68434,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 24.29,
-     "return_pct": 26.58,
+     "as_of": "2026-12-23",
+     "price": 24.41,
+     "return_pct": 27.2,
      "benchmark_return_pct": 12.09,
-     "excess_pct": 14.49
+     "excess_pct": 15.11
     }
    }
   },
@@ -75838,11 +75838,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 243.38,
-     "return_pct": -8.84,
+     "as_of": "2026-12-23",
+     "price": 227.73,
+     "return_pct": -14.7,
      "benchmark_return_pct": 7.0,
-     "excess_pct": -15.84
+     "excess_pct": -21.7
     }
    }
   },
@@ -75886,11 +75886,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 81.28,
-     "return_pct": 8.1,
+     "as_of": "2026-12-23",
+     "price": 80.92,
+     "return_pct": 7.62,
      "benchmark_return_pct": 7.0,
-     "excess_pct": 1.1
+     "excess_pct": 0.62
     }
    }
   },
@@ -76174,11 +76174,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 246.51,
-     "return_pct": -7.02,
+     "as_of": "2026-12-23",
+     "price": 247.61,
+     "return_pct": -6.6,
      "benchmark_return_pct": 7.0,
-     "excess_pct": -14.02
+     "excess_pct": -13.6
     }
    }
   },
@@ -76270,11 +76270,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 67.78,
-     "return_pct": 45.23,
+     "as_of": "2026-12-23",
+     "price": 68.99,
+     "return_pct": 47.83,
      "benchmark_return_pct": 7.0,
-     "excess_pct": 38.23
+     "excess_pct": 40.83
     }
    }
   },
@@ -76318,11 +76318,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 243.38,
-     "return_pct": -8.84,
+     "as_of": "2026-12-23",
+     "price": 227.73,
+     "return_pct": -14.7,
      "benchmark_return_pct": 7.0,
-     "excess_pct": -15.84
+     "excess_pct": -21.7
     }
    }
   },
@@ -76366,11 +76366,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 243.38,
-     "return_pct": -8.84,
+     "as_of": "2026-12-23",
+     "price": 227.73,
+     "return_pct": -14.7,
      "benchmark_return_pct": 7.0,
-     "excess_pct": -15.84
+     "excess_pct": -21.7
     }
    }
   },
@@ -76942,11 +76942,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 197.36,
-     "return_pct": -12.83,
+     "as_of": "2026-12-23",
+     "price": 195.38,
+     "return_pct": -13.7,
      "benchmark_return_pct": 7.0,
-     "excess_pct": -19.83
+     "excess_pct": -20.7
     }
    }
   },
@@ -86845,11 +86845,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 103.51,
-     "return_pct": -16.93,
+     "as_of": "2026-12-23",
+     "price": 106.28,
+     "return_pct": -14.71,
      "benchmark_return_pct": 5.61,
-     "excess_pct": -22.54
+     "excess_pct": -20.32
     }
    }
   },
@@ -94186,11 +94186,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 154.83,
-     "return_pct": -39.72,
+     "as_of": "2026-12-23",
+     "price": 161.46,
+     "return_pct": -37.14,
      "benchmark_return_pct": 7.5,
-     "excess_pct": -47.22
+     "excess_pct": -44.64
     }
    }
   },
@@ -94234,11 +94234,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 26.2,
-     "return_pct": -14.41,
+     "as_of": "2026-12-23",
+     "price": 26.15,
+     "return_pct": -14.57,
      "benchmark_return_pct": 7.5,
-     "excess_pct": -21.91
+     "excess_pct": -22.07
     }
    }
   },
@@ -94618,11 +94618,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 68.85,
-     "return_pct": 1.16,
+     "as_of": "2026-12-23",
+     "price": 69.27,
+     "return_pct": 1.78,
      "benchmark_return_pct": 7.5,
-     "excess_pct": -6.34
+     "excess_pct": -5.72
     }
    }
   },
@@ -94714,11 +94714,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 219.67,
-     "return_pct": 44.98,
+     "as_of": "2026-12-23",
+     "price": 215.6,
+     "return_pct": 42.29,
      "benchmark_return_pct": 7.5,
-     "excess_pct": 37.48
+     "excess_pct": 34.79
     }
    }
   },
@@ -94810,11 +94810,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 25.76,
-     "return_pct": 32.1,
+     "as_of": "2026-12-23",
+     "price": 26.4,
+     "return_pct": 35.38,
      "benchmark_return_pct": 7.5,
-     "excess_pct": 24.6
+     "excess_pct": 27.88
     }
    }
   },
@@ -95050,11 +95050,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 242.61,
-     "return_pct": 15.42,
+     "as_of": "2026-12-23",
+     "price": 246.42,
+     "return_pct": 17.23,
      "benchmark_return_pct": 7.5,
-     "excess_pct": 7.92
+     "excess_pct": 9.73
     }
    }
   },
@@ -95434,11 +95434,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": 13.88,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": 15.09,
      "benchmark_return_pct": 7.5,
-     "excess_pct": 6.38
+     "excess_pct": 7.59
     }
    }
   },
@@ -95881,11 +95881,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.1,
-     "return_pct": -4.63,
+     "as_of": "2026-12-23",
+     "price": 283.45,
+     "return_pct": -3.14,
      "benchmark_return_pct": 7.5,
-     "excess_pct": -12.13
+     "excess_pct": -10.64
     }
    }
   },
@@ -96280,11 +96280,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 44.4,
-     "return_pct": 7.74,
+     "as_of": "2026-12-23",
+     "price": 44.88,
+     "return_pct": 8.91,
      "benchmark_return_pct": 7.5,
-     "excess_pct": 0.24
+     "excess_pct": 1.41
     }
    }
   },
@@ -96328,11 +96328,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 17.41,
-     "return_pct": -51.18,
+     "as_of": "2026-12-23",
+     "price": 17.25,
+     "return_pct": -51.63,
      "benchmark_return_pct": 7.5,
-     "excess_pct": -58.68
+     "excess_pct": -59.13
     }
    }
   },
@@ -97990,11 +97990,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": 15.8,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": 17.71,
      "benchmark_return_pct": 7.96,
-     "excess_pct": 7.84
+     "excess_pct": 9.75
     }
    }
   },
@@ -98230,11 +98230,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.1,
-     "return_pct": -4.37,
+     "as_of": "2026-12-23",
+     "price": 283.45,
+     "return_pct": -2.88,
      "benchmark_return_pct": 7.96,
-     "excess_pct": -12.33
+     "excess_pct": -10.84
     }
    }
   },
@@ -98278,11 +98278,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 7.76,
-     "return_pct": -22.27,
+     "as_of": "2026-12-23",
+     "price": 7.67,
+     "return_pct": -23.17,
      "benchmark_return_pct": 7.96,
-     "excess_pct": -30.23
+     "excess_pct": -31.13
     }
    }
   },
@@ -98422,11 +98422,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.1,
-     "return_pct": -4.37,
+     "as_of": "2026-12-23",
+     "price": 283.45,
+     "return_pct": -2.88,
      "benchmark_return_pct": 7.96,
-     "excess_pct": -12.33
+     "excess_pct": -10.84
     }
    }
   },
@@ -98662,11 +98662,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.14,
-     "return_pct": 5.57,
+     "as_of": "2026-12-23",
+     "price": 612.74,
+     "return_pct": 5.85,
      "benchmark_return_pct": 7.96,
-     "excess_pct": -2.39
+     "excess_pct": -2.11
     }
    }
   },
@@ -98950,11 +98950,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": 15.8,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": 17.71,
      "benchmark_return_pct": 7.96,
-     "excess_pct": 7.84
+     "excess_pct": 9.75
     }
    }
   },
@@ -100246,11 +100246,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 60.28,
-     "return_pct": 55.72,
+     "as_of": "2026-12-23",
+     "price": 58.38,
+     "return_pct": 50.81,
      "benchmark_return_pct": 7.48,
-     "excess_pct": 48.24
+     "excess_pct": 43.33
     }
    }
   },
@@ -100390,11 +100390,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 169.93,
-     "return_pct": 2.52,
+     "as_of": "2026-12-23",
+     "price": 172.65,
+     "return_pct": 4.16,
      "benchmark_return_pct": 7.48,
-     "excess_pct": -4.96
+     "excess_pct": -3.32
     }
    }
   },
@@ -100549,11 +100549,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 242.61,
-     "return_pct": 18.18,
+     "as_of": "2026-12-23",
+     "price": 246.42,
+     "return_pct": 20.04,
      "benchmark_return_pct": 7.48,
-     "excess_pct": 10.7
+     "excess_pct": 12.56
     }
    }
   },
@@ -100804,11 +100804,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 188.05,
-     "return_pct": 2.91,
+     "as_of": "2026-12-23",
+     "price": 190.53,
+     "return_pct": 4.27,
      "benchmark_return_pct": 7.48,
-     "excess_pct": -4.57
+     "excess_pct": -3.21
     }
    }
   },
@@ -100852,11 +100852,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": 22.45,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": 24.47,
      "benchmark_return_pct": 7.48,
-     "excess_pct": 14.97
+     "excess_pct": 16.99
     }
    }
   },
@@ -100948,11 +100948,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 121.36,
-     "return_pct": 49.18,
+     "as_of": "2026-12-23",
+     "price": 123.89,
+     "return_pct": 52.29,
      "benchmark_return_pct": 7.48,
-     "excess_pct": 41.7
+     "excess_pct": 44.81
     }
    }
   },
@@ -102148,7 +102148,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "price": 0.0,
      "return_pct": -90.0,
      "benchmark_return_pct": 9.87,
@@ -102292,11 +102292,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 26.11,
-     "return_pct": 13.28,
+     "as_of": "2026-12-23",
+     "price": 25.73,
+     "return_pct": 11.63,
      "benchmark_return_pct": 9.87,
-     "excess_pct": 3.41
+     "excess_pct": 1.76
     }
    }
   },
@@ -102388,11 +102388,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 134.43,
-     "return_pct": 4.28,
+     "as_of": "2026-12-23",
+     "price": 135.41,
+     "return_pct": 5.04,
      "benchmark_return_pct": 9.87,
-     "excess_pct": -5.59
+     "excess_pct": -4.83
     }
    }
   },
@@ -102532,11 +102532,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 401.12,
-     "return_pct": 53.3,
+     "as_of": "2026-12-23",
+     "price": 399.05,
+     "return_pct": 52.51,
      "benchmark_return_pct": 9.87,
-     "excess_pct": 43.43
+     "excess_pct": 42.64
     }
    }
   },
@@ -102580,11 +102580,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.06,
-     "return_pct": -35.98,
+     "as_of": "2026-12-23",
+     "price": 79.29,
+     "return_pct": -35.79,
      "benchmark_return_pct": 9.87,
-     "excess_pct": -45.85
+     "excess_pct": -45.66
     }
    }
   },
@@ -102676,11 +102676,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 42.49,
-     "return_pct": -26.98,
+     "as_of": "2026-12-23",
+     "price": 42.62,
+     "return_pct": -26.75,
      "benchmark_return_pct": 9.87,
-     "excess_pct": -36.85
+     "excess_pct": -36.62
     }
    }
   },
@@ -103588,11 +103588,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.42,
-     "return_pct": -37.71,
+     "as_of": "2026-12-23",
+     "price": 14.54,
+     "return_pct": -37.19,
      "benchmark_return_pct": 14.71,
-     "excess_pct": -52.42
+     "excess_pct": -51.9
     }
    }
   },
@@ -103972,11 +103972,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 121.36,
-     "return_pct": 38.29,
+     "as_of": "2026-12-23",
+     "price": 123.89,
+     "return_pct": 41.17,
      "benchmark_return_pct": 14.71,
-     "excess_pct": 23.58
+     "excess_pct": 26.46
     }
    }
   },
@@ -104323,11 +104323,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 134.43,
-     "return_pct": 3.0,
+     "as_of": "2026-12-23",
+     "price": 135.41,
+     "return_pct": 3.75,
      "benchmark_return_pct": 14.71,
-     "excess_pct": -11.71
+     "excess_pct": -10.96
     }
    }
   },
@@ -104689,11 +104689,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 242.61,
-     "return_pct": 4.07,
+     "as_of": "2026-12-23",
+     "price": 246.42,
+     "return_pct": 5.71,
      "benchmark_return_pct": 14.71,
-     "excess_pct": -10.64
+     "excess_pct": -9.0
     }
    }
   },
@@ -110299,11 +110299,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 18.11,
-     "return_pct": -11.7,
+     "as_of": "2026-12-23",
+     "price": 17.99,
+     "return_pct": -12.29,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -29.83
+     "excess_pct": -30.42
     }
    }
   },
@@ -110395,11 +110395,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 128.6,
-     "return_pct": 5.49,
+     "as_of": "2026-12-23",
+     "price": 130.49,
+     "return_pct": 7.04,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -12.64
+     "excess_pct": -11.09
     }
    }
   },
@@ -110443,11 +110443,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 106.69,
-     "return_pct": 70.46,
+     "as_of": "2026-12-23",
+     "price": 107.8,
+     "return_pct": 72.23,
      "benchmark_return_pct": 18.13,
-     "excess_pct": 52.33
+     "excess_pct": 54.1
     }
    }
   },
@@ -110491,11 +110491,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 188.05,
-     "return_pct": 1.65,
+     "as_of": "2026-12-23",
+     "price": 190.53,
+     "return_pct": 2.99,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -16.48
+     "excess_pct": -15.14
     }
    }
   },
@@ -110794,11 +110794,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 96.66,
-     "return_pct": -0.82,
+     "as_of": "2026-12-23",
+     "price": 97.76,
+     "return_pct": 0.31,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -18.95
+     "excess_pct": -17.82
     }
    }
   },
@@ -110890,11 +110890,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 67.78,
-     "return_pct": 2.06,
+     "as_of": "2026-12-23",
+     "price": 68.99,
+     "return_pct": 3.88,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -16.07
+     "excess_pct": -14.25
     }
    }
   },
@@ -110938,11 +110938,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.33,
-     "return_pct": -15.66,
+     "as_of": "2026-12-23",
+     "price": 13.76,
+     "return_pct": -19.01,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -33.79
+     "excess_pct": -37.14
     }
    }
   },
@@ -111097,11 +111097,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 128.6,
-     "return_pct": 5.49,
+     "as_of": "2026-12-23",
+     "price": 130.49,
+     "return_pct": 7.04,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -12.64
+     "excess_pct": -11.09
     }
    }
   },
@@ -111241,11 +111241,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 139.31,
-     "return_pct": -12.49,
+     "as_of": "2026-12-23",
+     "price": 139.44,
+     "return_pct": -12.41,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -30.62
+     "excess_pct": -30.54
     }
    }
   },
@@ -111385,11 +111385,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.6,
-     "return_pct": 14.68,
+     "as_of": "2026-12-23",
+     "price": 164.4,
+     "return_pct": 15.95,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -3.45
+     "excess_pct": -2.18
     }
    }
   },
@@ -111784,11 +111784,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 62.88,
-     "return_pct": -45.78,
+     "as_of": "2026-12-23",
+     "price": 63.32,
+     "return_pct": -45.4,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -63.91
+     "excess_pct": -63.53
     }
    }
   },
@@ -111976,11 +111976,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.6,
-     "return_pct": 14.68,
+     "as_of": "2026-12-23",
+     "price": 164.4,
+     "return_pct": 15.95,
      "benchmark_return_pct": 18.13,
-     "excess_pct": -3.45
+     "excess_pct": -2.18
     }
    }
   },
@@ -112024,11 +112024,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 47.16,
-     "return_pct": -62.84,
+     "as_of": "2026-12-23",
+     "price": 46.9,
+     "return_pct": -63.04,
      "benchmark_return_pct": 18.91,
-     "excess_pct": -81.75
+     "excess_pct": -81.95
     }
    }
   },
@@ -112360,11 +112360,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 242.61,
-     "return_pct": -0.84,
+     "as_of": "2026-12-23",
+     "price": 246.42,
+     "return_pct": 0.72,
      "benchmark_return_pct": 18.91,
-     "excess_pct": -19.75
+     "excess_pct": -18.19
     }
    }
   },
@@ -112456,11 +112456,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 106.69,
-     "return_pct": 81.35,
+     "as_of": "2026-12-23",
+     "price": 107.8,
+     "return_pct": 83.24,
      "benchmark_return_pct": 18.91,
-     "excess_pct": 62.44
+     "excess_pct": 64.33
     }
    }
   },
@@ -112552,11 +112552,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 62.88,
-     "return_pct": -45.55,
+     "as_of": "2026-12-23",
+     "price": 63.32,
+     "return_pct": -45.17,
      "benchmark_return_pct": 18.91,
-     "excess_pct": -64.46
+     "excess_pct": -64.08
     }
    }
   },
@@ -112600,11 +112600,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 59.18,
-     "return_pct": 28.4,
+     "as_of": "2026-12-23",
+     "price": 59.0,
+     "return_pct": 28.01,
      "benchmark_return_pct": 18.91,
-     "excess_pct": 9.49
+     "excess_pct": 9.1
     }
    }
   },
@@ -112648,11 +112648,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 125.59,
-     "return_pct": -0.8,
+     "as_of": "2026-12-23",
+     "price": 127.76,
+     "return_pct": 0.92,
      "benchmark_return_pct": 18.91,
-     "excess_pct": -19.71
+     "excess_pct": -17.99
     }
    }
   },
@@ -112759,11 +112759,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 48.1,
-     "return_pct": 43.71,
+     "as_of": "2026-12-23",
+     "price": 49.09,
+     "return_pct": 46.67,
      "benchmark_return_pct": 18.91,
-     "excess_pct": 24.8
+     "excess_pct": 27.76
     }
    }
   },
@@ -112807,11 +112807,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 243.38,
-     "return_pct": 63.44,
+     "as_of": "2026-12-23",
+     "price": 227.73,
+     "return_pct": 52.93,
      "benchmark_return_pct": 18.91,
-     "excess_pct": 44.53
+     "excess_pct": 34.02
     }
    }
   },
@@ -112951,11 +112951,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 125.59,
-     "return_pct": -0.8,
+     "as_of": "2026-12-23",
+     "price": 127.76,
+     "return_pct": 0.92,
      "benchmark_return_pct": 18.91,
-     "excess_pct": -19.71
+     "excess_pct": -17.99
     }
    }
   },
@@ -113047,11 +113047,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 321.37,
-     "return_pct": 22.48,
+     "as_of": "2026-12-23",
+     "price": 329.78,
+     "return_pct": 25.69,
      "benchmark_return_pct": 18.91,
-     "excess_pct": 3.57
+     "excess_pct": 6.78
     }
    }
   },
@@ -113095,11 +113095,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 106.69,
-     "return_pct": 81.35,
+     "as_of": "2026-12-23",
+     "price": 107.8,
+     "return_pct": 83.24,
      "benchmark_return_pct": 18.91,
-     "excess_pct": 62.44
+     "excess_pct": 64.33
     }
    }
   },
@@ -113143,11 +113143,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 182.93,
-     "return_pct": 37.38,
+     "as_of": "2026-12-23",
+     "price": 176.16,
+     "return_pct": 32.29,
      "benchmark_return_pct": 18.91,
-     "excess_pct": 18.47
+     "excess_pct": 13.38
     }
    }
   },
@@ -115426,11 +115426,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.11,
-     "return_pct": 24.39,
+     "as_of": "2026-12-23",
+     "price": 79.34,
+     "return_pct": 24.75,
      "benchmark_return_pct": 23.91,
-     "excess_pct": 0.48
+     "excess_pct": 0.84
     }
    }
   },
@@ -115570,11 +115570,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 8.15,
-     "return_pct": -7.7,
+     "as_of": "2026-12-23",
+     "price": 8.11,
+     "return_pct": -8.15,
      "benchmark_return_pct": 23.91,
-     "excess_pct": -31.61
+     "excess_pct": -32.06
     }
    }
   },
@@ -115762,11 +115762,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 113.44,
-     "return_pct": 1.19,
+     "as_of": "2026-12-23",
+     "price": 115.46,
+     "return_pct": 2.99,
      "benchmark_return_pct": 23.91,
-     "excess_pct": -22.72
+     "excess_pct": -20.92
     }
    }
   },
@@ -116002,11 +116002,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 47.78,
-     "return_pct": 14.69,
+     "as_of": "2026-12-23",
+     "price": 48.95,
+     "return_pct": 17.5,
      "benchmark_return_pct": 23.91,
-     "excess_pct": -9.22
+     "excess_pct": -6.41
     }
    }
   },
@@ -116050,11 +116050,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 27.33,
-     "return_pct": 103.65,
+     "as_of": "2026-12-23",
+     "price": 26.79,
+     "return_pct": 99.63,
      "benchmark_return_pct": 23.91,
-     "excess_pct": 79.74
+     "excess_pct": 75.72
     }
    }
   },
@@ -116194,11 +116194,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 93.54,
-     "return_pct": -16.26,
+     "as_of": "2026-12-23",
+     "price": 96.11,
+     "return_pct": -13.96,
      "benchmark_return_pct": 23.91,
-     "excess_pct": -40.17
+     "excess_pct": -37.87
     }
    }
   },
@@ -116305,11 +116305,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 169.93,
-     "return_pct": -13.44,
+     "as_of": "2026-12-23",
+     "price": 172.65,
+     "return_pct": -12.05,
      "benchmark_return_pct": 23.91,
-     "excess_pct": -37.35
+     "excess_pct": -35.96
     }
    }
   },
@@ -116497,11 +116497,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.14,
-     "return_pct": -9.06,
+     "as_of": "2026-12-23",
+     "price": 612.74,
+     "return_pct": -8.82,
      "benchmark_return_pct": 23.91,
-     "excess_pct": -32.97
+     "excess_pct": -32.73
     }
    }
   },
@@ -116545,11 +116545,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 44.57,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 44.51,
      "benchmark_return_pct": 23.91,
-     "excess_pct": 20.66
+     "excess_pct": 20.6
     }
    }
   },
@@ -116593,11 +116593,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 196.3,
-     "return_pct": 37.83,
+     "as_of": "2026-12-23",
+     "price": 196.16,
+     "return_pct": 37.73,
      "benchmark_return_pct": 23.91,
-     "excess_pct": 13.92
+     "excess_pct": 13.82
     }
    }
   },
@@ -116656,11 +116656,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": -1.89,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": -0.27,
      "benchmark_return_pct": 23.91,
-     "excess_pct": -25.8
+     "excess_pct": -24.18
     }
    }
   },
@@ -116959,11 +116959,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 125.59,
-     "return_pct": 3.08,
+     "as_of": "2026-12-23",
+     "price": 127.76,
+     "return_pct": 4.86,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -28.43
+     "excess_pct": -26.65
     }
    }
   },
@@ -117007,11 +117007,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 93.78,
-     "return_pct": -18.09,
+     "as_of": "2026-12-23",
+     "price": 93.0,
+     "return_pct": -18.77,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -49.6
+     "excess_pct": -50.28
     }
    }
   },
@@ -117199,11 +117199,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 224.49,
-     "return_pct": 224.31,
+     "as_of": "2026-12-23",
+     "price": 211.97,
+     "return_pct": 206.23,
      "benchmark_return_pct": 31.51,
-     "excess_pct": 192.8
+     "excess_pct": 174.72
     }
    }
   },
@@ -117343,11 +117343,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 124.48,
-     "return_pct": 9.41,
+     "as_of": "2026-12-23",
+     "price": 127.74,
+     "return_pct": 12.28,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -22.1
+     "excess_pct": -19.23
     }
    }
   },
@@ -117391,11 +117391,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 50.48,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 50.42,
      "benchmark_return_pct": 31.51,
-     "excess_pct": 18.97
+     "excess_pct": 18.91
     }
    }
   },
@@ -117439,11 +117439,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": -4.17,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": -2.59,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -35.68
+     "excess_pct": -34.1
     }
    }
   },
@@ -117487,11 +117487,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 151.5,
-     "return_pct": 3.46,
+     "as_of": "2026-12-23",
+     "price": 152.28,
+     "return_pct": 4.0,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -28.05
+     "excess_pct": -27.51
     }
    }
   },
@@ -117535,11 +117535,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 7.15,
-     "return_pct": -54.91,
+     "as_of": "2026-12-23",
+     "price": 7.14,
+     "return_pct": -54.97,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -86.42
+     "excess_pct": -86.48
     }
    }
   },
@@ -117583,11 +117583,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 131.76,
-     "return_pct": -13.47,
+     "as_of": "2026-12-23",
+     "price": 130.69,
+     "return_pct": -14.17,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -44.98
+     "excess_pct": -45.68
     }
    }
   },
@@ -117631,11 +117631,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.76,
-     "return_pct": -39.34,
+     "as_of": "2026-12-23",
+     "price": 279.04,
+     "return_pct": -39.49,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -70.85
+     "excess_pct": -71.0
     }
    }
   },
@@ -118159,11 +118159,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 93.78,
-     "return_pct": -18.09,
+     "as_of": "2026-12-23",
+     "price": 93.0,
+     "return_pct": -18.77,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -49.6
+     "excess_pct": -50.28
     }
    }
   },
@@ -118207,11 +118207,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 93.78,
-     "return_pct": -18.09,
+     "as_of": "2026-12-23",
+     "price": 93.0,
+     "return_pct": -18.77,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -49.6
+     "excess_pct": -50.28
     }
    }
   },
@@ -118255,11 +118255,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 68.85,
-     "return_pct": 16.54,
+     "as_of": "2026-12-23",
+     "price": 69.27,
+     "return_pct": 17.25,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -14.97
+     "excess_pct": -14.26
     }
    }
   },
@@ -118351,11 +118351,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 322.41,
-     "return_pct": 7.57,
+     "as_of": "2026-12-23",
+     "price": 278.68,
+     "return_pct": -7.02,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -23.94
+     "excess_pct": -38.53
     }
    }
   },
@@ -118606,11 +118606,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.1,
-     "return_pct": 5.87,
+     "as_of": "2026-12-23",
+     "price": 283.45,
+     "return_pct": 7.52,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -25.64
+     "excess_pct": -23.99
     }
    }
   },
@@ -118654,11 +118654,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 395.77,
-     "return_pct": 0.8,
+     "as_of": "2026-12-23",
+     "price": 397.47,
+     "return_pct": 1.24,
      "benchmark_return_pct": 31.51,
-     "excess_pct": -30.71
+     "excess_pct": -30.27
     }
    }
   },
@@ -119518,11 +119518,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.14,
-     "return_pct": 10.77,
+     "as_of": "2026-12-23",
+     "price": 612.74,
+     "return_pct": 11.06,
      "benchmark_return_pct": 30.92,
-     "excess_pct": -20.15
+     "excess_pct": -19.86
     }
    }
   },
@@ -119566,11 +119566,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 611.14,
-     "return_pct": 10.77,
+     "as_of": "2026-12-23",
+     "price": 612.74,
+     "return_pct": 11.06,
      "benchmark_return_pct": 30.92,
-     "excess_pct": -20.15
+     "excess_pct": -19.86
     }
    }
   },
@@ -119614,11 +119614,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 87.74,
-     "return_pct": -28.19,
+     "as_of": "2026-12-23",
+     "price": 89.88,
+     "return_pct": -26.44,
      "benchmark_return_pct": 30.92,
-     "excess_pct": -59.11
+     "excess_pct": -57.36
     }
    }
   },
@@ -120574,11 +120574,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 169.93,
-     "return_pct": -11.48,
+     "as_of": "2026-12-23",
+     "price": 172.65,
+     "return_pct": -10.06,
      "benchmark_return_pct": 25.81,
-     "excess_pct": -37.29
+     "excess_pct": -35.87
     }
    }
   },
@@ -121213,11 +121213,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 395.77,
-     "return_pct": 14.31,
+     "as_of": "2026-12-23",
+     "price": 397.47,
+     "return_pct": 14.8,
      "benchmark_return_pct": 25.81,
-     "excess_pct": -11.5
+     "excess_pct": -11.01
     }
    }
   },
@@ -121405,11 +121405,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 321.37,
-     "return_pct": 31.1,
+     "as_of": "2026-12-23",
+     "price": 329.78,
+     "return_pct": 34.53,
      "benchmark_return_pct": 25.81,
-     "excess_pct": 5.29
+     "excess_pct": 8.72
     }
    }
   },
@@ -121693,11 +121693,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 27.33,
-     "return_pct": 141.64,
+     "as_of": "2026-12-23",
+     "price": 26.79,
+     "return_pct": 136.87,
      "benchmark_return_pct": 25.81,
-     "excess_pct": 115.83
+     "excess_pct": 111.06
     }
    }
   },
@@ -121885,11 +121885,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 47.16,
-     "return_pct": -71.05,
+     "as_of": "2026-12-23",
+     "price": 46.9,
+     "return_pct": -71.21,
      "benchmark_return_pct": 22.86,
-     "excess_pct": -93.91
+     "excess_pct": -94.07
     }
    }
   },
@@ -122461,11 +122461,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 67.78,
-     "return_pct": 13.19,
+     "as_of": "2026-12-23",
+     "price": 68.99,
+     "return_pct": 15.21,
      "benchmark_return_pct": 22.86,
-     "excess_pct": -9.67
+     "excess_pct": -7.65
     }
    }
   },
@@ -122557,11 +122557,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 243.38,
-     "return_pct": 101.34,
+     "as_of": "2026-12-23",
+     "price": 227.73,
+     "return_pct": 88.39,
      "benchmark_return_pct": 22.86,
-     "excess_pct": 78.48
+     "excess_pct": 65.53
     }
    }
   },
@@ -122749,11 +122749,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 103.44,
-     "return_pct": -4.36,
+     "as_of": "2026-12-23",
+     "price": 105.4,
+     "return_pct": -2.55,
      "benchmark_return_pct": 22.86,
-     "excess_pct": -27.22
+     "excess_pct": -25.41
     }
    }
   },
@@ -122845,11 +122845,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.69,
-     "return_pct": -3.1,
+     "as_of": "2026-12-23",
+     "price": 14.79,
+     "return_pct": -2.44,
      "benchmark_return_pct": 22.86,
-     "excess_pct": -25.96
+     "excess_pct": -25.3
     }
    }
   },
@@ -123100,11 +123100,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 27.33,
-     "return_pct": 133.19,
+     "as_of": "2026-12-23",
+     "price": 26.79,
+     "return_pct": 128.58,
      "benchmark_return_pct": 22.86,
-     "excess_pct": 110.33
+     "excess_pct": 105.72
     }
    }
   },
@@ -123340,11 +123340,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.11,
-     "return_pct": 78.9,
+     "as_of": "2026-12-23",
+     "price": 79.34,
+     "return_pct": 79.42,
      "benchmark_return_pct": 25.62,
-     "excess_pct": 53.28
+     "excess_pct": 53.8
     }
    }
   },
@@ -123388,11 +123388,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 118.41,
-     "return_pct": 45.81,
+     "as_of": "2026-12-23",
+     "price": 121.02,
+     "return_pct": 49.02,
      "benchmark_return_pct": 25.62,
-     "excess_pct": 20.19
+     "excess_pct": 23.4
     }
    }
   },
@@ -123436,11 +123436,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 87.12,
-     "return_pct": -6.03,
+     "as_of": "2026-12-23",
+     "price": 87.7,
+     "return_pct": -5.4,
      "benchmark_return_pct": 25.62,
-     "excess_pct": -31.65
+     "excess_pct": -31.02
     }
    }
   },
@@ -123676,11 +123676,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 84.43,
-     "return_pct": -26.77,
+     "as_of": "2026-12-23",
+     "price": 83.29,
+     "return_pct": -27.76,
      "benchmark_return_pct": 25.62,
-     "excess_pct": -52.39
+     "excess_pct": -53.38
     }
    }
   },
@@ -124012,11 +124012,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 395.77,
-     "return_pct": 5.87,
+     "as_of": "2026-12-23",
+     "price": 397.47,
+     "return_pct": 6.32,
      "benchmark_return_pct": 25.62,
-     "excess_pct": -19.75
+     "excess_pct": -19.3
     }
    }
   },
@@ -124123,11 +124123,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 54.53,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 54.47,
      "benchmark_return_pct": 25.62,
-     "excess_pct": 28.91
+     "excess_pct": 28.85
     }
    }
   },
@@ -124267,11 +124267,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.74,
-     "return_pct": 33.93,
+     "as_of": "2026-12-23",
+     "price": 80.78,
+     "return_pct": 35.67,
      "benchmark_return_pct": 25.62,
-     "excess_pct": 8.31
+     "excess_pct": 10.05
     }
    }
   },
@@ -124315,11 +124315,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 1532.54,
-     "return_pct": 157.91,
+     "as_of": "2026-12-23",
+     "price": 1449.62,
+     "return_pct": 143.95,
      "benchmark_return_pct": 25.62,
-     "excess_pct": 132.29
+     "excess_pct": 118.33
     }
    }
   },
@@ -124459,11 +124459,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 115.83,
-     "return_pct": 85.27,
+     "as_of": "2026-12-23",
+     "price": 116.87,
+     "return_pct": 86.93,
      "benchmark_return_pct": 25.62,
-     "excess_pct": 59.65
+     "excess_pct": 61.31
     }
    }
   },
@@ -124507,11 +124507,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 47.78,
-     "return_pct": 40.74,
+     "as_of": "2026-12-23",
+     "price": 48.95,
+     "return_pct": 44.18,
      "benchmark_return_pct": 25.62,
-     "excess_pct": 15.12
+     "excess_pct": 18.56
     }
    }
   },
@@ -124843,11 +124843,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 253.36,
-     "return_pct": 160.23,
+     "as_of": "2026-12-23",
+     "price": 244.66,
+     "return_pct": 151.29,
      "benchmark_return_pct": 25.31,
-     "excess_pct": 134.92
+     "excess_pct": 125.98
     }
    }
   },
@@ -124987,11 +124987,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 87.12,
-     "return_pct": -14.97,
+     "as_of": "2026-12-23",
+     "price": 87.7,
+     "return_pct": -14.41,
      "benchmark_return_pct": 21.67,
-     "excess_pct": -36.64
+     "excess_pct": -36.08
     }
    }
   },
@@ -125035,11 +125035,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 44.89,
-     "return_pct": 33.68,
+     "as_of": "2026-12-23",
+     "price": 45.82,
+     "return_pct": 36.45,
      "benchmark_return_pct": 21.67,
-     "excess_pct": 12.01
+     "excess_pct": 14.78
     }
    }
   },
@@ -125323,11 +125323,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 51.55,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 51.49,
      "benchmark_return_pct": 21.67,
-     "excess_pct": 29.88
+     "excess_pct": 29.82
     }
    }
   },
@@ -125371,11 +125371,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 253.36,
-     "return_pct": 157.66,
+     "as_of": "2026-12-23",
+     "price": 244.66,
+     "return_pct": 148.82,
      "benchmark_return_pct": 21.67,
-     "excess_pct": 135.99
+     "excess_pct": 127.15
     }
    }
   },
@@ -125419,11 +125419,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 113.44,
-     "return_pct": -19.91,
+     "as_of": "2026-12-23",
+     "price": 115.46,
+     "return_pct": -18.48,
      "benchmark_return_pct": 21.67,
-     "excess_pct": -41.58
+     "excess_pct": -40.15
     }
    }
   },
@@ -125611,11 +125611,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 115.83,
-     "return_pct": 56.91,
+     "as_of": "2026-12-23",
+     "price": 116.87,
+     "return_pct": 58.32,
      "benchmark_return_pct": 21.67,
-     "excess_pct": 35.24
+     "excess_pct": 36.65
     }
    }
   },
@@ -125707,11 +125707,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 47.78,
-     "return_pct": 39.26,
+     "as_of": "2026-12-23",
+     "price": 48.95,
+     "return_pct": 42.67,
      "benchmark_return_pct": 21.67,
-     "excess_pct": 17.59
+     "excess_pct": 21.0
     }
    }
   },
@@ -125803,11 +125803,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 87.12,
-     "return_pct": -14.97,
+     "as_of": "2026-12-23",
+     "price": 87.7,
+     "return_pct": -14.41,
      "benchmark_return_pct": 21.67,
-     "excess_pct": -36.64
+     "excess_pct": -36.08
     }
    }
   },
@@ -125851,11 +125851,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 44.89,
-     "return_pct": 33.68,
+     "as_of": "2026-12-23",
+     "price": 45.82,
+     "return_pct": 36.45,
      "benchmark_return_pct": 21.67,
-     "excess_pct": 12.01
+     "excess_pct": 14.78
     }
    }
   },
@@ -125947,11 +125947,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 115.83,
-     "return_pct": 63.79,
+     "as_of": "2026-12-23",
+     "price": 116.87,
+     "return_pct": 65.26,
      "benchmark_return_pct": 28.61,
-     "excess_pct": 35.18
+     "excess_pct": 36.65
     }
    }
   },
@@ -126043,11 +126043,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 84.43,
-     "return_pct": -24.26,
+     "as_of": "2026-12-23",
+     "price": 83.29,
+     "return_pct": -25.29,
      "benchmark_return_pct": 28.61,
-     "excess_pct": -52.87
+     "excess_pct": -53.9
     }
    }
   },
@@ -126235,11 +126235,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 44.48,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 44.42,
      "benchmark_return_pct": 28.61,
-     "excess_pct": 15.87
+     "excess_pct": 15.81
     }
    }
   },
@@ -126283,11 +126283,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 87.74,
-     "return_pct": -27.22,
+     "as_of": "2026-12-23",
+     "price": 89.88,
+     "return_pct": -25.45,
      "benchmark_return_pct": 28.61,
-     "excess_pct": -55.83
+     "excess_pct": -54.06
     }
    }
   },
@@ -126331,11 +126331,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.74,
-     "return_pct": 24.09,
+     "as_of": "2026-12-23",
+     "price": 80.78,
+     "return_pct": 25.71,
      "benchmark_return_pct": 28.61,
-     "excess_pct": -4.52
+     "excess_pct": -2.9
     }
    }
   },
@@ -126427,11 +126427,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 115.83,
-     "return_pct": 63.79,
+     "as_of": "2026-12-23",
+     "price": 116.87,
+     "return_pct": 65.26,
      "benchmark_return_pct": 28.61,
-     "excess_pct": 35.18
+     "excess_pct": 36.65
     }
    }
   },
@@ -126571,11 +126571,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 19.46,
-     "return_pct": 48.66,
+     "as_of": "2026-12-23",
+     "price": 19.49,
+     "return_pct": 48.89,
      "benchmark_return_pct": 28.61,
-     "excess_pct": 20.05
+     "excess_pct": 20.28
     }
    }
   },
@@ -126619,11 +126619,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 96.66,
-     "return_pct": -22.18,
+     "as_of": "2026-12-23",
+     "price": 97.76,
+     "return_pct": -21.29,
      "benchmark_return_pct": 28.61,
-     "excess_pct": -50.79
+     "excess_pct": -49.9
     }
    }
   },
@@ -126907,11 +126907,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 103.44,
-     "return_pct": 6.17,
+     "as_of": "2026-12-23",
+     "price": 105.4,
+     "return_pct": 8.18,
      "benchmark_return_pct": 29.16,
-     "excess_pct": -22.99
+     "excess_pct": -20.98
     }
    }
   },
@@ -127114,11 +127114,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 48.37,
-     "return_pct": -23.31,
+     "as_of": "2026-12-23",
+     "price": 48.48,
+     "return_pct": -23.13,
      "benchmark_return_pct": 29.16,
-     "excess_pct": -52.47
+     "excess_pct": -52.29
     }
    }
   },
@@ -127738,11 +127738,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 480.5,
-     "return_pct": -6.7,
+     "as_of": "2026-12-23",
+     "price": 487.42,
+     "return_pct": -5.35,
      "benchmark_return_pct": 35.25,
-     "excess_pct": -41.95
+     "excess_pct": -40.6
     }
    }
   },
@@ -127786,11 +127786,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 15.11,
-     "return_pct": 32.31,
+     "as_of": "2026-12-23",
+     "price": 15.6,
+     "return_pct": 36.6,
      "benchmark_return_pct": 35.25,
-     "excess_pct": -2.94
+     "excess_pct": 1.35
     }
    }
   },
@@ -127930,11 +127930,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 194.23,
-     "return_pct": 78.32,
+     "as_of": "2026-12-23",
+     "price": 199.61,
+     "return_pct": 83.26,
      "benchmark_return_pct": 35.25,
-     "excess_pct": 43.07
+     "excess_pct": 48.01
     }
    }
   },
@@ -128026,11 +128026,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 395.77,
-     "return_pct": 18.73,
+     "as_of": "2026-12-23",
+     "price": 397.47,
+     "return_pct": 19.24,
      "benchmark_return_pct": 35.25,
-     "excess_pct": -16.52
+     "excess_pct": -16.01
     }
    }
   },
@@ -128458,11 +128458,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 395.77,
-     "return_pct": 18.73,
+     "as_of": "2026-12-23",
+     "price": 397.47,
+     "return_pct": 19.24,
      "benchmark_return_pct": 35.25,
-     "excess_pct": -16.52
+     "excess_pct": -16.01
     }
    }
   },
@@ -128938,11 +128938,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 33.81,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 33.76,
      "benchmark_return_pct": 34.68,
-     "excess_pct": -0.87
+     "excess_pct": -0.92
     }
    }
   },
@@ -129274,11 +129274,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.05,
-     "return_pct": 16.31,
+     "as_of": "2026-12-23",
+     "price": 165.73,
+     "return_pct": 18.95,
      "benchmark_return_pct": 39.15,
-     "excess_pct": -22.84
+     "excess_pct": -20.2
     }
    }
   },
@@ -129370,11 +129370,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 155.49,
-     "return_pct": 123.66,
+     "as_of": "2026-12-23",
+     "price": 159.79,
+     "return_pct": 129.85,
      "benchmark_return_pct": 39.15,
-     "excess_pct": 84.51
+     "excess_pct": 90.7
     }
    }
   },
@@ -129418,11 +129418,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 37.71,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 37.65,
      "benchmark_return_pct": 39.15,
-     "excess_pct": -1.44
+     "excess_pct": -1.5
     }
    }
   },
@@ -129466,11 +129466,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 153.96,
-     "return_pct": 84.14,
+     "as_of": "2026-12-23",
+     "price": 155.74,
+     "return_pct": 86.27,
      "benchmark_return_pct": 39.15,
-     "excess_pct": 44.99
+     "excess_pct": 47.12
     }
    }
   },
@@ -129514,11 +129514,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 637.0,
-     "return_pct": 29.87,
+     "as_of": "2026-12-23",
+     "price": 643.56,
+     "return_pct": 31.2,
      "benchmark_return_pct": 39.15,
-     "excess_pct": -9.28
+     "excess_pct": -7.95
     }
    }
   },
@@ -129610,11 +129610,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": -5.09,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": -3.52,
      "benchmark_return_pct": 39.15,
-     "excess_pct": -44.24
+     "excess_pct": -42.67
     }
    }
   },
@@ -129721,11 +129721,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 30.61,
-     "return_pct": 45.24,
+     "as_of": "2026-12-23",
+     "price": 31.38,
+     "return_pct": 48.9,
      "benchmark_return_pct": 39.15,
-     "excess_pct": 6.09
+     "excess_pct": 9.75
     }
    }
   },
@@ -129769,11 +129769,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 637.0,
-     "return_pct": 29.87,
+     "as_of": "2026-12-23",
+     "price": 643.56,
+     "return_pct": 31.2,
      "benchmark_return_pct": 39.15,
-     "excess_pct": -9.28
+     "excess_pct": -7.95
     }
    }
   },
@@ -129817,11 +129817,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 29.5,
-     "return_pct": -18.91,
+     "as_of": "2026-12-23",
+     "price": 29.51,
+     "return_pct": -18.88,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -65.7
+     "excess_pct": -65.67
     }
    }
   },
@@ -129961,11 +129961,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 64.23,
-     "return_pct": 9.96,
+     "as_of": "2026-12-23",
+     "price": 65.38,
+     "return_pct": 11.93,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -36.83
+     "excess_pct": -34.86
     }
    }
   },
@@ -130009,11 +130009,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 52.62,
-     "return_pct": 28.19,
+     "as_of": "2026-12-23",
+     "price": 52.99,
+     "return_pct": 29.09,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -18.6
+     "excess_pct": -17.7
     }
    }
   },
@@ -130105,11 +130105,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 5.81,
-     "return_pct": -63.37,
+     "as_of": "2026-12-23",
+     "price": 5.82,
+     "return_pct": -63.3,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -110.16
+     "excess_pct": -110.09
     }
    }
   },
@@ -130153,11 +130153,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 138.37,
-     "return_pct": 47.94,
+     "as_of": "2026-12-23",
+     "price": 140.48,
+     "return_pct": 50.2,
      "benchmark_return_pct": 46.79,
-     "excess_pct": 1.15
+     "excess_pct": 3.41
     }
    }
   },
@@ -130249,11 +130249,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 170.9,
-     "return_pct": 6.67,
+     "as_of": "2026-12-23",
+     "price": 171.27,
+     "return_pct": 6.9,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -40.12
+     "excess_pct": -39.89
     }
    }
   },
@@ -130345,11 +130345,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 42.55,
-     "return_pct": 38.51,
+     "as_of": "2026-12-23",
+     "price": 43.17,
+     "return_pct": 40.53,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -8.28
+     "excess_pct": -6.26
     }
    }
   },
@@ -130441,11 +130441,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.05,
-     "return_pct": 19.74,
+     "as_of": "2026-12-23",
+     "price": 165.73,
+     "return_pct": 22.46,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -27.05
+     "excess_pct": -24.33
     }
    }
   },
@@ -130585,11 +130585,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.76,
-     "return_pct": -37.93,
+     "as_of": "2026-12-23",
+     "price": 279.04,
+     "return_pct": -38.09,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -84.72
+     "excess_pct": -84.88
     }
    }
   },
@@ -130633,11 +130633,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.76,
-     "return_pct": -37.93,
+     "as_of": "2026-12-23",
+     "price": 279.04,
+     "return_pct": -38.09,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -84.72
+     "excess_pct": -84.88
     }
    }
   },
@@ -130729,11 +130729,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": 12.57,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": 13.76,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -34.22
+     "excess_pct": -33.03
     }
    }
   },
@@ -130777,11 +130777,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 12.28,
-     "return_pct": -38.32,
+     "as_of": "2026-12-23",
+     "price": 12.54,
+     "return_pct": -37.02,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -85.11
+     "excess_pct": -83.81
     }
    }
   },
@@ -130840,11 +130840,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 138.37,
-     "return_pct": 47.94,
+     "as_of": "2026-12-23",
+     "price": 140.48,
+     "return_pct": 50.2,
      "benchmark_return_pct": 46.79,
-     "excess_pct": 1.15
+     "excess_pct": 3.41
     }
    }
   },
@@ -130888,11 +130888,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-22",
-     "price": 97.51,
-     "return_pct": 37.43,
+     "as_of": "2026-12-23",
+     "price": 97.47,
+     "return_pct": 37.38,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -9.36
+     "excess_pct": -9.41
     }
    }
   },
@@ -130984,11 +130984,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 66.78,
-     "return_pct": 27.27,
+     "as_of": "2026-12-23",
+     "price": 66.77,
+     "return_pct": 27.25,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -19.52
+     "excess_pct": -19.54
     }
    }
   },
@@ -131032,11 +131032,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 106.69,
-     "return_pct": 162.91,
+     "as_of": "2026-12-23",
+     "price": 107.8,
+     "return_pct": 165.65,
      "benchmark_return_pct": 46.79,
-     "excess_pct": 116.12
+     "excess_pct": 118.86
     }
    }
   },
@@ -131080,11 +131080,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 50.07,
-     "return_pct": -39.1,
+     "as_of": "2026-12-23",
+     "price": 49.86,
+     "return_pct": -39.36,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -85.89
+     "excess_pct": -86.15
     }
    }
   },
@@ -131128,11 +131128,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": -2.16,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": -0.54,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -48.95
+     "excess_pct": -47.33
     }
    }
   },
@@ -131176,11 +131176,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 9.27,
-     "return_pct": 11.02,
+     "as_of": "2026-12-23",
+     "price": 9.36,
+     "return_pct": 12.1,
      "benchmark_return_pct": 46.79,
-     "excess_pct": -35.77
+     "excess_pct": -34.69
     }
    }
   },
@@ -131704,11 +131704,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 96.66,
-     "return_pct": -35.9,
+     "as_of": "2026-12-23",
+     "price": 97.76,
+     "return_pct": -35.17,
      "benchmark_return_pct": 44.55,
-     "excess_pct": -80.45
+     "excess_pct": -79.72
     }
    }
   },
@@ -131992,11 +131992,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 169.93,
-     "return_pct": 7.28,
+     "as_of": "2026-12-23",
+     "price": 172.65,
+     "return_pct": 9.0,
      "benchmark_return_pct": 50.13,
-     "excess_pct": -42.85
+     "excess_pct": -41.13
     }
    }
   },
@@ -132184,11 +132184,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 566.83,
-     "return_pct": 27.03,
+     "as_of": "2026-12-23",
+     "price": 578.61,
+     "return_pct": 29.67,
      "benchmark_return_pct": 50.13,
-     "excess_pct": -23.1
+     "excess_pct": -20.46
     }
    }
   },
@@ -132247,11 +132247,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 19.46,
-     "return_pct": 106.58,
+     "as_of": "2026-12-23",
+     "price": 19.49,
+     "return_pct": 106.9,
      "benchmark_return_pct": 50.13,
-     "excess_pct": 56.45
+     "excess_pct": 56.77
     }
    }
   },
@@ -132343,11 +132343,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": -5.42,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": -4.41,
      "benchmark_return_pct": 59.97,
-     "excess_pct": -65.39
+     "excess_pct": -64.38
     }
    }
   },
@@ -132391,11 +132391,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 92.7,
-     "return_pct": 15.89,
+     "as_of": "2026-12-23",
+     "price": 93.34,
+     "return_pct": 16.69,
      "benchmark_return_pct": 59.97,
-     "excess_pct": -44.08
+     "excess_pct": -43.28
     }
    }
   },
@@ -133159,11 +133159,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.11,
-     "return_pct": 13.52,
+     "as_of": "2026-12-23",
+     "price": 79.34,
+     "return_pct": 13.85,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -58.36
+     "excess_pct": -58.03
     }
    }
   },
@@ -133207,11 +133207,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 55.6,
-     "return_pct": 70.03,
+     "as_of": "2026-12-23",
+     "price": 56.18,
+     "return_pct": 71.8,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -1.85
+     "excess_pct": -0.08
     }
    }
   },
@@ -133303,11 +133303,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 33.43,
-     "return_pct": -23.36,
+     "as_of": "2026-12-23",
+     "price": 33.83,
+     "return_pct": -22.44,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -95.24
+     "excess_pct": -94.32
     }
    }
   },
@@ -133687,11 +133687,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 34.06,
-     "return_pct": -41.28,
+     "as_of": "2026-12-23",
+     "price": 35.2,
+     "return_pct": -39.31,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -113.16
+     "excess_pct": -111.19
     }
    }
   },
@@ -133783,11 +133783,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 135.37,
-     "return_pct": 85.36,
+     "as_of": "2026-12-23",
+     "price": 137.75,
+     "return_pct": 88.62,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 13.48
+     "excess_pct": 16.74
     }
    }
   },
@@ -133831,11 +133831,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 322.41,
-     "return_pct": 36.33,
+     "as_of": "2026-12-23",
+     "price": 278.68,
+     "return_pct": 17.84,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -35.55
+     "excess_pct": -54.04
     }
    }
   },
@@ -134422,11 +134422,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 131.76,
-     "return_pct": 28.62,
+     "as_of": "2026-12-23",
+     "price": 130.69,
+     "return_pct": 27.58,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -43.26
+     "excess_pct": -44.3
     }
    }
   },
@@ -134773,11 +134773,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.1,
-     "return_pct": 38.9,
+     "as_of": "2026-12-23",
+     "price": 283.45,
+     "return_pct": 41.07,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -32.98
+     "excess_pct": -30.81
     }
    }
   },
@@ -134965,11 +134965,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 109.36,
-     "return_pct": 179.84,
+     "as_of": "2026-12-23",
+     "price": 110.14,
+     "return_pct": 181.83,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 107.96
+     "excess_pct": 109.95
     }
    }
   },
@@ -135205,11 +135205,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 52.62,
-     "return_pct": 63.72,
+     "as_of": "2026-12-23",
+     "price": 52.99,
+     "return_pct": 64.87,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -8.16
+     "excess_pct": -7.01
     }
    }
   },
@@ -135253,11 +135253,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 62.22,
-     "return_pct": 26.36,
+     "as_of": "2026-12-23",
+     "price": 63.1,
+     "return_pct": 28.15,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -45.52
+     "excess_pct": -43.73
     }
    }
   },
@@ -135301,11 +135301,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 71.0,
-     "return_pct": 0.52,
+     "as_of": "2026-12-23",
+     "price": 71.81,
+     "return_pct": 1.67,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -71.36
+     "excess_pct": -70.21
     }
    }
   },
@@ -135652,11 +135652,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 244.31,
-     "return_pct": 142.68,
+     "as_of": "2026-12-23",
+     "price": 226.39,
+     "return_pct": 124.88,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 70.8
+     "excess_pct": 53.0
     }
    }
   },
@@ -135748,11 +135748,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 77.07,
-     "return_pct": 18.24,
+     "as_of": "2026-12-23",
+     "price": 78.29,
+     "return_pct": 20.11,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -53.64
+     "excess_pct": -51.77
     }
    }
   },
@@ -135892,11 +135892,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 138.37,
-     "return_pct": 96.77,
+     "as_of": "2026-12-23",
+     "price": 140.48,
+     "return_pct": 99.77,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 24.89
+     "excess_pct": 27.89
     }
    }
   },
@@ -135988,11 +135988,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 201.15,
-     "return_pct": 56.46,
+     "as_of": "2026-12-23",
+     "price": 202.52,
+     "return_pct": 57.53,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -15.42
+     "excess_pct": -14.35
     }
    }
   },
@@ -136036,11 +136036,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 46.11,
-     "return_pct": -45.11,
+     "as_of": "2026-12-23",
+     "price": 46.62,
+     "return_pct": -44.5,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -116.99
+     "excess_pct": -116.38
     }
    }
   },
@@ -136132,11 +136132,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 196.3,
-     "return_pct": 71.49,
+     "as_of": "2026-12-23",
+     "price": 196.16,
+     "return_pct": 71.36,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -0.39
+     "excess_pct": -0.52
     }
    }
   },
@@ -136180,11 +136180,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 398.02,
-     "return_pct": 40.17,
+     "as_of": "2026-12-23",
+     "price": 402.88,
+     "return_pct": 41.88,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -31.71
+     "excess_pct": -30.0
     }
    }
   },
@@ -136228,11 +136228,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 58.26,
-     "return_pct": 72.67,
+     "as_of": "2026-12-23",
+     "price": 59.2,
+     "return_pct": 75.46,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 0.79
+     "excess_pct": 3.58
     }
    }
   },
@@ -136276,11 +136276,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 170.9,
-     "return_pct": 20.73,
+     "as_of": "2026-12-23",
+     "price": 171.27,
+     "return_pct": 20.99,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -51.15
+     "excess_pct": -50.89
     }
    }
   },
@@ -136564,11 +136564,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.69,
-     "return_pct": -3.48,
+     "as_of": "2026-12-23",
+     "price": 14.79,
+     "return_pct": -2.83,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -75.36
+     "excess_pct": -74.71
     }
    }
   },
@@ -136612,11 +136612,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 56.24,
-     "return_pct": 22.85,
+     "as_of": "2026-12-23",
+     "price": 57.67,
+     "return_pct": 25.97,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -49.03
+     "excess_pct": -45.91
     }
    }
   },
@@ -136660,11 +136660,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 86.64,
-     "return_pct": 44.62,
+     "as_of": "2026-12-23",
+     "price": 88.65,
+     "return_pct": 47.98,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -27.26
+     "excess_pct": -23.9
     }
    }
   },
@@ -136852,11 +136852,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 566.83,
-     "return_pct": 28.18,
+     "as_of": "2026-12-23",
+     "price": 578.61,
+     "return_pct": 30.84,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -43.7
+     "excess_pct": -41.04
     }
    }
   },
@@ -136900,11 +136900,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 153.96,
-     "return_pct": 126.95,
+     "as_of": "2026-12-23",
+     "price": 155.74,
+     "return_pct": 129.57,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 55.07
+     "excess_pct": 57.69
     }
    }
   },
@@ -137044,11 +137044,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.74,
-     "return_pct": 36.99,
+     "as_of": "2026-12-23",
+     "price": 80.78,
+     "return_pct": 38.77,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -34.89
+     "excess_pct": -33.11
     }
    }
   },
@@ -137188,11 +137188,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 1532.54,
-     "return_pct": 233.64,
+     "as_of": "2026-12-23",
+     "price": 1449.62,
+     "return_pct": 215.59,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 161.76
+     "excess_pct": 143.71
     }
    }
   },
@@ -137428,11 +137428,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 658.99,
-     "return_pct": 66.47,
+     "as_of": "2026-12-23",
+     "price": 673.37,
+     "return_pct": 70.11,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -5.41
+     "excess_pct": -1.77
     }
    }
   },
@@ -137539,11 +137539,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 401.12,
-     "return_pct": 107.03,
+     "as_of": "2026-12-23",
+     "price": 399.05,
+     "return_pct": 105.96,
      "benchmark_return_pct": 71.88,
-     "excess_pct": 35.15
+     "excess_pct": 34.08
     }
    }
   },
@@ -137587,11 +137587,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 188.05,
-     "return_pct": 54.01,
+     "as_of": "2026-12-23",
+     "price": 190.53,
+     "return_pct": 56.04,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -17.87
+     "excess_pct": -15.84
     }
    }
   },
@@ -137923,11 +137923,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 93.78,
-     "return_pct": 53.76,
+     "as_of": "2026-12-23",
+     "price": 93.0,
+     "return_pct": 52.48,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -18.12
+     "excess_pct": -19.4
     }
    }
   },
@@ -137971,11 +137971,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": 4.52,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": 6.25,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -67.36
+     "excess_pct": -65.63
     }
    }
   },
@@ -138256,11 +138256,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 9.27,
-     "return_pct": 12.09,
+     "as_of": "2026-12-23",
+     "price": 9.36,
+     "return_pct": 13.18,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -59.79
+     "excess_pct": -58.7
     }
    }
   },
@@ -138304,11 +138304,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 39.5,
-     "return_pct": -31.86,
+     "as_of": "2026-12-23",
+     "price": 38.04,
+     "return_pct": -34.38,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -103.74
+     "excess_pct": -106.26
     }
    }
   },
@@ -138688,11 +138688,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 19.46,
-     "return_pct": -13.4,
+     "as_of": "2026-12-23",
+     "price": 19.49,
+     "return_pct": -13.26,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -85.28
+     "excess_pct": -85.14
     }
    }
   },
@@ -138784,11 +138784,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 38.15,
-     "return_pct": 18.26,
+     "as_of": "2026-12-23",
+     "price": 38.48,
+     "return_pct": 19.28,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -53.62
+     "excess_pct": -52.6
     }
    }
   },
@@ -138880,11 +138880,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 378.87,
-     "return_pct": -13.93,
+     "as_of": "2026-12-23",
+     "price": 383.4,
+     "return_pct": -12.9,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -85.81
+     "excess_pct": -84.78
     }
    }
   },
@@ -139072,11 +139072,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.48,
-     "return_pct": 54.76,
+     "as_of": "2026-12-23",
+     "price": 66.64,
+     "return_pct": 57.5,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -17.12
+     "excess_pct": -14.38
     }
    }
   },
@@ -139231,11 +139231,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 48.37,
-     "return_pct": 14.03,
+     "as_of": "2026-12-23",
+     "price": 48.48,
+     "return_pct": 14.29,
      "benchmark_return_pct": 71.88,
-     "excess_pct": -57.85
+     "excess_pct": -57.59
     }
    }
   },
@@ -139423,11 +139423,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 32.62,
-     "return_pct": -2.77,
+     "as_of": "2026-12-23",
+     "price": 33.16,
+     "return_pct": -1.16,
      "benchmark_return_pct": 62.78,
-     "excess_pct": -65.55
+     "excess_pct": -63.94
     }
    }
   },
@@ -139615,11 +139615,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": 10.11,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": 11.28,
      "benchmark_return_pct": 62.78,
-     "excess_pct": -52.67
+     "excess_pct": -51.5
     }
    }
   },
@@ -139711,11 +139711,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.48,
-     "return_pct": 36.76,
+     "as_of": "2026-12-23",
+     "price": 66.64,
+     "return_pct": 39.18,
      "benchmark_return_pct": 62.78,
-     "excess_pct": -26.02
+     "excess_pct": -23.6
     }
    }
   },
@@ -139807,11 +139807,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 1532.54,
-     "return_pct": 191.96,
+     "as_of": "2026-12-23",
+     "price": 1449.62,
+     "return_pct": 176.16,
      "benchmark_return_pct": 62.78,
-     "excess_pct": 129.18
+     "excess_pct": 113.38
     }
    }
   },
@@ -139855,11 +139855,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 1532.54,
-     "return_pct": 191.96,
+     "as_of": "2026-12-23",
+     "price": 1449.62,
+     "return_pct": 176.16,
      "benchmark_return_pct": 62.78,
-     "excess_pct": 129.18
+     "excess_pct": 113.38
     }
    }
   },
@@ -139999,11 +139999,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 27.28,
-     "return_pct": -26.43,
+     "as_of": "2026-12-23",
+     "price": 27.4,
+     "return_pct": -26.11,
      "benchmark_return_pct": 62.78,
-     "excess_pct": -89.21
+     "excess_pct": -88.89
     }
    }
   },
@@ -140398,11 +140398,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.11,
-     "return_pct": 13.39,
+     "as_of": "2026-12-23",
+     "price": 79.34,
+     "return_pct": 13.72,
      "benchmark_return_pct": 65.49,
-     "excess_pct": -52.1
+     "excess_pct": -51.77
     }
    }
   },
@@ -140494,11 +140494,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.69,
-     "return_pct": -14.99,
+     "as_of": "2026-12-23",
+     "price": 14.79,
+     "return_pct": -14.41,
      "benchmark_return_pct": 65.49,
-     "excess_pct": -80.48
+     "excess_pct": -79.9
     }
    }
   },
@@ -140590,11 +140590,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 398.02,
-     "return_pct": 20.81,
+     "as_of": "2026-12-23",
+     "price": 402.88,
+     "return_pct": 22.28,
      "benchmark_return_pct": 65.49,
-     "excess_pct": -44.68
+     "excess_pct": -43.21
     }
    }
   },
@@ -140734,11 +140734,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 131.76,
-     "return_pct": 36.52,
+     "as_of": "2026-12-23",
+     "price": 130.69,
+     "return_pct": 35.42,
      "benchmark_return_pct": 65.49,
-     "excess_pct": -28.97
+     "excess_pct": -30.07
     }
    }
   },
@@ -140782,11 +140782,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 279.1,
-     "return_pct": 24.97,
+     "as_of": "2026-12-23",
+     "price": 283.45,
+     "return_pct": 26.91,
      "benchmark_return_pct": 65.49,
-     "excess_pct": -40.52
+     "excess_pct": -38.58
     }
    }
   },
@@ -140830,11 +140830,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 71.0,
-     "return_pct": -8.48,
+     "as_of": "2026-12-23",
+     "price": 71.81,
+     "return_pct": -7.44,
      "benchmark_return_pct": 65.49,
-     "excess_pct": -73.97
+     "excess_pct": -72.93
     }
    }
   },
@@ -140878,11 +140878,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 398.02,
-     "return_pct": 20.81,
+     "as_of": "2026-12-23",
+     "price": 402.88,
+     "return_pct": 22.28,
      "benchmark_return_pct": 65.49,
-     "excess_pct": -44.68
+     "excess_pct": -43.21
     }
    }
   },
@@ -141070,11 +141070,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 86.64,
-     "return_pct": 45.16,
+     "as_of": "2026-12-23",
+     "price": 88.65,
+     "return_pct": 48.53,
      "benchmark_return_pct": 74.11,
-     "excess_pct": -28.95
+     "excess_pct": -25.58
     }
    }
   },
@@ -141118,11 +141118,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 17.11,
-     "return_pct": -59.45,
+     "as_of": "2026-12-23",
+     "price": 17.64,
+     "return_pct": -58.19,
      "benchmark_return_pct": 74.11,
-     "excess_pct": -133.56
+     "excess_pct": -132.3
     }
    }
   },
@@ -141262,11 +141262,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.74,
-     "return_pct": 18.78,
+     "as_of": "2026-12-23",
+     "price": 80.78,
+     "return_pct": 20.33,
      "benchmark_return_pct": 74.11,
-     "excess_pct": -55.33
+     "excess_pct": -53.78
     }
    }
   },
@@ -141358,11 +141358,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 9.27,
-     "return_pct": 13.74,
+     "as_of": "2026-12-23",
+     "price": 9.36,
+     "return_pct": 14.85,
      "benchmark_return_pct": 74.11,
-     "excess_pct": -60.37
+     "excess_pct": -59.26
     }
    }
   },
@@ -141406,11 +141406,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 19.46,
-     "return_pct": -9.07,
+     "as_of": "2026-12-23",
+     "price": 19.49,
+     "return_pct": -8.93,
      "benchmark_return_pct": 74.11,
-     "excess_pct": -83.18
+     "excess_pct": -83.04
     }
    }
   },
@@ -141454,11 +141454,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 92.7,
-     "return_pct": 12.02,
+     "as_of": "2026-12-23",
+     "price": 93.34,
+     "return_pct": 12.8,
      "benchmark_return_pct": 74.11,
-     "excess_pct": -62.09
+     "excess_pct": -61.31
     }
    }
   },
@@ -141694,11 +141694,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 17.11,
-     "return_pct": -63.08,
+     "as_of": "2026-12-23",
+     "price": 17.64,
+     "return_pct": -61.93,
      "benchmark_return_pct": 78.72,
-     "excess_pct": -141.8
+     "excess_pct": -140.65
     }
    }
   },
@@ -141886,11 +141886,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 395.77,
-     "return_pct": 115.44,
+     "as_of": "2026-12-23",
+     "price": 397.47,
+     "return_pct": 116.37,
      "benchmark_return_pct": 78.72,
-     "excess_pct": 36.72
+     "excess_pct": 37.65
     }
    }
   },
@@ -142126,11 +142126,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 207.25,
-     "return_pct": 6.75,
+     "as_of": "2026-12-23",
+     "price": 210.63,
+     "return_pct": 8.49,
      "benchmark_return_pct": 78.72,
-     "excess_pct": -71.97
+     "excess_pct": -70.23
     }
    }
   },
@@ -142366,11 +142366,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.48,
-     "return_pct": 17.83,
+     "as_of": "2026-12-23",
+     "price": 66.64,
+     "return_pct": 19.92,
      "benchmark_return_pct": 78.72,
-     "excess_pct": -60.89
+     "excess_pct": -58.8
     }
    }
   },
@@ -142414,11 +142414,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.05,
-     "return_pct": 21.65,
+     "as_of": "2026-12-23",
+     "price": 165.73,
+     "return_pct": 24.41,
      "benchmark_return_pct": 78.72,
-     "excess_pct": -57.07
+     "excess_pct": -54.31
     }
    }
   },
@@ -142510,11 +142510,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.05,
-     "return_pct": 21.65,
+     "as_of": "2026-12-23",
+     "price": 165.73,
+     "return_pct": 24.41,
      "benchmark_return_pct": 78.72,
-     "excess_pct": -57.07
+     "excess_pct": -54.31
     }
    }
   },
@@ -142558,11 +142558,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 36.64,
-     "return_pct": 65.49,
+     "as_of": "2026-12-23",
+     "price": 37.05,
+     "return_pct": 67.34,
      "benchmark_return_pct": 78.72,
-     "excess_pct": -13.23
+     "excess_pct": -11.38
     }
    }
   },
@@ -142750,11 +142750,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 188.45,
-     "return_pct": -26.07,
+     "as_of": "2026-12-23",
+     "price": 189.05,
+     "return_pct": -25.84,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -112.13
+     "excess_pct": -111.9
     }
    }
   },
@@ -142990,11 +142990,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.11,
-     "return_pct": -4.07,
+     "as_of": "2026-12-23",
+     "price": 79.34,
+     "return_pct": -3.8,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -90.13
+     "excess_pct": -89.86
     }
    }
   },
@@ -143038,11 +143038,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 129.72,
-     "return_pct": -2.47,
+     "as_of": "2026-12-23",
+     "price": 129.19,
+     "return_pct": -2.86,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -88.53
+     "excess_pct": -88.92
     }
    }
   },
@@ -143086,11 +143086,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 55.6,
-     "return_pct": 70.5,
+     "as_of": "2026-12-23",
+     "price": 56.18,
+     "return_pct": 72.28,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -15.56
+     "excess_pct": -13.78
     }
    }
   },
@@ -143134,11 +143134,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 144.07,
-     "return_pct": 15.77,
+     "as_of": "2026-12-23",
+     "price": 141.87,
+     "return_pct": 14.0,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -70.29
+     "excess_pct": -72.06
     }
    }
   },
@@ -143230,11 +143230,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 7.76,
-     "return_pct": -16.78,
+     "as_of": "2026-12-23",
+     "price": 7.67,
+     "return_pct": -17.75,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -102.84
+     "excess_pct": -103.81
     }
    }
   },
@@ -143278,11 +143278,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 33.43,
-     "return_pct": -4.21,
+     "as_of": "2026-12-23",
+     "price": 33.83,
+     "return_pct": -3.07,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -90.27
+     "excess_pct": -89.13
     }
    }
   },
@@ -143566,11 +143566,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 113.86,
-     "return_pct": 107.7,
+     "as_of": "2026-12-23",
+     "price": 115.82,
+     "return_pct": 111.27,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 21.64
+     "excess_pct": 25.21
     }
    }
   },
@@ -143854,11 +143854,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 34.06,
-     "return_pct": 15.09,
+     "as_of": "2026-12-23",
+     "price": 35.2,
+     "return_pct": 18.95,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -70.97
+     "excess_pct": -67.11
     }
    }
   },
@@ -143902,11 +143902,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 384.35,
-     "return_pct": 138.7,
+     "as_of": "2026-12-23",
+     "price": 381.52,
+     "return_pct": 136.94,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 52.64
+     "excess_pct": 50.88
     }
    }
   },
@@ -143950,11 +143950,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 135.37,
-     "return_pct": 60.41,
+     "as_of": "2026-12-23",
+     "price": 137.75,
+     "return_pct": 63.23,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -25.65
+     "excess_pct": -22.83
     }
    }
   },
@@ -143998,11 +143998,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 270.18,
-     "return_pct": 255.59,
+     "as_of": "2026-12-23",
+     "price": 278.11,
+     "return_pct": 266.03,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 169.53
+     "excess_pct": 179.97
     }
    }
   },
@@ -144046,11 +144046,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 29.5,
-     "return_pct": -42.5,
+     "as_of": "2026-12-23",
+     "price": 29.51,
+     "return_pct": -42.48,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -128.56
+     "excess_pct": -128.54
     }
    }
   },
@@ -144094,11 +144094,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 322.41,
-     "return_pct": 68.42,
+     "as_of": "2026-12-23",
+     "price": 278.68,
+     "return_pct": 45.58,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -17.64
+     "excess_pct": -40.48
     }
    }
   },
@@ -144748,11 +144748,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 313.27,
-     "return_pct": 62.23,
+     "as_of": "2026-12-23",
+     "price": 311.43,
+     "return_pct": 61.28,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -23.83
+     "excess_pct": -24.78
     }
    }
   },
@@ -144955,11 +144955,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 162.05,
-     "return_pct": 28.41,
+     "as_of": "2026-12-23",
+     "price": 165.73,
+     "return_pct": 31.32,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -57.65
+     "excess_pct": -54.74
     }
    }
   },
@@ -145003,11 +145003,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 348.54,
-     "return_pct": 49.98,
+     "as_of": "2026-12-23",
+     "price": 350.1,
+     "return_pct": 50.65,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -36.08
+     "excess_pct": -35.41
     }
    }
   },
@@ -145147,11 +145147,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 169.93,
-     "return_pct": 27.35,
+     "as_of": "2026-12-23",
+     "price": 172.65,
+     "return_pct": 29.38,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -58.71
+     "excess_pct": -56.68
     }
    }
   },
@@ -145435,11 +145435,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 268.92,
-     "return_pct": 61.87,
+     "as_of": "2026-12-23",
+     "price": 272.27,
+     "return_pct": 63.89,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -24.19
+     "excess_pct": -22.17
     }
    }
   },
@@ -145483,11 +145483,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 109.36,
-     "return_pct": 188.62,
+     "as_of": "2026-12-23",
+     "price": 110.14,
+     "return_pct": 190.68,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 102.56
+     "excess_pct": 104.62
     }
    }
   },
@@ -145579,11 +145579,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 151.5,
-     "return_pct": 9.67,
+     "as_of": "2026-12-23",
+     "price": 152.28,
+     "return_pct": 10.24,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -76.39
+     "excess_pct": -75.82
     }
    }
   },
@@ -145723,11 +145723,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 52.62,
-     "return_pct": 11.22,
+     "as_of": "2026-12-23",
+     "price": 52.99,
+     "return_pct": 12.01,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -74.84
+     "excess_pct": -74.05
     }
    }
   },
@@ -145771,11 +145771,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 62.22,
-     "return_pct": 4.94,
+     "as_of": "2026-12-23",
+     "price": 63.1,
+     "return_pct": 6.43,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -81.12
+     "excess_pct": -79.63
     }
    }
   },
@@ -145819,11 +145819,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 41.87,
-     "return_pct": -10.34,
+     "as_of": "2026-12-23",
+     "price": 42.44,
+     "return_pct": -9.12,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -96.4
+     "excess_pct": -95.18
     }
    }
   },
@@ -146011,11 +146011,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": 2.14,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": 3.23,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -83.92
+     "excess_pct": -82.83
     }
    }
   },
@@ -146170,11 +146170,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 244.31,
-     "return_pct": 140.98,
+     "as_of": "2026-12-23",
+     "price": 226.39,
+     "return_pct": 123.31,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 54.92
+     "excess_pct": 37.25
     }
    }
   },
@@ -146314,11 +146314,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 77.07,
-     "return_pct": 2.64,
+     "as_of": "2026-12-23",
+     "price": 78.29,
+     "return_pct": 4.26,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -83.42
+     "excess_pct": -81.8
     }
    }
   },
@@ -146458,11 +146458,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 69.34,
-     "return_pct": 8.99,
+     "as_of": "2026-12-23",
+     "price": 68.52,
+     "return_pct": 7.7,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -77.07
+     "excess_pct": -78.36
     }
    }
   },
@@ -146554,11 +146554,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 5.81,
-     "return_pct": -42.7,
+     "as_of": "2026-12-23",
+     "price": 5.82,
+     "return_pct": -42.6,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -128.76
+     "excess_pct": -128.66
     }
    }
   },
@@ -146650,11 +146650,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 138.37,
-     "return_pct": 78.59,
+     "as_of": "2026-12-23",
+     "price": 140.48,
+     "return_pct": 81.31,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -7.47
+     "excess_pct": -4.75
     }
    }
   },
@@ -146794,11 +146794,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 201.15,
-     "return_pct": 76.09,
+     "as_of": "2026-12-23",
+     "price": 202.52,
+     "return_pct": 77.29,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -9.97
+     "excess_pct": -8.77
     }
    }
   },
@@ -146842,11 +146842,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 52.29,
-     "return_pct": 11.21,
+     "as_of": "2026-12-23",
+     "price": 53.81,
+     "return_pct": 14.44,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -74.85
+     "excess_pct": -71.62
     }
    }
   },
@@ -146986,11 +146986,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 46.11,
-     "return_pct": -49.63,
+     "as_of": "2026-12-23",
+     "price": 46.62,
+     "return_pct": -49.07,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -135.69
+     "excess_pct": -135.13
     }
    }
   },
@@ -147034,11 +147034,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 196.3,
-     "return_pct": 77.37,
+     "as_of": "2026-12-23",
+     "price": 196.16,
+     "return_pct": 77.25,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -8.69
+     "excess_pct": -8.81
     }
    }
   },
@@ -147082,11 +147082,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 58.26,
-     "return_pct": 62.01,
+     "as_of": "2026-12-23",
+     "price": 59.2,
+     "return_pct": 64.63,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -24.05
+     "excess_pct": -21.43
     }
    }
   },
@@ -147226,11 +147226,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 170.9,
-     "return_pct": 7.96,
+     "as_of": "2026-12-23",
+     "price": 171.27,
+     "return_pct": 8.19,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -78.1
+     "excess_pct": -77.87
     }
    }
   },
@@ -147274,11 +147274,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.15,
-     "return_pct": -5.11,
+     "as_of": "2026-12-23",
+     "price": 13.15,
+     "return_pct": -11.81,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -91.17
+     "excess_pct": -97.87
     }
    }
   },
@@ -147322,11 +147322,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 152.81,
-     "return_pct": 43.05,
+     "as_of": "2026-12-23",
+     "price": 153.73,
+     "return_pct": 43.91,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -43.01
+     "excess_pct": -42.15
     }
    }
   },
@@ -147514,11 +147514,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 44.21,
-     "return_pct": -5.55,
+     "as_of": "2026-12-23",
+     "price": 44.9,
+     "return_pct": -4.08,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -91.61
+     "excess_pct": -90.14
     }
    }
   },
@@ -147658,11 +147658,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.63,
-     "return_pct": 18.55,
+     "as_of": "2026-12-23",
+     "price": 65.78,
+     "return_pct": 18.82,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -67.51
+     "excess_pct": -67.24
     }
    }
   },
@@ -147802,11 +147802,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 56.24,
-     "return_pct": 24.4,
+     "as_of": "2026-12-23",
+     "price": 57.67,
+     "return_pct": 27.56,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -61.66
+     "excess_pct": -58.5
     }
    }
   },
@@ -147850,11 +147850,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 134.15,
-     "return_pct": 48.43,
+     "as_of": "2026-12-23",
+     "price": 139.12,
+     "return_pct": 53.93,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -37.63
+     "excess_pct": -32.13
     }
    }
   },
@@ -147898,11 +147898,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 21.31,
-     "return_pct": -37.76,
+     "as_of": "2026-12-23",
+     "price": 21.23,
+     "return_pct": -38.0,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -123.82
+     "excess_pct": -124.06
     }
    }
   },
@@ -148186,11 +148186,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 566.83,
-     "return_pct": 22.54,
+     "as_of": "2026-12-23",
+     "price": 578.61,
+     "return_pct": 25.09,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -63.52
+     "excess_pct": -60.97
     }
    }
   },
@@ -148234,11 +148234,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 153.96,
-     "return_pct": 63.06,
+     "as_of": "2026-12-23",
+     "price": 155.74,
+     "return_pct": 64.94,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -23.0
+     "excess_pct": -21.12
     }
    }
   },
@@ -148378,11 +148378,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 106.69,
-     "return_pct": 141.93,
+     "as_of": "2026-12-23",
+     "price": 107.8,
+     "return_pct": 144.44,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 55.87
+     "excess_pct": 58.38
     }
    }
   },
@@ -148522,11 +148522,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 479.14,
-     "return_pct": 65.63,
+     "as_of": "2026-12-23",
+     "price": 481.99,
+     "return_pct": 66.62,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -20.43
+     "excess_pct": -19.44
     }
    }
   },
@@ -148762,11 +148762,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 75.8,
-     "return_pct": 64.25,
+     "as_of": "2026-12-23",
+     "price": 76.83,
+     "return_pct": 66.48,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -21.81
+     "excess_pct": -19.58
     }
    }
   },
@@ -148858,11 +148858,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 60.99,
-     "return_pct": -25.61,
+     "as_of": "2026-12-23",
+     "price": 60.6,
+     "return_pct": -26.09,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -111.67
+     "excess_pct": -112.15
     }
    }
   },
@@ -148921,11 +148921,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 401.12,
-     "return_pct": 136.73,
+     "as_of": "2026-12-23",
+     "price": 399.05,
+     "return_pct": 135.51,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 50.67
+     "excess_pct": 49.45
     }
    }
   },
@@ -148969,11 +148969,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 188.05,
-     "return_pct": 21.97,
+     "as_of": "2026-12-23",
+     "price": 190.53,
+     "return_pct": 23.58,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -64.09
+     "excess_pct": -62.48
     }
    }
   },
@@ -149305,11 +149305,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 59.18,
-     "return_pct": 4.58,
+     "as_of": "2026-12-23",
+     "price": 59.0,
+     "return_pct": 4.26,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -81.48
+     "excess_pct": -81.8
     }
    }
   },
@@ -149401,11 +149401,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 93.78,
-     "return_pct": 67.61,
+     "as_of": "2026-12-23",
+     "price": 93.0,
+     "return_pct": 66.22,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -18.45
+     "excess_pct": -19.84
     }
    }
   },
@@ -149656,11 +149656,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 115.83,
-     "return_pct": 129.14,
+     "as_of": "2026-12-23",
+     "price": 116.87,
+     "return_pct": 131.2,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 43.08
+     "excess_pct": 45.14
     }
    }
   },
@@ -149830,11 +149830,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 47.78,
-     "return_pct": 39.46,
+     "as_of": "2026-12-23",
+     "price": 48.95,
+     "return_pct": 42.88,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -46.6
+     "excess_pct": -43.18
     }
    }
   },
@@ -149878,11 +149878,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 39.5,
-     "return_pct": -39.33,
+     "as_of": "2026-12-23",
+     "price": 38.04,
+     "return_pct": -41.58,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -125.39
+     "excess_pct": -127.64
     }
    }
   },
@@ -149926,11 +149926,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 12.19,
-     "return_pct": -1.06,
+     "as_of": "2026-12-23",
+     "price": 12.41,
+     "return_pct": 0.73,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -87.12
+     "excess_pct": -85.33
     }
    }
   },
@@ -150214,11 +150214,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 182.93,
-     "return_pct": -8.26,
+     "as_of": "2026-12-23",
+     "price": 176.16,
+     "return_pct": -11.65,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -94.32
+     "excess_pct": -97.71
     }
    }
   },
@@ -150358,11 +150358,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 43.38,
-     "return_pct": 9.13,
+     "as_of": "2026-12-23",
+     "price": 43.69,
+     "return_pct": 9.91,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -76.93
+     "excess_pct": -76.15
     }
    }
   },
@@ -150406,11 +150406,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 82.46,
-     "return_pct": 42.05,
+     "as_of": "2026-12-23",
+     "price": 83.8,
+     "return_pct": 44.36,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -44.01
+     "excess_pct": -41.7
     }
    }
   },
@@ -150454,11 +150454,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 38.15,
-     "return_pct": 23.62,
+     "as_of": "2026-12-23",
+     "price": 38.48,
+     "return_pct": 24.69,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -62.44
+     "excess_pct": -61.37
     }
    }
   },
@@ -150694,11 +150694,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 378.87,
-     "return_pct": -19.22,
+     "as_of": "2026-12-23",
+     "price": 383.4,
+     "return_pct": -18.26,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -105.28
+     "excess_pct": -104.32
     }
    }
   },
@@ -150742,11 +150742,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 99.05,
-     "return_pct": 116.5,
+     "as_of": "2026-12-23",
+     "price": 98.3,
+     "return_pct": 114.86,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 30.44
+     "excess_pct": 28.8
     }
    }
   },
@@ -150838,11 +150838,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 173.27,
-     "return_pct": -11.33,
+     "as_of": "2026-12-23",
+     "price": 172.74,
+     "return_pct": -11.6,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -97.39
+     "excess_pct": -97.66
     }
    }
   },
@@ -150886,11 +150886,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.48,
-     "return_pct": 19.62,
+     "as_of": "2026-12-23",
+     "price": 66.64,
+     "return_pct": 21.74,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -66.44
+     "excess_pct": -64.32
     }
    }
   },
@@ -150982,11 +150982,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 138.99,
-     "return_pct": -34.99,
+     "as_of": "2026-12-23",
+     "price": 140.65,
+     "return_pct": -34.21,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -121.05
+     "excess_pct": -120.27
     }
    }
   },
@@ -151030,11 +151030,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 171.13,
-     "return_pct": 18.33,
+     "as_of": "2026-12-23",
+     "price": 172.18,
+     "return_pct": 19.06,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -67.73
+     "excess_pct": -67.0
     }
    }
   },
@@ -151078,11 +151078,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 80.29,
-     "return_pct": -27.51,
+     "as_of": "2026-12-23",
+     "price": 80.56,
+     "return_pct": -27.27,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -113.57
+     "excess_pct": -113.33
     }
    }
   },
@@ -151174,11 +151174,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 82.21,
-     "return_pct": 113.48,
+     "as_of": "2026-12-23",
+     "price": 83.6,
+     "return_pct": 117.09,
      "benchmark_return_pct": 86.06,
-     "excess_pct": 27.42
+     "excess_pct": 31.03
     }
    }
   },
@@ -151318,11 +151318,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 92.7,
-     "return_pct": 12.94,
+     "as_of": "2026-12-23",
+     "price": 93.34,
+     "return_pct": 13.72,
      "benchmark_return_pct": 86.06,
-     "excess_pct": -73.12
+     "excess_pct": -72.34
     }
    }
   },
@@ -151414,11 +151414,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 21.87,
-     "return_pct": -89.01,
+     "as_of": "2026-12-23",
+     "price": 21.46,
+     "return_pct": -89.21,
      "benchmark_return_pct": 85.29,
-     "excess_pct": -174.3
+     "excess_pct": -174.5
     }
    }
   },
@@ -151510,11 +151510,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 207.25,
-     "return_pct": 3.72,
+     "as_of": "2026-12-23",
+     "price": 210.63,
+     "return_pct": 5.41,
      "benchmark_return_pct": 78.78,
-     "excess_pct": -75.06
+     "excess_pct": -73.37
     }
    }
   },
@@ -151798,11 +151798,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 105.85,
-     "return_pct": 29.91,
+     "as_of": "2026-12-23",
+     "price": 105.77,
+     "return_pct": 29.81,
      "benchmark_return_pct": 78.78,
-     "excess_pct": -48.87
+     "excess_pct": -48.97
     }
    }
   },
@@ -151846,11 +151846,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.48,
-     "return_pct": 3.77,
+     "as_of": "2026-12-23",
+     "price": 66.64,
+     "return_pct": 5.61,
      "benchmark_return_pct": 78.78,
-     "excess_pct": -75.01
+     "excess_pct": -73.17
     }
    }
   },
@@ -152470,11 +152470,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": -10.05,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": -9.09,
      "benchmark_return_pct": 80.28,
-     "excess_pct": -90.33
+     "excess_pct": -89.37
     }
    }
   },
@@ -152902,11 +152902,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 92.7,
-     "return_pct": 5.65,
+     "as_of": "2026-12-23",
+     "price": 93.34,
+     "return_pct": 6.38,
      "benchmark_return_pct": 91.0,
-     "excess_pct": -85.35
+     "excess_pct": -84.62
     }
    }
   },
@@ -153445,11 +153445,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 196.3,
-     "return_pct": 175.01,
+     "as_of": "2026-12-23",
+     "price": 196.16,
+     "return_pct": 174.81,
      "benchmark_return_pct": 92.65,
-     "excess_pct": 82.36
+     "excess_pct": 82.16
     }
    }
   },
@@ -153877,11 +153877,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": -15.99,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": -15.1,
      "benchmark_return_pct": 77.2,
-     "excess_pct": -93.19
+     "excess_pct": -92.3
     }
    }
   },
@@ -153925,11 +153925,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 188.45,
-     "return_pct": -44.23,
+     "as_of": "2026-12-23",
+     "price": 189.05,
+     "return_pct": -44.05,
      "benchmark_return_pct": 77.2,
-     "excess_pct": -121.43
+     "excess_pct": -121.25
     }
    }
   },
@@ -154261,11 +154261,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 170.9,
-     "return_pct": 15.11,
+     "as_of": "2026-12-23",
+     "price": 171.27,
+     "return_pct": 15.36,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -47.05
+     "excess_pct": -46.8
     }
    }
   },
@@ -154372,11 +154372,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 79.11,
-     "return_pct": -21.74,
+     "as_of": "2026-12-23",
+     "price": 79.34,
+     "return_pct": -21.52,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -83.9
+     "excess_pct": -83.68
     }
    }
   },
@@ -154420,11 +154420,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 55.6,
-     "return_pct": 80.46,
+     "as_of": "2026-12-23",
+     "price": 56.18,
+     "return_pct": 82.34,
      "benchmark_return_pct": 62.16,
-     "excess_pct": 18.3
+     "excess_pct": 20.18
     }
    }
   },
@@ -154852,11 +154852,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 135.37,
-     "return_pct": 47.57,
+     "as_of": "2026-12-23",
+     "price": 137.75,
+     "return_pct": 50.17,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -14.59
+     "excess_pct": -11.99
     }
    }
   },
@@ -155458,11 +155458,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 348.54,
-     "return_pct": 46.78,
+     "as_of": "2026-12-23",
+     "price": 350.1,
+     "return_pct": 47.44,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -15.38
+     "excess_pct": -14.72
     }
    }
   },
@@ -155746,11 +155746,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 109.36,
-     "return_pct": 191.24,
+     "as_of": "2026-12-23",
+     "price": 110.14,
+     "return_pct": 193.32,
      "benchmark_return_pct": 62.16,
-     "excess_pct": 129.08
+     "excess_pct": 131.16
     }
    }
   },
@@ -156226,11 +156226,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 99.77,
-     "return_pct": -29.19,
+     "as_of": "2026-12-23",
+     "price": 101.32,
+     "return_pct": -28.09,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -91.35
+     "excess_pct": -90.25
     }
    }
   },
@@ -156274,11 +156274,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 69.34,
-     "return_pct": -22.45,
+     "as_of": "2026-12-23",
+     "price": 68.52,
+     "return_pct": -23.36,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -84.61
+     "excess_pct": -85.52
     }
    }
   },
@@ -156370,11 +156370,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 138.37,
-     "return_pct": 97.08,
+     "as_of": "2026-12-23",
+     "price": 140.48,
+     "return_pct": 100.09,
      "benchmark_return_pct": 62.16,
-     "excess_pct": 34.92
+     "excess_pct": 37.93
     }
    }
   },
@@ -156466,11 +156466,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 52.29,
-     "return_pct": 0.17,
+     "as_of": "2026-12-23",
+     "price": 53.81,
+     "return_pct": 3.08,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -61.99
+     "excess_pct": -59.08
     }
    }
   },
@@ -156514,11 +156514,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 46.11,
-     "return_pct": -44.75,
+     "as_of": "2026-12-23",
+     "price": 46.62,
+     "return_pct": -44.14,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -106.91
+     "excess_pct": -106.3
     }
    }
   },
@@ -156658,11 +156658,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 58.26,
-     "return_pct": 15.39,
+     "as_of": "2026-12-23",
+     "price": 59.2,
+     "return_pct": 17.25,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -46.77
+     "excess_pct": -44.91
     }
    }
   },
@@ -156802,11 +156802,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.15,
-     "return_pct": -15.08,
+     "as_of": "2026-12-23",
+     "price": 13.15,
+     "return_pct": -21.08,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -77.24
+     "excess_pct": -83.24
     }
    }
   },
@@ -157042,11 +157042,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 44.21,
-     "return_pct": -20.67,
+     "as_of": "2026-12-23",
+     "price": 44.9,
+     "return_pct": -19.43,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -82.83
+     "excess_pct": -81.59
     }
    }
   },
@@ -157138,11 +157138,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.63,
-     "return_pct": 19.59,
+     "as_of": "2026-12-23",
+     "price": 65.78,
+     "return_pct": 19.86,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -42.57
+     "excess_pct": -42.3
     }
    }
   },
@@ -157186,11 +157186,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 14.69,
-     "return_pct": 19.72,
+     "as_of": "2026-12-23",
+     "price": 14.79,
+     "return_pct": 20.54,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -42.44
+     "excess_pct": -41.62
     }
    }
   },
@@ -157234,11 +157234,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 134.15,
-     "return_pct": 34.92,
+     "as_of": "2026-12-23",
+     "price": 139.12,
+     "return_pct": 39.92,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -27.24
+     "excess_pct": -22.24
     }
    }
   },
@@ -157282,11 +157282,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 21.31,
-     "return_pct": -49.99,
+     "as_of": "2026-12-23",
+     "price": 21.23,
+     "return_pct": -50.18,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -112.15
+     "excess_pct": -112.34
     }
    }
   },
@@ -157393,11 +157393,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 566.83,
-     "return_pct": 24.64,
+     "as_of": "2026-12-23",
+     "price": 578.61,
+     "return_pct": 27.23,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -37.52
+     "excess_pct": -34.93
     }
    }
   },
@@ -157441,11 +157441,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 153.96,
-     "return_pct": 33.24,
+     "as_of": "2026-12-23",
+     "price": 155.74,
+     "return_pct": 34.78,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -28.92
+     "excess_pct": -27.38
     }
    }
   },
@@ -157633,11 +157633,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 637.0,
-     "return_pct": 23.45,
+     "as_of": "2026-12-23",
+     "price": 643.56,
+     "return_pct": 24.72,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -38.71
+     "excess_pct": -37.44
     }
    }
   },
@@ -157825,11 +157825,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 75.8,
-     "return_pct": 43.81,
+     "as_of": "2026-12-23",
+     "price": 76.83,
+     "return_pct": 45.76,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -18.35
+     "excess_pct": -16.4
     }
    }
   },
@@ -157888,11 +157888,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 658.99,
-     "return_pct": 81.06,
+     "as_of": "2026-12-23",
+     "price": 673.37,
+     "return_pct": 85.01,
      "benchmark_return_pct": 62.16,
-     "excess_pct": 18.9
+     "excess_pct": 22.85
     }
    }
   },
@@ -157999,11 +157999,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 188.05,
-     "return_pct": 14.21,
+     "as_of": "2026-12-23",
+     "price": 190.53,
+     "return_pct": 15.71,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -47.95
+     "excess_pct": -46.45
     }
    }
   },
@@ -158398,11 +158398,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 719.28,
-     "return_pct": 29.97,
+     "as_of": "2026-12-23",
+     "price": 724.43,
+     "return_pct": 30.9,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -32.19
+     "excess_pct": -31.26
     }
    }
   },
@@ -158782,11 +158782,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 43.38,
-     "return_pct": -8.98,
+     "as_of": "2026-12-23",
+     "price": 43.69,
+     "return_pct": -8.33,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -71.14
+     "excess_pct": -70.49
     }
    }
   },
@@ -158830,11 +158830,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 82.46,
-     "return_pct": 19.4,
+     "as_of": "2026-12-23",
+     "price": 83.8,
+     "return_pct": 21.34,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -42.76
+     "excess_pct": -40.82
     }
    }
   },
@@ -159070,11 +159070,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 65.48,
-     "return_pct": -24.15,
+     "as_of": "2026-12-23",
+     "price": 66.64,
+     "return_pct": -22.81,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -86.31
+     "excess_pct": -84.97
     }
    }
   },
@@ -159118,11 +159118,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 138.99,
-     "return_pct": -38.58,
+     "as_of": "2026-12-23",
+     "price": 140.65,
+     "return_pct": -37.85,
      "benchmark_return_pct": 62.16,
-     "excess_pct": -100.74
+     "excess_pct": -100.01
     }
    }
   },
@@ -159340,11 +159340,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 199.07,
-     "return_pct": -6.88,
+     "as_of": "2026-12-23",
+     "price": 201.18,
+     "return_pct": -5.89,
      "benchmark_return_pct": 88.52,
-     "excess_pct": -95.4
+     "excess_pct": -94.41
     }
    }
   },
@@ -159787,11 +159787,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 92.7,
-     "return_pct": 0.41,
+     "as_of": "2026-12-23",
+     "price": 93.34,
+     "return_pct": 1.1,
      "benchmark_return_pct": 136.52,
-     "excess_pct": -136.11
+     "excess_pct": -135.42
     }
    }
   },
@@ -160219,11 +160219,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 658.99,
-     "return_pct": 118.64,
+     "as_of": "2026-12-23",
+     "price": 673.37,
+     "return_pct": 123.41,
      "benchmark_return_pct": 140.37,
-     "excess_pct": -21.73
+     "excess_pct": -16.96
     }
    }
   },
@@ -160507,11 +160507,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 113.91,
-     "return_pct": 211.06,
+     "as_of": "2026-12-23",
+     "price": 115.27,
+     "return_pct": 214.77,
      "benchmark_return_pct": 159.71,
-     "excess_pct": 51.35
+     "excess_pct": 55.06
     }
    }
   },
@@ -160843,11 +160843,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 52.62,
-     "return_pct": 50.6,
+     "as_of": "2026-12-23",
+     "price": 52.99,
+     "return_pct": 51.66,
      "benchmark_return_pct": 159.71,
-     "excess_pct": -109.11
+     "excess_pct": -108.05
     }
    }
   },
@@ -160987,11 +160987,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 103.44,
-     "return_pct": 40.18,
+     "as_of": "2026-12-23",
+     "price": 105.4,
+     "return_pct": 42.84,
      "benchmark_return_pct": 159.71,
-     "excess_pct": -119.53
+     "excess_pct": -116.87
     }
    }
   },
@@ -161035,11 +161035,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 81.28,
-     "return_pct": 48.24,
+     "as_of": "2026-12-23",
+     "price": 80.92,
+     "return_pct": 47.58,
      "benchmark_return_pct": 159.71,
-     "excess_pct": -111.47
+     "excess_pct": -112.13
     }
    }
   },
@@ -161227,11 +161227,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 75.8,
-     "return_pct": 99.95,
+     "as_of": "2026-12-23",
+     "price": 76.83,
+     "return_pct": 102.66,
      "benchmark_return_pct": 159.71,
-     "excess_pct": -59.76
+     "excess_pct": -57.05
     }
    }
   },
@@ -161467,11 +161467,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 82.21,
-     "return_pct": 244.41,
+     "as_of": "2026-12-23",
+     "price": 83.6,
+     "return_pct": 250.23,
      "benchmark_return_pct": 198.37,
-     "excess_pct": 46.04
+     "excess_pct": 51.86
     }
    }
   },
@@ -162346,11 +162346,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 566.83,
-     "return_pct": 65.87,
+     "as_of": "2026-12-23",
+     "price": 578.61,
+     "return_pct": 69.32,
      "benchmark_return_pct": 135.67,
-     "excess_pct": -69.8
+     "excess_pct": -66.35
     }
    }
   },
@@ -162778,11 +162778,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 103.44,
-     "return_pct": 24.31,
+     "as_of": "2026-12-23",
+     "price": 105.4,
+     "return_pct": 26.67,
      "benchmark_return_pct": 139.9,
-     "excess_pct": -115.59
+     "excess_pct": -113.23
     }
    }
   },
@@ -162970,11 +162970,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 658.99,
-     "return_pct": 136.15,
+     "as_of": "2026-12-23",
+     "price": 673.37,
+     "return_pct": 141.31,
      "benchmark_return_pct": 139.9,
-     "excess_pct": -3.75
+     "excess_pct": 1.41
     }
    }
   },
@@ -164695,11 +164695,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 92.7,
-     "return_pct": -13.74,
+     "as_of": "2026-12-23",
+     "price": 93.34,
+     "return_pct": -13.15,
      "benchmark_return_pct": 152.61,
-     "excess_pct": -166.35
+     "excess_pct": -165.76
     }
    }
   },
@@ -164743,11 +164743,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-21",
-     "price": 658.99,
-     "return_pct": 135.26,
+     "as_of": "2026-12-23",
+     "price": 673.37,
+     "return_pct": 140.39,
      "benchmark_return_pct": 152.61,
-     "excess_pct": -17.35
+     "excess_pct": -12.22
     }
    }
   },

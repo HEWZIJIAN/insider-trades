@@ -1088,6 +1088,21 @@
   ]
  },
  {
+  "person_id": "dwight-evans-pa03",
+  "name": "Dwight Evans",
+  "roles": [
+   "House (PA03)"
+  ],
+  "sources": [
+   "house_clerk_ptr"
+  ],
+  "trade_count": 9,
+  "document_count": 0,
+  "first_seen": "2025-12-05",
+  "last_seen": "2026-12-14",
+  "positions": []
+ },
+ {
   "person_id": "debbie-dingell-mi06",
   "name": "Debbie Dingell",
   "roles": [
@@ -1205,21 +1220,6 @@
   "document_count": 0,
   "first_seen": "2026-07-01",
   "last_seen": "2026-07-01",
-  "positions": []
- },
- {
-  "person_id": "dwight-evans-pa03",
-  "name": "Dwight Evans",
-  "roles": [
-   "House (PA03)"
-  ],
-  "sources": [
-   "house_clerk_ptr"
-  ],
-  "trade_count": 8,
-  "document_count": 0,
-  "first_seen": "2025-12-05",
-  "last_seen": "2026-06-11",
   "positions": []
  },
  {
