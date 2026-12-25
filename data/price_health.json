@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-25T00:34:04+00:00",
+ "checked_at": "2026-12-25T07:21:40+00:00",
  "equities": {
   "provider": "Yahoo Finance chart API",
   "ok": true,
-  "points": 7,
-  "latest": "2026-12-23",
-  "latest_close": 734.4400024414062
+  "points": 8,
+  "latest": "2026-12-24",
+  "latest_close": 740.22998046875
  },
  "crypto": {
   "provider": "CoinGecko public API",
   "ok": true,
-  "points": 10,
-  "latest": "2026-12-24",
-  "latest_close": 47005.32981073412
+  "points": 11,
+  "latest": "2026-12-25",
+  "latest_close": 49201.95749464543
  }
 }
