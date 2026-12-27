@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:42:03+00:00",
+ "generated_at": "2026-12-27T02:16:08+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -162,11 +162,11 @@
     },
     "d30": {
      "status": "ok",
-     "n": 82,
-     "win_rate_vs_benchmark_pct": 53.7,
-     "avg_return_pct": 0.49,
-     "avg_excess_pct": 1.2,
-     "median_excess_pct": 0.69
+     "n": 83,
+     "win_rate_vs_benchmark_pct": 53.0,
+     "avg_return_pct": 0.4,
+     "avg_excess_pct": 1.08,
+     "median_excess_pct": 0.53
     },
     "d90": {
      "status": "ok",
@@ -7989,8 +7989,12 @@
      "excess_pct": 2.01
     },
     "d30": {
-     "status": "pending",
-     "detail": "+30d falls in the future"
+     "status": "ok",
+     "as_of": "2026-12-24",
+     "price": 179.05,
+     "return_pct": -7.08,
+     "benchmark_return_pct": 1.64,
+     "excess_pct": -8.72
     },
     "d90": {
      "status": "pending",
