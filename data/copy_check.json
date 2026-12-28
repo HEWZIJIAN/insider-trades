@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:44:42+00:00",
+ "generated_at": "2026-12-28T18:37:49+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -18,20 +18,20 @@
  },
  "counts": {
   "eligible_buys": 3510,
-  "measured": 3405,
-  "unmeasurable": 105
+  "measured": 3404,
+  "unmeasurable": 106
  },
  "people": [
   {
    "person_id": "lucia-kay-ms-mcbath-ga07",
    "person": "Lucia Kay Ms McBath",
-   "measured_buys": 1463,
-   "underlying_filing_rows": 1653,
-   "distinct_baseline_dates": 77,
+   "measured_buys": 1462,
+   "underlying_filing_rows": 1652,
+   "distinct_baseline_dates": 76,
    "by_horizon": {
     "d7": {
      "status": "ok",
-     "n": 1463,
+     "n": 1462,
      "win_rate_vs_benchmark_pct": 47.3,
      "avg_return_pct": 0.38,
      "avg_excess_pct": -0.21,
@@ -39,11 +39,11 @@
     },
     "d30": {
      "status": "ok",
-     "n": 1440,
-     "win_rate_vs_benchmark_pct": 48.3,
+     "n": 1439,
+     "win_rate_vs_benchmark_pct": 48.4,
      "avg_return_pct": 0.39,
      "avg_excess_pct": -0.46,
-     "median_excess_pct": -0.34
+     "median_excess_pct": -0.33
     },
     "d90": {
      "status": "ok",
@@ -55,11 +55,11 @@
     },
     "today": {
      "status": "ok",
-     "n": 1463,
+     "n": 1462,
      "win_rate_vs_benchmark_pct": 37.6,
-     "avg_return_pct": 44.41,
+     "avg_return_pct": 44.44,
      "avg_excess_pct": -4.03,
-     "median_excess_pct": -13.15
+     "median_excess_pct": -13.17
     }
    }
   },
@@ -4183,7 +4183,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-24",
      "price": 24.8825,
      "return_pct": 6.35,
      "benchmark_return_pct": 6.14,
@@ -13517,7 +13517,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-24",
      "price": 24.8825,
      "return_pct": -7.84,
      "benchmark_return_pct": -4.87,
@@ -15676,40 +15676,11 @@
    "disclosure_date": "2026-09-30",
    "trade_date": "2026-09-23",
    "benchmark": "SPY",
-   "measurable": true,
-   "reason": null,
-   "baseline_date": "2026-10-05",
-   "baseline_price": 30.95,
-   "horizons": {
-    "d7": {
-     "status": "ok",
-     "as_of": "2026-10-05",
-     "price": 30.95,
-     "return_pct": 0.0,
-     "benchmark_return_pct": 1.85,
-     "excess_pct": -1.85
-    },
-    "d30": {
-     "status": "ok",
-     "as_of": "2026-10-05",
-     "price": 30.95,
-     "return_pct": 0.0,
-     "benchmark_return_pct": 0.37,
-     "excess_pct": -0.37
-    },
-    "d90": {
-     "status": "pending",
-     "detail": "+90d falls in the future"
-    },
-    "today": {
-     "status": "ok",
-     "as_of": "2026-10-05",
-     "price": 30.95,
-     "return_pct": 0.0,
-     "benchmark_return_pct": -3.11,
-     "excess_pct": 3.11
-    }
-   }
+   "measurable": false,
+   "reason": "no free price history available for WBD",
+   "baseline_date": null,
+   "baseline_price": null,
+   "horizons": {}
   },
   {
    "trade_id": "house-20035402-2519",
@@ -16821,7 +16792,7 @@
    "trade_date": "2026-09-04",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 30 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -29771,7 +29742,7 @@
    "trade_date": "2026-07-07",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-08-26, 26 days later)",
+   "reason": "no free price history available for LEG",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -32153,7 +32124,7 @@
    "trade_date": "2026-06-16",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 120 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -32312,7 +32283,7 @@
    "trade_date": "2026-06-16",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-08-04, 33 days later)",
+   "reason": "no free price history available for EA",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -39782,7 +39753,7 @@
    "trade_date": "2026-05-15",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-08-04, 60 days later)",
+   "reason": "no free price history available for EA",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -45923,7 +45894,7 @@
    "trade_date": "2026-05-14",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-11-06, 159 days later)",
+   "reason": "no free price history available for ROKU",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -52754,7 +52725,7 @@
    "trade_date": "2026-04-06",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 178 days later)",
+   "reason": "no free price history available for CBZ",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -60944,7 +60915,7 @@
    "trade_date": "2026-03-13",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-22, 199 days later)",
+   "reason": "no free price history available for PSKY",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -61103,7 +61074,7 @@
    "trade_date": "2026-03-03",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-11-13, 221 days later)",
+   "reason": "no free price history available for NWE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -61694,7 +61665,7 @@
    "trade_date": "2026-03-03",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-08-31, 147 days later)",
+   "reason": "no free price history available for CRNX",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -65693,7 +65664,7 @@
    "trade_date": "2026-03-31",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 188 days later)",
+   "reason": "no free price history available for WBD",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -66731,7 +66702,7 @@
    "trade_date": "2026-03-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 188 days later)",
+   "reason": "no free price history available for WBD",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -71624,7 +71595,7 @@
    "trade_date": "2026-02-10",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 238 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -83060,7 +83031,7 @@
    "trade_date": "2026-01-09",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 236 days later)",
+   "reason": "no free price history available for WBD",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -93746,7 +93717,7 @@
    "trade_date": "2025-12-05",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
+   "reason": "no free price history available for TECH",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -94049,7 +94020,7 @@
    "trade_date": "2025-12-02",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
+   "reason": "no free price history available for TECH",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -97148,7 +97119,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-24",
      "price": 1.0,
      "return_pct": 0.0,
      "benchmark_return_pct": 9.43,
@@ -107159,7 +107130,7 @@
    "trade_date": "2024-11-01",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 420 days later)",
+   "reason": "no free price history available for WBD",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -109811,7 +109782,7 @@
    "trade_date": "2024-10-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 445 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -114665,7 +114636,7 @@
    "trade_date": "2025-01-27",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-08-26, 447 days later)",
+   "reason": "no free price history available for LEG",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -123011,7 +122982,7 @@
    "trade_date": "2025-01-09",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 637 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -129632,7 +129603,7 @@
    "trade_date": "2024-05-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 882 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -135563,7 +135534,7 @@
    "trade_date": "2023-09-11",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-12-04, 1161 days later)",
+   "reason": "no free price history available for AES",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -137993,7 +137964,7 @@
    "trade_date": "2023-09-11",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 1126 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -139190,7 +139161,7 @@
    "trade_date": "2023-09-08",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 1126 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -140165,7 +140136,7 @@
    "trade_date": "2023-08-04",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 1156 days later)",
+   "reason": "no free price history available for KVUE",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -146081,7 +146052,7 @@
    "trade_date": "2023-02-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no price within 10 days of disclosure (first available close was 2026-12-04, 1375 days later)",
+   "reason": "no free price history available for AES",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
