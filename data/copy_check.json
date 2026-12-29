@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:37:49+00:00",
+ "generated_at": "2026-12-29T02:08:38+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -18,20 +18,20 @@
  },
  "counts": {
   "eligible_buys": 3510,
-  "measured": 3404,
-  "unmeasurable": 106
+  "measured": 3405,
+  "unmeasurable": 105
  },
  "people": [
   {
    "person_id": "lucia-kay-ms-mcbath-ga07",
    "person": "Lucia Kay Ms McBath",
-   "measured_buys": 1462,
-   "underlying_filing_rows": 1652,
-   "distinct_baseline_dates": 76,
+   "measured_buys": 1463,
+   "underlying_filing_rows": 1653,
+   "distinct_baseline_dates": 77,
    "by_horizon": {
     "d7": {
      "status": "ok",
-     "n": 1462,
+     "n": 1463,
      "win_rate_vs_benchmark_pct": 47.3,
      "avg_return_pct": 0.38,
      "avg_excess_pct": -0.21,
@@ -39,11 +39,11 @@
     },
     "d30": {
      "status": "ok",
-     "n": 1439,
-     "win_rate_vs_benchmark_pct": 48.4,
+     "n": 1440,
+     "win_rate_vs_benchmark_pct": 48.3,
      "avg_return_pct": 0.39,
      "avg_excess_pct": -0.46,
-     "median_excess_pct": -0.33
+     "median_excess_pct": -0.34
     },
     "d90": {
      "status": "ok",
@@ -55,11 +55,11 @@
     },
     "today": {
      "status": "ok",
-     "n": 1462,
+     "n": 1463,
      "win_rate_vs_benchmark_pct": 37.6,
-     "avg_return_pct": 44.44,
-     "avg_excess_pct": -4.03,
-     "median_excess_pct": -13.17
+     "avg_return_pct": 44.39,
+     "avg_excess_pct": -4.04,
+     "median_excess_pct": -13.15
     }
    }
   },
@@ -98,8 +98,8 @@
      "status": "ok",
      "n": 518,
      "win_rate_vs_benchmark_pct": 44.2,
-     "avg_return_pct": 3.98,
-     "avg_excess_pct": -0.18,
+     "avg_return_pct": 3.97,
+     "avg_excess_pct": -0.19,
      "median_excess_pct": -3.02
     }
    }
@@ -4223,11 +4223,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 45.42,
-     "return_pct": 1.36,
+     "as_of": "2026-12-28",
+     "price": 44.98,
+     "return_pct": 0.38,
      "benchmark_return_pct": 6.14,
-     "excess_pct": -4.78
+     "excess_pct": -5.76
     }
    }
   },
@@ -6943,11 +6943,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 14.12,
-     "return_pct": -1.05,
+     "as_of": "2026-12-28",
+     "price": 14.02,
+     "return_pct": -1.75,
      "benchmark_return_pct": 0.16,
-     "excess_pct": -1.21
+     "excess_pct": -1.91
     }
    }
   },
@@ -7023,11 +7023,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 85.41,
-     "return_pct": -5.79,
+     "as_of": "2026-12-28",
+     "price": 84.39,
+     "return_pct": -6.92,
      "benchmark_return_pct": 0.16,
-     "excess_pct": -5.95
+     "excess_pct": -7.08
     }
    }
   },
@@ -15676,11 +15676,40 @@
    "disclosure_date": "2026-09-30",
    "trade_date": "2026-09-23",
    "benchmark": "SPY",
-   "measurable": false,
-   "reason": "no free price history available for WBD",
-   "baseline_date": null,
-   "baseline_price": null,
-   "horizons": {}
+   "measurable": true,
+   "reason": null,
+   "baseline_date": "2026-10-05",
+   "baseline_price": 30.95,
+   "horizons": {
+    "d7": {
+     "status": "ok",
+     "as_of": "2026-10-05",
+     "price": 30.95,
+     "return_pct": 0.0,
+     "benchmark_return_pct": 1.85,
+     "excess_pct": -1.85
+    },
+    "d30": {
+     "status": "ok",
+     "as_of": "2026-10-05",
+     "price": 30.95,
+     "return_pct": 0.0,
+     "benchmark_return_pct": 0.37,
+     "excess_pct": -0.37
+    },
+    "d90": {
+     "status": "pending",
+     "detail": "+90d falls in the future"
+    },
+    "today": {
+     "status": "ok",
+     "as_of": "2026-10-05",
+     "price": 30.95,
+     "return_pct": 0.0,
+     "benchmark_return_pct": -3.11,
+     "excess_pct": 3.11
+    }
+   }
   },
   {
    "trade_id": "house-20035402-2519",
@@ -16378,7 +16407,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "price": 12.33,
      "return_pct": -14.85,
      "benchmark_return_pct": -3.11,
@@ -16792,7 +16821,7 @@
    "trade_date": "2026-09-04",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 30 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -21999,11 +22028,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 15.0,
-     "return_pct": 6.23,
+     "as_of": "2026-12-28",
+     "price": 14.9,
+     "return_pct": 5.52,
      "benchmark_return_pct": -2.83,
-     "excess_pct": 9.06
+     "excess_pct": 8.35
     }
    }
   },
@@ -29742,7 +29771,7 @@
    "trade_date": "2026-07-07",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for LEG",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-08-26, 26 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -32124,7 +32153,7 @@
    "trade_date": "2026-06-16",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 120 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -32283,7 +32312,7 @@
    "trade_date": "2026-06-16",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for EA",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-08-04, 33 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -37320,11 +37349,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 5.44,
-     "return_pct": -68.37,
+     "as_of": "2026-12-28",
+     "price": 5.33,
+     "return_pct": -69.01,
      "benchmark_return_pct": -0.74,
-     "excess_pct": -67.63
+     "excess_pct": -68.27
     }
    }
   },
@@ -39753,7 +39782,7 @@
    "trade_date": "2026-05-15",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for EA",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-08-04, 60 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -45894,7 +45923,7 @@
    "trade_date": "2026-05-14",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for ROKU",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-11-06, 159 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -52725,7 +52754,7 @@
    "trade_date": "2026-04-06",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for CBZ",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 178 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -60915,7 +60944,7 @@
    "trade_date": "2026-03-13",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for PSKY",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-22, 199 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -61074,7 +61103,7 @@
    "trade_date": "2026-03-03",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for NWE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-11-13, 221 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -61665,7 +61694,7 @@
    "trade_date": "2026-03-03",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for CRNX",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-08-31, 147 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -65664,7 +65693,7 @@
    "trade_date": "2026-03-31",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for WBD",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 188 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -66702,7 +66731,7 @@
    "trade_date": "2026-03-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for WBD",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 188 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -71595,7 +71624,7 @@
    "trade_date": "2026-02-10",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 238 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -83031,7 +83060,7 @@
    "trade_date": "2026-01-09",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for WBD",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 236 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -93717,7 +93746,7 @@
    "trade_date": "2025-12-05",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for TECH",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -94020,7 +94049,7 @@
    "trade_date": "2025-12-02",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for TECH",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-12-01, 334 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -102555,11 +102584,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 80.66,
-     "return_pct": -34.68,
+     "as_of": "2026-12-28",
+     "price": 80.12,
+     "return_pct": -35.12,
      "benchmark_return_pct": 10.74,
-     "excess_pct": -45.42
+     "excess_pct": -45.86
     }
    }
   },
@@ -103563,11 +103592,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 14.63,
-     "return_pct": -36.8,
+     "as_of": "2026-12-28",
+     "price": 14.41,
+     "return_pct": -37.75,
      "benchmark_return_pct": 15.61,
-     "excess_pct": -52.41
+     "excess_pct": -53.36
     }
    }
   },
@@ -107130,7 +107159,7 @@
    "trade_date": "2024-11-01",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for WBD",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-05, 420 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -109782,7 +109811,7 @@
    "trade_date": "2024-10-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 445 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -114636,7 +114665,7 @@
    "trade_date": "2025-01-27",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for LEG",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-08-26, 447 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -116520,11 +116549,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 45.37,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 46.06,
      "benchmark_return_pct": 24.89,
-     "excess_pct": 20.48
+     "excess_pct": 21.17
     }
    }
   },
@@ -117366,11 +117395,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 51.31,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 52.04,
      "benchmark_return_pct": 32.55,
-     "excess_pct": 18.76
+     "excess_pct": 19.49
     }
    }
   },
@@ -117510,11 +117539,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 7.28,
-     "return_pct": -54.09,
+     "as_of": "2026-12-28",
+     "price": 6.99,
+     "return_pct": -55.92,
      "benchmark_return_pct": 32.55,
-     "excess_pct": -86.64
+     "excess_pct": -88.47
     }
    }
   },
@@ -122982,7 +123011,7 @@
    "trade_date": "2025-01-09",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 637 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -124098,11 +124127,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 55.39,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 56.13,
      "benchmark_return_pct": 26.61,
-     "excess_pct": 28.78
+     "excess_pct": 29.52
     }
    }
   },
@@ -125298,11 +125327,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 52.39,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 53.12,
      "benchmark_return_pct": 22.63,
-     "excess_pct": 29.76
+     "excess_pct": 30.49
     }
    }
   },
@@ -126210,11 +126239,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 45.28,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 45.98,
      "benchmark_return_pct": 29.63,
-     "excess_pct": 15.65
+     "excess_pct": 16.35
     }
    }
   },
@@ -126546,11 +126575,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 19.58,
-     "return_pct": 49.58,
+     "as_of": "2026-12-28",
+     "price": 19.2,
+     "return_pct": 46.68,
      "benchmark_return_pct": 29.63,
-     "excess_pct": 19.95
+     "excess_pct": 17.05
     }
    }
   },
@@ -128913,11 +128942,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 34.55,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 35.2,
      "benchmark_return_pct": 35.74,
-     "excess_pct": -1.19
+     "excess_pct": -0.54
     }
    }
   },
@@ -129345,11 +129374,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 161.2,
-     "return_pct": 131.88,
+     "as_of": "2026-12-28",
+     "price": 161.19,
+     "return_pct": 131.86,
      "benchmark_return_pct": 40.25,
-     "excess_pct": 91.63
+     "excess_pct": 91.61
     }
    }
   },
@@ -129393,11 +129422,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 38.47,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 39.13,
      "benchmark_return_pct": 40.25,
-     "excess_pct": -1.78
+     "excess_pct": -1.12
     }
    }
   },
@@ -129603,7 +129632,7 @@
    "trade_date": "2024-05-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 882 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -129696,11 +129725,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 31.73,
-     "return_pct": 50.56,
+     "as_of": "2026-12-28",
+     "price": 31.525,
+     "return_pct": 49.58,
      "benchmark_return_pct": 40.25,
-     "excess_pct": 10.31
+     "excess_pct": 9.33
     }
    }
   },
@@ -130128,11 +130157,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 142.13,
-     "return_pct": 51.96,
+     "as_of": "2026-12-28",
+     "price": 141.25,
+     "return_pct": 51.02,
      "benchmark_return_pct": 47.94,
-     "excess_pct": 4.02
+     "excess_pct": 3.08
     }
    }
   },
@@ -130815,11 +130844,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 142.13,
-     "return_pct": 51.96,
+     "as_of": "2026-12-28",
+     "price": 141.25,
+     "return_pct": 51.02,
      "benchmark_return_pct": 47.94,
-     "excess_pct": 4.02
+     "excess_pct": 3.08
     }
    }
   },
@@ -130863,11 +130892,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 98.05,
-     "return_pct": 38.2,
+     "as_of": "2026-12-28",
+     "price": 98.52,
+     "return_pct": 38.86,
      "benchmark_return_pct": 47.94,
-     "excess_pct": -9.74
+     "excess_pct": -9.08
     }
    }
   },
@@ -132222,11 +132251,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 19.58,
-     "return_pct": 107.86,
+     "as_of": "2026-12-28",
+     "price": 19.2,
+     "return_pct": 103.82,
      "benchmark_return_pct": 51.31,
-     "excess_pct": 56.55
+     "excess_pct": 52.51
     }
    }
   },
@@ -133182,11 +133211,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 56.58,
-     "return_pct": 73.03,
+     "as_of": "2026-12-28",
+     "price": 55.83,
+     "return_pct": 70.73,
      "benchmark_return_pct": 73.23,
-     "excess_pct": -0.2
+     "excess_pct": -2.5
     }
    }
   },
@@ -135534,7 +135563,7 @@
    "trade_date": "2023-09-11",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for AES",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-12-04, 1161 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -135867,11 +135896,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 142.13,
-     "return_pct": 102.12,
+     "as_of": "2026-12-28",
+     "price": 141.25,
+     "return_pct": 100.87,
      "benchmark_return_pct": 73.23,
-     "excess_pct": 28.89
+     "excess_pct": 27.64
     }
    }
   },
@@ -136203,11 +136232,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 59.95,
-     "return_pct": 77.68,
+     "as_of": "2026-12-28",
+     "price": 59.55,
+     "return_pct": 76.5,
      "benchmark_return_pct": 73.23,
-     "excess_pct": 4.45
+     "excess_pct": 3.27
     }
    }
   },
@@ -137964,7 +137993,7 @@
    "trade_date": "2023-09-11",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 1126 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -138663,11 +138692,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 19.58,
-     "return_pct": -12.86,
+     "as_of": "2026-12-28",
+     "price": 19.2,
+     "return_pct": -14.55,
      "benchmark_return_pct": 73.23,
-     "excess_pct": -86.09
+     "excess_pct": -87.78
     }
    }
   },
@@ -139161,7 +139190,7 @@
    "trade_date": "2023-09-08",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 1126 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -139974,11 +140003,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 27.84,
-     "return_pct": -24.92,
+     "as_of": "2026-12-28",
+     "price": 27.76,
+     "return_pct": -25.13,
      "benchmark_return_pct": 64.06,
-     "excess_pct": -88.98
+     "excess_pct": -89.19
     }
    }
   },
@@ -140136,7 +140165,7 @@
    "trade_date": "2023-08-04",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for KVUE",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-10-30, 1156 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -141381,11 +141410,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 19.58,
-     "return_pct": -8.5,
+     "as_of": "2026-12-28",
+     "price": 19.2,
+     "return_pct": -10.28,
      "benchmark_return_pct": 75.48,
-     "excess_pct": -83.98
+     "excess_pct": -85.76
     }
    }
   },
@@ -143061,11 +143090,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 56.58,
-     "return_pct": 73.51,
+     "as_of": "2026-12-28",
+     "price": 55.83,
+     "return_pct": 71.21,
      "benchmark_return_pct": 87.52,
-     "excess_pct": -14.01
+     "excess_pct": -16.31
     }
    }
   },
@@ -146052,7 +146081,7 @@
    "trade_date": "2023-02-23",
    "benchmark": "SPY",
    "measurable": false,
-   "reason": "no free price history available for AES",
+   "reason": "no price within 10 days of disclosure (first available close was 2026-12-04, 1375 days later)",
    "baseline_date": null,
    "baseline_price": null,
    "horizons": {}
@@ -146625,11 +146654,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 142.13,
-     "return_pct": 83.44,
+     "as_of": "2026-12-28",
+     "price": 141.25,
+     "return_pct": 82.31,
      "benchmark_return_pct": 87.52,
-     "excess_pct": -4.08
+     "excess_pct": -5.21
     }
    }
   },
@@ -147057,11 +147086,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 59.95,
-     "return_pct": 66.71,
+     "as_of": "2026-12-28",
+     "price": 59.55,
+     "return_pct": 65.6,
      "benchmark_return_pct": 87.52,
-     "excess_pct": -20.81
+     "excess_pct": -21.92
     }
    }
   },
@@ -147249,11 +147278,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 13.35,
-     "return_pct": -10.47,
+     "as_of": "2026-12-28",
+     "price": 13.29,
+     "return_pct": -10.87,
      "benchmark_return_pct": 87.52,
-     "excess_pct": -97.99
+     "excess_pct": -98.39
     }
    }
   },
@@ -149901,7 +149930,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "price": 12.33,
      "return_pct": 0.08,
      "benchmark_return_pct": 87.52,
@@ -154395,11 +154424,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 56.58,
-     "return_pct": 83.64,
+     "as_of": "2026-12-28",
+     "price": 55.83,
+     "return_pct": 81.21,
      "benchmark_return_pct": 63.44,
-     "excess_pct": 20.2
+     "excess_pct": 17.77
     }
    }
   },
@@ -156345,11 +156374,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 142.13,
-     "return_pct": 102.44,
+     "as_of": "2026-12-28",
+     "price": 141.25,
+     "return_pct": 101.18,
      "benchmark_return_pct": 63.44,
-     "excess_pct": 39.0
+     "excess_pct": 37.74
     }
    }
   },
@@ -156633,11 +156662,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 59.95,
-     "return_pct": 18.74,
+     "as_of": "2026-12-28",
+     "price": 59.55,
+     "return_pct": 17.94,
      "benchmark_return_pct": 63.44,
-     "excess_pct": -44.7
+     "excess_pct": -45.5
     }
    }
   },
@@ -156777,11 +156806,11 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-24",
-     "price": 13.35,
-     "return_pct": -19.88,
+     "as_of": "2026-12-28",
+     "price": 13.29,
+     "return_pct": -20.24,
      "benchmark_return_pct": 63.44,
-     "excess_pct": -83.32
+     "excess_pct": -83.68
     }
    }
   },
