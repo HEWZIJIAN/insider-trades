@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:09:00+00:00",
+ "generated_at": "2027-01-02T12:36:21+00:00",
  "method": {
   "baseline": "close on the first trading day strictly after the disclosure date",
   "horizons_days": [
@@ -102739,7 +102739,7 @@
     },
     "today": {
      "status": "ok",
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "price": 0.0,
      "return_pct": -90.0,
      "benchmark_return_pct": 8.22,
